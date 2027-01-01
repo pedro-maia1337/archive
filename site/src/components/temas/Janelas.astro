@@ -1,0 +1,17 @@
+---
+// As sete janelas da abertura. Cada uma leva aos versos da sua palavra e se alarga com o mouse ou com o foco.
+import Gravura from '../Gravura.astro';
+import { NOME_TEMA, TEMAS } from '../../lib/acervo';
+import { gravuraDoTema } from '../../lib/arte';
+---
+
+<ul class="frestas">
+  {TEMAS.map((t) => (
+    <li>
+      <a href={`#${t}`}>
+        <span class="vao arte"><Gravura nome={gravuraDoTema(t)} luz estrelas={t === 'noite' || undefined} onda={t === 'mar' ? 0.25 : undefined} /></span>
+        <b>{NOME_TEMA[t]}</b>
+      </a>
+    </li>
+  ))}
+</ul>

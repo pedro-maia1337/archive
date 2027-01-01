@@ -1,0 +1,9 @@
+---
+import type { Trecho } from '../../lib/texto';
+
+interface Props {
+  trechos: Trecho[];
+}
+---
+
+{Astro.props.trechos.map((p) => (p.italico ? <i>{p.t}</i> : p.t))}

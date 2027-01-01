@@ -1,0 +1,26 @@
+---
+import '../styles/temas.css';
+import Base from '../layouts/Base.astro';
+import Letras from '../components/Letras.astro';
+import Concordancia from '../components/temas/Concordancia.astro';
+import Janelas from '../components/temas/Janelas.astro';
+import SemImagem from '../components/temas/SemImagem.astro';
+---
+
+<Base titulo="Temas" tela="temas" descricao="Mar, noite, janela, flor, olhos, horas e barco: os versos em que cada palavra aparece, na língua original.">
+  <main class="temas" id="conteudo">
+    <section class="placa janelas">
+      <h1 class="gotica"><Letras texto="Temas" /></h1>
+      <Janelas />
+    </section>
+    <div class="renda arte"></div>
+    <div class="concord">
+      <Concordancia />
+      <SemImagem />
+    </div>
+  </main>
+  <footer class="colofao">
+    <p><b>Arte.</b> Mar, janela, horas e barco: <i lang="fr">Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Noite: Flammarion, <i lang="fr">Les Étoiles</i>, Paris, 1882.</p>
+    <p>Flor: <i lang="en">Vick’s Flower and Vegetable Garden</i>, Rochester, 1878. Olhos: Pinet, <i lang="fr">Nouveau cours de dessin</i>, Namur, ano XII. Domínio público.</p>
+  </footer>
+</Base>

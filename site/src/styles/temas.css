@@ -1,0 +1,85 @@
+/* Tela Temas: sete janelas e, abaixo, os versos alinhados pela palavra. */
+
+/* janelas */
+.temas .janelas { padding: 26px 24px 30px; }
+.temas .janelas h1 { font-size: clamp(96px, 10.5vw, 152px); text-align: center; padding-bottom: 28px; }
+.temas .frestas { display: flex; gap: 10px; max-width: 1500px; margin: auto; }
+.temas .frestas li { flex: 1; min-width: 0; transition: flex-grow .7s steps(14); }
+.temas .frestas li:is(:hover, :focus-within) { flex-grow: 1.75; }
+.temas .frestas a { display: block; padding: 5px; border: 1px solid var(--placa-filete); color: var(--placa-texto); text-decoration: none; }
+.temas .vao { display: block; position: relative; height: 430px; overflow: hidden; }
+/* largura fixa: a janela abre sem redesenhar a gravura */
+.temas .vao .gravura { position: absolute; left: 50%; top: 0; width: 324px; height: 430px; max-width: none; transform: translateX(-50%); }
+.temas .frestas b { display: block; padding: 12px 4px 7px; text-align: center; font-size: 1.16em; }
+.temas .frestas a:is(:hover, :focus-visible) b { text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* concordância */
+.temas .concord { max-width: 1500px; margin: auto; padding: 26px clamp(20px, 4vw, 60px) 30px; }
+.temas .palavra { display: grid; grid-template-columns: 170px minmax(0, 1fr); padding: 22px 0; border-bottom: 1px solid var(--fio); }
+.temas .palavra h2 { font: 400 66px/.9 var(--font-titulo); }
+.temas .kwic li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) 210px; align-items: baseline; font-size: 1.1em; line-height: 1.62; }
+.temas .kwic :is(.e, .d) { display: flex; min-width: 0; overflow: hidden; white-space: pre; }
+.temas .kwic .e { justify-content: flex-end; }
+.temas .kwic :is(.e, .d) > span { flex: none; }
+.temas .kwic b { color: var(--link); }
+.temas .kwic .ref { min-width: 0; font-size: .82em; }
+/* título longo perde o fim, nunca o número do verso */
+.temas .ref a { display: flex; justify-content: flex-end; color: inherit; white-space: pre; }
+.temas .ref .titulo { overflow: hidden; text-overflow: ellipsis; }
+.temas .ref .num { flex: none; }
+
+/* temas sem imagem */
+.temas .sem { padding: 28px 0 16px; }
+.temas .sem h2 { margin-bottom: 10px; }
+.temas .sem ul { columns: 3; column-gap: 44px; column-rule: 1px solid var(--fio); }
+.temas .sem li { break-inside: avoid; padding: 2px 0; }
+.temas .sem a { color: var(--texto); }
+
+@media (max-width: 1400px) {
+  .temas .palavra { grid-template-columns: 150px minmax(0, 1fr); }
+  .temas .palavra h2 { font-size: 58px; }
+  .temas .kwic li { font-size: 1em; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) 165px; }
+}
+
+/* quando a palavra não cabe alinhada ao centro (tela estreita, texto ampliado), o verso corre inteiro */
+.temas .corrido .kwic li { display: block; padding: 7px 0; font-size: 1.1em; line-height: 1.4; }
+.temas .corrido .kwic :is(.e, .d) { display: inline; white-space: normal; }
+.temas .corrido .ref { display: block; }
+.temas .corrido .ref a { display: inline-block; white-space: normal; }
+
+@media (max-width: 1000px) {
+  .temas .janelas { padding: 20px 12px; }
+  .temas .frestas { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; }
+  .temas .frestas li { grid-column: span 3; }
+  .temas .frestas li:nth-child(n + 5) { grid-column: span 4; }
+  .temas .vao { height: 210px; }
+  .temas .vao .gravura { width: 180px; height: 210px; }
+  .temas .frestas b { padding: 8px 0 5px; font-size: 1em; }
+  .temas .palavra { display: block; }
+  .temas .palavra h2 { margin-bottom: 8px; }
+  .temas .sem ul { columns: 2; }
+}
+@media (max-width: 760px) {
+  .temas .ref a { padding: 11px 0; }
+  .temas .sem a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+}
+@media (max-width: 600px) {
+  .temas .janelas h1 { font-size: min(25vw, 120px); padding-bottom: 16px; }
+  /* com a letra ampliada, "Janela" não pode passar da moldura */
+  .temas .frestas b { font-size: min(1em, 5.4vw); }
+  .temas .sem ul { columns: 1; }
+}
+
+/* só texto: as janelas viram uma linha de links */
+.so-texto .temas .janelas { background: none; color: var(--texto); }
+.so-texto .temas .janelas :focus-visible { outline-color: var(--link); }
+.so-texto .temas .frestas a { color: var(--texto); }
+
+/* sem JavaScript não há gravura nem quem meça a linha: some a moldura vazia e o verso corre inteiro */
+@media (scripting: none) {
+  .temas .vao { display: none; }
+  .temas .kwic li { display: block; padding: 7px 0; line-height: 1.4; }
+  .temas .kwic :is(.e, .d) { display: inline; white-space: normal; }
+  .temas .ref { display: block; }
+  .temas .ref a { display: inline-block; white-space: normal; }
+}
