@@ -1,0 +1,55 @@
+---
+// Um texto no índice do autor: título, contagem, livro e aberturas de estrofe.
+import { abertura, plural, rota, type Texto } from '../../lib/acervo';
+import { contagem, estrofesDe, romano } from '../../lib/forma';
+import { idiomaDe } from '../../lib/vida';
+
+interface Props {
+  texto: Texto;
+}
+const { texto } = Astro.props;
+const { titulo, obra, ano, idioma, extensao } = texto.data;
+
+/* Acima do limite, a lista mostra só o começo e manda ao leitor. */
+const LIMITE = 30;
+const AMOSTRA = 20;
+
+const estrofes = estrofesDe(texto);
+const lista = estrofes.length > LIMITE ? estrofes.slice(0, AMOSTRA) : estrofes.length > 1 ? estrofes : [];
+const resto = lista.length ? estrofes.length - lista.length : 0;
+
+const conta = estrofes.length ? contagem(estrofes) : '';
+const dados = extensao === 'trecho'
+  ? `Trecho${conta && `: ${conta[0].toLowerCase()}${conta.slice(1)}`}.`
+  : conta && `${conta}.`;
+
+// sem lista de estrofes, mostra como o texto começa, a menos que o título já seja o primeiro verso
+const letras = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const inicio = lista.length ? '' : abertura(texto, 170);
+const comeco = inicio && !letras(inicio).startsWith(letras(titulo)) ? inicio : '';
+---
+
+<article class="obra">
+  <h3 class:list={{ pont: ano !== null }}>
+    <a href={rota.texto(texto.id)} lang={idiomaDe(titulo, idioma)}>{titulo}</a>
+    {ano !== null && <><span class="fio" aria-hidden="true" /><span>{ano}</span></>}
+  </h3>
+  <p class="meta">
+    {obra && <><i lang={idiomaDe(obra, idioma)}>{obra}</i>. </>}{dados && `${dados} `}<a href={rota.livro(texto.id)} aria-label={`Abrir o livro: ${titulo}`}>Abrir o livro</a>
+  </p>
+  {comeco && <p class="comeco"><a href={rota.texto(texto.id)} lang={idioma === 'pt' ? undefined : idioma}>{comeco}</a></p>}
+  {lista.length > 0 && (
+    <ol>
+      {lista.map((e, i) => (
+        <li>
+          <a class="pont" href={rota.texto(texto.id, e[0].n)}>
+            <span lang={idioma === 'pt' ? undefined : idioma}>{e[0].trechos.map((p) => (p.italico ? <i>{p.t}</i> : p.t))}</span>
+            <span class="fio" aria-hidden="true" />
+            <span>{romano(i + 1)}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  )}
+  {resto > 0 && <p class="resto"><a href={rota.texto(texto.id, estrofes[lista.length][0].n)}>Mais {plural(resto, 'estrofe')} no leitor</a></p>}
+</article>

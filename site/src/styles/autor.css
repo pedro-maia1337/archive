@@ -1,0 +1,125 @@
+/* Tela do autor. Medidas de prototipos/telas/autor.html. */
+.autor {
+  --margem: clamp(20px, 4vw, 60px);
+  padding-bottom: 46px;
+}
+
+/* ---------- abertura ---------- */
+.autor .abertura {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  column-gap: clamp(28px, 4vw, 64px);
+  align-items: start;
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 var(--margem);
+}
+.autor .nome { container-type: inline-size; }
+.autor h1 {
+  font-size: min(172px, 100cqi / var(--largura));
+  line-height: .82;
+  padding: 42px 0 .12em;
+}
+.autor h1 .pal { display: block; }
+.autor h1 .pal:nth-child(2) { margin-left: .32em; }
+.autor h1 .pal:nth-child(3) { margin-left: .64em; }
+.autor h1 .pal:nth-child(n + 4) { margin-left: .96em; }
+
+.autor .dados { padding-top: 50px; }
+.autor .de { margin-top: 6px; }
+.autor .bio { font-size: 1.17em; line-height: 1.55; margin-top: 16px; max-width: 31em; }
+.autor .heteronimos { margin-top: 28px; max-width: 36.3em; }
+.autor .heteronimos ul { margin-top: 6px; }
+.autor .heteronimos a { color: var(--texto); padding: 3px 0; }
+
+/* o retrato ocupa a coluna da esquerda, sem margem; nome e texto ficam à direita dele */
+.autor .com-retrato { padding-left: 0; }
+html:not(.so-texto) .autor .com-retrato {
+  grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(10px, 2vw, 34px);
+}
+.autor .com-retrato .gravura { grid-row: 1 / 3; aspect-ratio: 300 / 344; }
+html:not(.so-texto) .autor .com-retrato h1 {
+  font-size: min(clamp(92px, 11.6vw, 172px), 100cqi / var(--largura));
+  padding-bottom: 0;
+}
+html:not(.so-texto) .autor .com-retrato .dados { padding-top: 30px; }
+.so-texto .autor .com-retrato { padding-left: var(--margem); }
+
+/* ---------- régua da vida ---------- */
+.autor .vida { max-width: 1440px; margin: 26px auto 0; padding: 0 var(--margem); }
+.so-texto .autor .abertura + .vida,
+.autor .abertura:not(.com-retrato) + .vida { margin-top: 48px; }
+.autor .regua,
+.autor .marcos { display: grid; grid-template-columns: repeat(var(--anos), minmax(0, 1fr)); }
+.autor .regua { height: 74px; margin-top: 10px; align-items: end; border-block: 1px solid var(--texto); }
+.autor .regua i { height: 16px; border-left: 1px solid var(--texto); }
+.autor .regua .quinto { height: 28px; }
+.autor .regua .faixa,
+.autor .regua .texto { height: 100%; border-left-color: var(--fundo); }
+.autor .regua .faixa { background: repeating-conic-gradient(var(--texto) 0 25%, transparent 0 50%) 0 0 / 4px 4px; }
+.autor .regua .texto { background: var(--texto); }
+.autor .marcos { margin-top: 8px; row-gap: 10px; font-size: .94em; line-height: 1.3; }
+.autor .marcos li { padding-right: 10px; }
+.autor .marcos .fim { padding: 0 0 0 10px; text-align: right; }
+.autor .marcos :is(b, li > span) { display: block; }
+
+/* ---------- índice dos textos ---------- */
+.autor .obras { max-width: 1440px; margin: 44px auto 0; padding: 0 var(--margem); }
+.autor .obra + .obra { margin-top: 40px; }
+.autor .obra h3 { font-size: 1.5em; font-weight: 700; }
+.autor .obra h3 a { color: var(--texto); }
+.autor .obra h3 .fio { transform: translateY(-7px); }
+.autor .obra .meta { margin: 4px 0 0; }
+.autor .obra .comeco { margin-top: 14px; max-width: 46em; font-size: 1.12em; line-height: 1.5; }
+.autor .obra ol { columns: 2; column-gap: 56px; column-rule: 1px solid var(--fio); margin-top: 20px; }
+.autor .obra li { break-inside: avoid; }
+.autor .obra :is(li, .comeco) a { color: var(--texto); text-decoration: none; }
+.autor .obra li a { padding: 3px 0; }
+.autor .obra li a:hover > :first-child,
+.autor .obra .comeco a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.autor .obra .resto { margin-top: 14px; }
+
+.autor-colofao { overflow-wrap: anywhere; }
+.autor-colofao div p + p { margin-top: .3em; }
+
+@media (max-width: 1000px) {
+  html .autor.autor .abertura { display: block; padding: 0 var(--margem); }
+  html .autor.autor .com-retrato { padding: 0; }
+  .autor .com-retrato .gravura { max-width: 600px; margin: auto; }
+  html .autor.autor .com-retrato > div { margin: 0 var(--margem); }
+  html .autor.autor h1 { font-size: min(24vw, 172px, 100cqi / var(--largura)); padding: 26px 0 0; }
+  html:not(.so-texto) .autor.autor .com-retrato h1 { padding-top: 6px; }
+  html .autor.autor .dados { padding-top: 30px; }
+
+  .autor .marcos { display: block; }
+  .autor .marcos li,
+  .autor .marcos .fim { margin-top: 6px; padding: 0; text-align: left; }
+  .autor .marcos :is(b, li > span) { display: inline; }
+  .autor .marcos b { margin-right: .3em; }
+  .autor .marcos li > span + span::before { content: '; '; }
+  .autor .obra ol { columns: 1; }
+}
+
+@media (max-width: 760px) {
+  /* alvos de toque de 44px */
+  .autor .obra h3 a { padding: 10px 0; }
+  .autor .obra .comeco { margin-top: 4px; }
+  .autor .obra .comeco a { display: block; padding: 9px 0; }
+  .autor .obra .meta a,
+  .autor .obra .resto a,
+  .autor .de a { display: inline-block; padding: 9px 0; white-space: nowrap; }
+  .autor .heteronimos a { padding: 9px 0; }
+  .autor .bio a { padding: 12px 0; }
+  .autor-colofao a { padding: 14px 0; }
+}
+
+@media (max-width: 600px) {
+  /* com a letra ampliada, título de uma palavra só e ano ainda cabem na linha */
+  .autor .obra h3 { font-size: min(1.5em, 7.5vw); }
+  .autor .obra li .pont { justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--fio); }
+  .autor .obra li .fio { display: none; }
+  /* vida longa em tela estreita: só os anos múltiplos de cinco têm traço */
+  .autor .regua.longa i:not(.quinto, .texto, .faixa) { border-left-color: transparent; }
+}

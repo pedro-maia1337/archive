@@ -1,0 +1,24 @@
+---
+// A vida em anos. A régua é desenho; quem lê os dados é a lista de marcos.
+import type { Vida } from '../../lib/vida';
+
+interface Props {
+  vida: Vida;
+}
+const { vida } = Astro.props;
+---
+
+<section class="vida" aria-labelledby="vida">
+  <h2 class="versal" id="vida">{vida.titulo}</h2>
+  <div class:list={['regua', { longa: vida.anos.length > 60 }]} style={`--anos:${vida.anos.length}`} aria-hidden="true">
+    {vida.anos.map(({ ano, tipo }) => <i class:list={[tipo, { quinto: ano % 5 === 0 }]} />)}
+  </div>
+  <ul class="marcos" style={`--anos:${vida.anos.length}`}>
+    {vida.marcos.map((m) => (
+      <li class:list={{ fim: m.fim }} style={`grid-area:${m.linha}/${m.coluna}/auto/span ${m.largura}`}>
+        <b>{m.rotulo}</b>
+        {m.dizeres.map((d) => <span>{d.texto}{d.titulo && <span lang={d.lang}>{d.titulo}</span>}</span>)}
+      </li>
+    ))}
+  </ul>
+</section>
