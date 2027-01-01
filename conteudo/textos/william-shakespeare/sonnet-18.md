@@ -12,7 +12,7 @@ tom: "enlevado"
 fonte: "Shakespeare’s Sonnets, org. William J. Rolfe, 1883, p. 56 (Wikisource, en), corrigida pelo fac-símile"
 link: "https://en.wikisource.org/w/index.php?title=Shakespeare's_Sonnets_(1883)/Sonnet_18&oldid=16522315"
 tradutor: "tradução do projeto"
-conferido: false
+conferido: true
 ---
 
 ## Original

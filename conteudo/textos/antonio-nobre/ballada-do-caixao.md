@@ -1,0 +1,49 @@
+---
+titulo: "Ballada do Caixão"
+autor: "António Nobre"
+obra: "Só"
+ano: 1892
+idioma: "pt"
+tipo: poema
+extensao: integral
+temas: ["morte"]
+motivos: ["carpinteiro", "caixão", "sobretudo", "veludo", "pôr do sol"]
+tom: "irônico"
+fonte: "Só, Paris: Léon Vanier, 1892 (Project Gutenberg, 17193)"
+link: "https://www.gutenberg.org/ebooks/17193.txt.utf-8"
+tradutor: ""
+conferido: true
+---
+
+## Original
+
+O meu vizinho é carpinteiro,
+Algibebe de Dona Morte:
+Ponteia e coze, o dia inteiro,
+Fatos de pau de toda a sorte:
+Mogno, debruados de velludo
+Flandres gentil, pinho do Norte...
+Ora eu que trago um sobretudo
+Que já me vae a aborrecer,
+Fui-me lá, hontem: (era Entrudo,
+Havia immenso que fazer!...)
+—Olá, bom homem! quero um fato,
+Tem que me sirva?—Vamos ver...
+Olhou, mexeu na caza toda...
+—Eis aqui um e bem barato.
+
+—Está na moda?—Está na moda.
+(Gostei e nem quiz apreçal-o:
+Muito justinho, pouca roda...)
+—Quando posso mandar buscal-o?
+—Ao por-do-sol. Vou dal-o a ferro:
+(Poz-se o bom homem a aplainal-o...)
+
+Ó meus amigos! salvo-erro,
+Juro-o pela alma, pelo céu!
+Nenhum de vós, ao meu enterro,
+Irá mais dandy, olhae! do que eu!
+
+Pariz, 1891.
+
+## Tradução

@@ -12,7 +12,7 @@ tom: "angustiado"
 fonte: "Eu, Rio de Janeiro: [s. n.], 1912, p. 13 (Wikisource, pt), corrigida pelo fac-símile"
 link: "https://pt.wikisource.org/w/index.php?title=Eu_(Augusto_dos_Anjos,_1912)/O_Morc%C3%AAgo&oldid=434358"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original

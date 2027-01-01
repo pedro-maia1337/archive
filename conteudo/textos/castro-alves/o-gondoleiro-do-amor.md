@@ -12,7 +12,7 @@ tom: "apaixonado"
 fonte: "Espumas fluctuantes, ed. corrigida e aumentada, 1913, a partir da p. 53; datado \"Recife, Janeiro de 1867\" (Wikisource, pt), corrigida pelo fac-símile"
 link: "https://pt.wikisource.org/w/index.php?title=Espumas_Flutuantes_(1913)/O_Gondoleiro_do_Amor&oldid=396419"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original

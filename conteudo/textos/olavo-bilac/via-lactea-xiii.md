@@ -12,7 +12,7 @@ tom: "enlevado"
 fonte: "Wikisource (pt); a página não informa a edição"
 link: "https://pt.wikisource.org/w/index.php?title=Via_L%C3%A1ctea&oldid=545494"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original

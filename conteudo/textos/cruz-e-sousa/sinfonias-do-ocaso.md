@@ -12,7 +12,7 @@ tom: "solene"
 fonte: "Broqueis, Rio de Janeiro: Magalhães & Cia, 1893, p. 93-94 (Wikisource, pt), corrigida pelo fac-símile"
 link: "https://pt.wikisource.org/w/index.php?title=Sinfonias_do_Ocaso&oldid=546985"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original

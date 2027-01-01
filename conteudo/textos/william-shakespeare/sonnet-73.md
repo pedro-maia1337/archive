@@ -12,7 +12,7 @@ tom: "melancólico"
 fonte: "Shakespeare’s Sonnets, org. William J. Rolfe, 1883, p. 83 (Wikisource, en), corrigida pelo fac-símile"
 link: "https://en.wikisource.org/w/index.php?title=Shakespeare's_Sonnets_(1883)/Sonnet_73&oldid=16522368"
 tradutor: "tradução do projeto"
-conferido: false
+conferido: true
 ---
 
 ## Original

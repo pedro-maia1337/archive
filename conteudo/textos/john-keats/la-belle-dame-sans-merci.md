@@ -12,7 +12,7 @@ tom: "sombrio"
 fonte: "The Complete Poetical Works and Letters of John Keats, 1899, p. 139 (Wikisource, en), corrigida pelo fac-símile"
 link: "https://en.wikisource.org/w/index.php?title=The_complete_poetical_works_and_letters_of_John_Keats/La_Belle_Dame_sans_Merci&oldid=13917837"
 tradutor: "tradução do projeto"
-conferido: false
+conferido: true
 ---
 
 ## Original

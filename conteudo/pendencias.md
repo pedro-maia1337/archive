@@ -1,10 +1,62 @@
 # Pendências
 
+# Lotes 2 a 6 (2027-01-01)
+
+220 textos novos e 99 autores novos. Lote 2: Brasil. Lote 3: Portugal e galego-português. Lote 4: França e língua espanhola. Lote 5: língua inglesa. Lote 6: alemão, italiano e russo.
+
+## Como foi conferido
+
+Cada arquivo foi comparado, letra a letra, com o texto da fonte do `link`, incluindo começo e fim do poema. **Não houve comparação com fac-símile** em nenhum destes textos: um erro de transcrição da própria fonte pode ter passado. Pontuação e acentos só foram conferidos contra a fonte, não contra o livro.
+
+## Correções feitas sem fac-símile: confirmar
+
+Erros evidentes da fonte. O arquivo difere dela só nestes pontos, também anotados no campo `fonte`.
+
+| Texto | Fonte | Arquivo |
+|---|---|---|
+| Na mão de Deus (Antero) | `Dorme na não de Deus` | `Dorme na mão de Deus` |
+| Pequei, Senhor (Gregório) | `abrandar-nos` | `abrandar-vos` |
+| Destes penhascos (Cláudio Manuel) | `os tigre` | `os tigres` |
+| Lira I (Gonzaga) | abreviação `q` com til | `que` / `quem` |
+| Leito de folhas verdes (G. Dias) | `respira-sc` | `respira-se` |
+| Pallida, á luz (Álvares de Azevedo) | `das água` | `das águas` |
+| Cantico do Calvario (Varela) | `0 ramo` | `o ramo` |
+| Acrobata da dor (Cruz e Sousa) | `gavrochc` | `gavroche` |
+| O cortiço, cap. III | `sabiam` | `sahiam` |
+| Iracema, cap. I | `solidÕes` | `solidões` |
+| Les colchiques (Apollinaire) | `fleur-la`, `Violatres` | `fleur-là`, `Violâtres` |
+| Le dormeur du val (Rimbaud) | `petit aval` | `petit val` |
+
+Mantido como na fonte, embora pareça erro: `tesoura, e. córte` (Budhismo Moderno).
+
+## Ressalvas
+
+- **Traduções**: todas são do projeto, literais, e não foram revistas por outra pessoa. Vale revisar primeiro russo e alemão.
+- **Ano**: em muitos textos é o da primeira edição conhecida da obra (ou da composição), que nem sempre aparece na página da fonte. Onde havia dúvida, ficou vazio.
+- **Biografias**: datas e dados centrais vêm da Wikipédia e do Wikidata. Alguns detalhes sobre livros e temas são de conhecimento geral e não têm fonte própria. Datas incertas: Bernardim Ribeiro, Garcilaso, Villon, Donne, Quevedo, Louise Labé e Maria Firmina dos Reis.
+- **Sem edição informada na fonte**: Kilkerry, "Cárcere das almas", Dom Dinis, Martim Codax, Sor Juana ("A su retrato"), Góngora, Quevedo, Garcilaso, e parte dos poemas de Lorca, Machado, Vallejo, Silva e Storni.
+- **Brise marine**: é a versão de 1866, anterior à definitiva. **Annabel Lee**: a edição usada termina em "by the side of the sea".
+- **Emily Dickinson**: texto das primeiras edições, retocado pelos editores.
+- **Títulos dados pelo projeto**: os dos trechos de prosa e de teatro são, em geral, as primeiras palavras do trecho.
+
+## Direitos
+
+- Só trechos de até 4 versos ou 300 caracteres, com `direitos: protegido`, fora do site e do repositório: Clarice Lispector, João Cabral, Cecília Meireles, Manuel Bandeira e Anna Akhmátova. O projeto não ser monetizado não libera a publicação integral.
+- Autores mortos até 1956 estão em domínio público no Brasil, mas alguns podem continuar protegidos em outros países (ex.: Graciliano Ramos, Oswald de Andrade).
+- "Motivo" foi copiado da citação em uma monografia da UnB, não de página da editora.
+
+## Não incluídos
+
+- **Pablo Neruda**: o PDF da editora Alianza traz só o prólogo.
+- **Jorge Luis Borges**: não encontrei página de editora com trecho.
+- **Inania verba (Bilac)**: a fonte tem um verso corrompido, sem edição para confirmar.
+- **San Juan de la Cruz, Iessiênin e Ánnenski**: a busca não achou o texto em página utilizável.
+
 # Lote 1
 
-## Aguardam decisão: `conferido: false`
+## Resolvido: correções aceitas em 2027-01-01
 
-Nos nove primeiros, a transcrição do Wikisource difere da página impressa que ela cita. Abri a imagem de cada página e o arquivo segue o impresso. Se as correções forem aceitas, basta mudar para `true`.
+Os dez textos estão com `conferido: true`. Nos nove primeiros, a transcrição do Wikisource difere da página impressa que ela cita, e o arquivo segue o impresso.
 
 | Texto | Wikisource | Impresso (no arquivo) |
 |---|---|---|
@@ -21,7 +73,7 @@ Nos nove primeiros, a transcrição do Wikisource difere da página impressa que
 | Sonnet 73 | `thou see'st the twilight` | `thou seest the twilight` |
 | La Belle Dame sans Merci | `They cried 'La Belle` | `They cried—'La Belle` |
 
-**Via Láctea, XIII (Bilac).** As palavras são iguais às da fonte, mas o Wikisource não informa a edição, usa grafia moderna e não separa as estrofes. A divisão 4-4-3-3 foi posta por mim. A fonte também tem um erro tipográfico evidente, mantido: `direi:”Amai` (aspas de fechar, sem espaço). Decidir: aceitar ou trocar por uma edição antiga com fac-símile.
+**Via Láctea, XIII (Bilac).** As palavras são iguais às da fonte, mas o Wikisource não informa a edição, usa grafia moderna e não separa as estrofes. A divisão 4-4-3-3 foi posta por mim. A fonte também tem um erro tipográfico evidente, mantido: `direi:”Amai` (aspas de fechar, sem espaço). Aceito assim; trocar por uma edição com fac-símile continua possível.
 
 ## Conferidos, com ressalva
 
@@ -42,10 +94,8 @@ Nos nove primeiros, a transcrição do Wikisource difere da página impressa que
 
 ## Não incluídos
 
-- **João Cabral de Melo Neto**: os PDFs de trecho da editora recusaram o acesso (erro 403).
-- **Pablo Neruda**: o PDF da editora só traz o prólogo, sem poemas.
-- **Clarice Lispector**: não encontrei página da editora com trecho.
-- **Cecília Meireles, Manuel Bandeira e Jorge Luis Borges**: não pesquisados neste lote.
+- **Pablo Neruda** e **Jorge Luis Borges**: ver os lotes 2 a 6.
+- **João Cabral, Clarice, Cecília Meireles e Manuel Bandeira**: entraram depois, como trechos curtos.
 
 # Etapa 1 (teste)
 

@@ -12,7 +12,7 @@ tom: "melancólico"
 fonte: "Obras de Manoel Antonio Alvares de Azevedo, t. I, 1862, p. 343-344 (Wikisource, pt), corrigida pelo fac-símile"
 link: "https://pt.wikisource.org/w/index.php?title=Se_eu_morresse_amanh%C3%A3&oldid=308873"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original

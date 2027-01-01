@@ -12,7 +12,7 @@ tom: "irônico"
 fonte: "Paulicea desvairada, São Paulo, 1922, p. 105-106 (Wikisource, pt), corrigida pelo fac-símile"
 link: "https://pt.wikisource.org/w/index.php?title=Paulicea_Desvairada/Paisagem_n._3&oldid=563345"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original

@@ -12,7 +12,7 @@ tom: "irônico"
 fonte: "Poesias completas, Rio de Janeiro: Livraria Garnier, 1902, p. 292 (Wikisource, pt), corrigida pelo fac-símile"
 link: "https://pt.wikisource.org/w/index.php?title=Circulo_vicioso&oldid=566267"
 tradutor: ""
-conferido: false
+conferido: true
 ---
 
 ## Original
