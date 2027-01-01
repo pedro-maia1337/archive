@@ -3,7 +3,7 @@
  * Partículas são função do tempo, sem estado: a rolagem pode repintar sem adiantar a cena.
  * O tempo `q` anda em passos de 130 ms. Cada ponto mede 2px na tela.
  */
-export const MOVIMENTOS = ['agua', 'estrelas', 'nevoa', 'balanco', 'luz', 'chuva', 'neve', 'folhas', 'petalas', 'brasas', 'areia', 'vento', 'aves', 'morcegos'] as const;
+export const MOVIMENTOS = ['agua', 'estrelas', 'nevoa', 'balanco', 'luz', 'chuva', 'neve', 'folhas', 'petalas', 'brasas', 'areia', 'vento', 'aves', 'morcegos', 'cadentes'] as const;
 export type Movimento = (typeof MOVIMENTOS)[number];
 
 /** Número fixo de 0 a 1 para a partícula i e a propriedade k. */
@@ -27,7 +27,7 @@ const MORCEGO = [
 ];
 
 /** Os que desenham partículas; os outros mexem na própria gravura. */
-export const SOLTOS: readonly Movimento[] = ['chuva', 'neve', 'folhas', 'petalas', 'brasas', 'areia', 'vento', 'aves', 'morcegos'];
+export const SOLTOS: readonly Movimento[] = ['chuva', 'neve', 'folhas', 'petalas', 'brasas', 'areia', 'vento', 'aves', 'morcegos', 'cadentes'];
 
 /** Pinta as partículas sobre a gravura já em pontos. `luz`: cena clara no escuro; `corte`: recorte da gravura, para nada sair dela. */
 export function particulas(quais: Set<string>, d: Uint32Array, W: number, H: number, q: number, cor: number, luz: boolean, corte?: Float32Array) {
@@ -76,6 +76,13 @@ export function particulas(quais: Set<string>, d: Uint32Array, W: number, H: num
   if (quais.has('vento')) for (let i = quantas(900); i--;) {
     const v = 4 + acaso(i, 1) * 5, n = 8 + acaso(i, 2) * 16, x = volta(acaso(i, 3) * W + q * v, W + 30) - 4, y = acaso(i, 4) * H;
     for (let k = 0; k < n; k++) if ((k + i) % 5) claro(x - k, y + Math.sin((x - k) / 26 + i) * 5);
+  }
+  // estrelas cadentes: cada uma risca o céu por dois segundos e some por uns dez
+  if (quais.has('cadentes')) for (let i = Math.max(3, Math.round(W / 110)); i--;) {
+    const q0 = q + acaso(i, 1) * 90, ciclo = Math.floor(q0 / 90), passo = q0 % 90;
+    if (passo > 18) continue;
+    const x = acaso(i, ciclo % 50 + 2) * W + passo * 4, y = acaso(i, ciclo % 50 + 60) * H * 0.35 + passo * 1.8;
+    for (let k = 0; k < Math.min(passo * 3, 22, (18 - passo) * 6); k++) claro(x - k * 1.1, y - k * 0.5);
   }
   if (quais.has('morcegos')) for (let i = Math.max(3, Math.round(W / 130)); i--;) {
     const x = volta(acaso(i, 1) * W + q * (1.1 + acaso(i, 2)) * (i % 2 ? 1 : -1), W + 30) - 15;

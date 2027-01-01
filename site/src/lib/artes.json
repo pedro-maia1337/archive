@@ -1,4 +1,64 @@
 {
+ "alberto-caeiro/o-meu-olhar-e-nitido-como-um-girassol": {
+  "topo": {
+   "alt": "Girassóis abertos, em fila.",
+   "movimento": [
+    "balanco"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Girassol"
+    ],
+    "obra": "Hans Simon Holtzbecker, Gottorfer Codex, 1649–1659",
+    "link": "https://commons.wikimedia.org/wiki/File:Gc4_helianthus_annuus.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um girassol aberto, com folhas largas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.5,
+    0.95,
+    0.94,
+    0.88,
+    0.88,
+    0.89,
+    0.92,
+    0.92,
+    0.92,
+    0.92,
+    0.9,
+    0.9,
+    0.86,
+    0.89,
+    0.95,
+    0.95,
+    0.96,
+    0.95,
+    0.94,
+    0.98,
+    1,
+    1,
+    1,
+    1,
+    0.99,
+    0.98,
+    0.97,
+    0.94,
+    0.1
+   ]
+  },
+  "ornamento": {
+   "w": 60,
+   "h": 62
+  }
+ },
  "alberto-caeiro/o-tejo-e-mais-belo": {
   "topo": {
    "alt": "Naus e barcos no porto de Lisboa.",
@@ -122,6 +182,60 @@
    "h": 60
   }
  },
+ "almeida-garrett/barca-bella": {
+  "topo": {
+   "alt": "Um barco entre as ondas.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O barco do piloto"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_33.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um barco a remo nas ondas, à noite, com a lua entre nuvens.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
  "alphonsus-de-guimaraens/ismalia": {
   "topo": {
    "alt": "A lua entre nuvens e a luz dela na água."
@@ -182,6 +296,69 @@
   "ornamento": {
    "w": 55,
    "h": 53
+  }
+ },
+ "aluisio-azevedo/o-cortico-acordava": {
+  "topo": {
+   "alt": "Sobrados de muitas janelas numa rua de comércio.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rua do Crespo, no Recife"
+    ],
+    "obra": "Emil Bauch, c. 1852",
+    "link": "https://commons.wikimedia.org/wiki/File:Emil_Bauch_-_Rua_do_Crespo_-_Pernambuco.jpg"
+   },
+   {
+    "legendas": [
+     "O acendedor de lampiões"
+    ],
+    "obra": "Jean-Baptiste Debret, c. 1820",
+    "link": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Debret_Coleta_de_esmolas_para_irmandades_(acendedor_de_lampi%C3%B5es).png"
+   }
+  ],
+  "lateral": {
+   "alt": "Gente diante das portas de uma rua do Rio de Janeiro, sob um lampião.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 375,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.92
+   ]
   }
  },
  "alvaro-de-campos/tabacaria": {
@@ -278,8 +455,133 @@
    ]
   },
   "ornamento": {
-   "w": 50,
+   "w": 46,
    "h": 60
+  }
+ },
+ "antero-de-quental/o-palacio-da-ventura": {
+  "topo": {
+   "alt": "Um castelo no alto de um rochedo, entre nuvens.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O castelo na montanha",
+     "O cavaleiro diante do castelo"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_5.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um cavaleiro de manto diante de um castelo claro, no alto de um penhasco.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.72,
+    0.35,
+    0.3
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
+ "antero-de-quental/oceano-nox": {
+  "topo": {
+   "alt": "O mar à noite, com um navio parado ao longe.",
+   "agua": true,
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O navio ao luar"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_20.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A lua entre névoa, sobre um mar vazio e um navio distante.",
+   "movimento": [
+    "agua",
+    "luz"
+   ],
+   "brilho": [
+    0.76,
+    0.2,
+    0.35
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "anton-tchekhov/o-mar-em-oreanda": {
@@ -512,13 +814,6 @@
     ],
     "obra": "Louis Figuier, The Vegetable World, Londres, 1869",
     "link": "https://archive.org/details/vegetableworldbe00figu/page/n82"
-   },
-   {
-    "legendas": [
-     "Pantera-negra"
-    ],
-    "obra": "Brehms Tierleben, v. 1, Leipzig, 1893",
-    "link": "https://archive.org/details/brehmstierlebena001breh/page/n540"
    }
   ],
   "lateral": {
@@ -556,10 +851,6 @@
     0.9,
     0.87
    ]
-  },
-  "ornamento": {
-   "w": 60,
-   "h": 47
   }
  },
  "castro-alves/o-gondoleiro-do-amor": {
@@ -662,9 +953,121 @@
    ]
   }
  },
+ "castro-alves/o-navio-negreiro-iv": {
+  "topo": {
+   "alt": "Homens, mulheres e crianças amontoados no porão de um navio negreiro.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.3,
+    2.2
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O navio negreiro"
+    ],
+    "obra": "Johann Moritz Rugendas, c. 1830",
+    "link": "https://commons.wikimedia.org/wiki/File:Navio_Negreiro_by_Johann_Moritz_Rugendas_(1830)_(no_borders).jpg"
+   },
+   {
+    "legendas": [
+     "O navio à noite"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_18.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Marinheiros com uma lanterna entre pessoas escravizadas, no porão do navio.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.52,
+    0.22,
+    0.45
+   ],
+   "w": 300,
+   "h": 405,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.91,
+    0.84
+   ]
+  },
+  "segunda": {
+   "alt": "A proa de um navio corta ondas escuras.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 400,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.84
+   ]
+  }
+ },
  "cesario-verde/de-tarde": {
   "topo": {
-   "alt": "Árvores, rochas e um vale à tarde."
+   "alt": "Uma mulher de saia clara e bois à sombra das árvores, à tarde."
   },
   "origens": [
    {
@@ -719,8 +1122,8 @@
    ]
   },
   "ornamento": {
-   "w": 62,
-   "h": 59
+   "w": 56,
+   "h": 54
   }
  },
  "charles-baudelaire/a-une-passante": {
@@ -752,38 +1155,38 @@
   ],
   "lateral": {
    "alt": "Uma mulher de vestido escuro e touca, de perfil.",
-   "w": 210,
-   "h": 435,
+   "w": 270,
+   "h": 440,
    "alcance": [
     0,
-    0.69,
-    0.74,
-    0.77,
-    0.78,
-    0.79,
-    0.79,
-    0.78,
-    0.79,
-    0.79,
-    0.79,
-    0.76,
-    0.75,
-    0.79,
-    0.79,
-    0.79,
-    0.79,
-    0.79,
-    0.77,
-    0.77,
-    0.77,
-    0.74,
-    0.7,
+    0.55,
+    0.59,
+    0.61,
+    0.61,
+    0.63,
+    0.63,
+    0.63,
+    0.63,
+    0.63,
+    0.63,
+    0.6,
+    0.61,
+    0.67,
     0.71,
-    0.68,
-    0.69,
+    0.74,
+    0.75,
+    0.76,
+    0.77,
     0.79,
-    0.78,
-    0.78
+    0.8,
+    0.8,
+    0.8,
+    0.81,
+    0.82,
+    0.82,
+    0.81,
+    0.84,
+    0.83
    ]
   },
   "segunda": {
@@ -823,8 +1226,8 @@
    ]
   },
   "ornamento": {
-   "w": 15,
-   "h": 55
+   "w": 22,
+   "h": 57
   }
  },
  "charles-baudelaire/l-albatros": {
@@ -924,6 +1327,122 @@
   "ornamento": {
    "w": 45,
    "h": 55
+  }
+ },
+ "charles-baudelaire/l-homme-et-la-mer": {
+  "topo": {
+   "alt": "Um navio minúsculo entre ondas enormes.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O navio na tempestade",
+     "No cesto da gávea"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_05.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem sozinho no alto do mastro, sobre o mar revolto.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
+ "charles-baudelaire/recueillement": {
+  "topo": {
+   "alt": "Alguém sentado numa rocha à beira do rio, diante de torres e mastros, à noite.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O rio e a cidade"
+    ],
+    "obra": "Gustave Doré, London: A Pilgrimage, 1872",
+    "link": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_07.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Alguém sentado à margem do rio olha a cidade sob a lua.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.32,
+    0.12,
+    0.35
+   ],
+   "w": 300,
+   "h": 375,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.92
+   ]
   }
  },
  "dante-alighieri/francesca-da-rimini": {
@@ -1076,7 +1595,7 @@
    ]
   },
   "ornamento": {
-   "w": 46,
+   "w": 43,
    "h": 58
   }
  },
@@ -1270,6 +1789,125 @@
    ]
   }
  },
+ "eduard-moerike/um-mitternacht": {
+  "topo": {
+   "alt": "Uma cidade escura à beira da água, sob estrelas.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O porto à meia-noite"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_28.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A lua e as estrelas sobre uma cidade adormecida, com a luz na água.",
+   "movimento": [
+    "agua",
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
+ "federico-garcia-lorca/cancion-de-jinete": {
+  "topo": {
+   "alt": "Um cavaleiro a caminho de torres ao longe.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O cavaleiro diante do castelo",
+     "O cavaleiro e os mortos"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_3.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um cavaleiro sob a lua, diante de mortos no caminho, com uma torre ao fundo.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.32,
+    0.14,
+    0.35
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
  "fernando-pessoa/autopsicografia": {
   "topo": {
    "alt": "Uma locomotiva a vapor sobre os trilhos."
@@ -1329,6 +1967,70 @@
   "ornamento": {
    "w": 47,
    "h": 57
+  }
+ },
+ "fernando-pessoa/mar-portugues": {
+  "topo": {
+   "alt": "Um navio adernado entre ondas altas.",
+   "agua": true,
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O navio entre as ondas"
+    ],
+    "obra": "Frederick William Beechey, A Voyage of Discovery towards the North Pole, Londres, 1843",
+    "link": "https://commons.wikimedia.org/wiki/File:A_voyage_of_discovery_towards_the_North_Pole_-_performed_in_His_Majesty's_ships_Dorothea_and_Trent%2C_under_the_command_of_Captain_David_Buchan%2C_R.N%3B_1818_-_to_which_is_added%2C_a_summary_of_all_the_early_(14593078660).jpg"
+   },
+   {
+    "legendas": [
+     "Marinheiros diante do horizonte"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_14.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Marinheiros nas cordas do navio olham o sol baixo no mar.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "fiodor-dostoievski/noites-brancas": {
@@ -1496,42 +2198,42 @@
   ],
   "lateral": {
    "alt": "Uma haste de açucenas abertas.",
-   "w": 300,
+   "w": 215,
    "h": 435,
    "alcance": [
-    0.63,
-    0.69,
-    0.69,
-    0.69,
-    0.76,
-    0.85,
-    0.84,
-    0.93,
-    0.92,
-    0.87,
-    0.7,
-    0.77,
-    0.76,
-    0.7,
-    0.72,
-    0.77,
-    0.74,
-    0.96,
-    0.92,
-    0.88,
-    0.83,
-    0.77,
-    0.72,
+    0.48,
+    0.57,
+    0.57,
+    0.57,
     0.68,
-    0.65,
-    0.65,
-    0.63,
-    0.61,
-    0.58
+    0.79,
+    0.79,
+    0.91,
+    0.89,
+    0.82,
+    0.8,
+    0.68,
+    0.68,
+    0.67,
+    0.64,
+    0.69,
+    0.94,
+    0.94,
+    0.9,
+    0.83,
+    0.76,
+    0.73,
+    0.62,
+    0.56,
+    0.52,
+    0.51,
+    0.49,
+    0.46,
+    0.42
    ]
   },
   "ornamento": {
-   "w": 77,
+   "w": 73,
    "h": 62
   }
  },
@@ -1717,7 +2419,7 @@
  },
  "franz-kafka/die-verwandlung": {
   "topo": {
-   "alt": "Uma cama desfeita num quarto escuro."
+   "alt": "Uma velha com uma vela acorda duas mulheres na cama, num quarto escuro."
   },
   "origens": [
    {
@@ -1807,10 +2509,6 @@
     0.83,
     0
    ]
-  },
-  "ornamento": {
-   "w": 19,
-   "h": 50
   }
  },
  "franz-kafka/kleine-fabel": {
@@ -1873,6 +2571,127 @@
   "ornamento": {
    "w": 104,
    "h": 39
+  }
+ },
+ "friedrich-hoelderlin/haelfte-des-lebens": {
+  "topo": {
+   "alt": "Um lago escuro junto da mata.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O lago na mata"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_4.jpg"
+   },
+   {
+    "legendas": [
+     "O cisne"
+    ],
+    "obra": "Thomas Bewick, Yale Center for British Art",
+    "link": "https://commons.wikimedia.org/wiki/File:Thomas_Bewick_-_%22The_Mute_Swan%22_or_%22Tame_Swan%22_-_B1994.4.673_-_Yale_Center_for_British_Art.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um cisne num lago, diante da folhagem.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 262,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.76
+   ]
+  },
+  "ornamento": {
+   "w": 77,
+   "h": 53
+  }
+ },
+ "georg-trakl/verfall": {
+  "topo": {
+   "alt": "Galhos sem folhas diante de torres, ao entardecer.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O jardim ao entardecer"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_2.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Duas figuras de manto num jardim de árvores nuas, com uma torre ao fundo.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "giacomo-leopardi/alla-luna": {
@@ -1941,6 +2760,138 @@
     0.89,
     0.87
    ]
+  }
+ },
+ "giovanni-pascoli/il-gelsomino-notturno": {
+  "topo": {
+   "alt": "Árvores sob nuvens, com o luar entre elas.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A mata à noite"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_12.jpg"
+   },
+   {
+    "legendas": [
+     "Bela-da-noite"
+    ],
+    "obra": "Álbum botânico, 1596–1610, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Nachtschone_(Mirabilis_jalapa)_Schoone_bij_nachte._Jasminum_hispanicum._Belle_de_nuit._merveilles_du_perou._(titel_op_object)%2C_RP-T-BR-2017-1-10-94.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A bela-da-noite, com flores abertas e botões.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 410,
+   "alcance": [
+    0,
+    0.48,
+    0.48,
+    0.65,
+    0.85,
+    0.85,
+    0.81,
+    0.87,
+    0.87,
+    0.86,
+    0.89,
+    0.79,
+    0.86,
+    0.91,
+    0.93,
+    0.83,
+    0.82,
+    0.72,
+    0.8,
+    0.9,
+    0.94,
+    0.92,
+    0.79,
+    0.49,
+    0.5,
+    0.51,
+    0.51,
+    0.51,
+    0.48
+   ]
+  },
+  "ornamento": {
+   "w": 49,
+   "h": 48
+  }
+ },
+ "giovanni-pascoli/x-agosto": {
+  "topo": {
+   "alt": "O céu cheio de estrelas.",
+   "movimento": [
+    "estrelas",
+    "cadentes"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A contemplação dos céus"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n703"
+   },
+   {
+    "legendas": [
+     "Andorinha"
+    ],
+    "obra": "Johan Teyler, 1688–1698",
+    "link": "https://commons.wikimedia.org/wiki/File:Bijeneter_op_een_boomstronk_en_zwaluw_op_een_tak.jpeg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma andorinha pousada num ramo.",
+   "w": 300,
+   "h": 310,
+   "alcance": [
+    0,
+    0.57,
+    0.62,
+    0.62,
+    0.57,
+    0.55,
+    0.59,
+    0.62,
+    0.65,
+    0.67,
+    0.68,
+    0.7,
+    0.7,
+    0.72,
+    0.73,
+    0.75,
+    0.77,
+    0.78,
+    0.8,
+    0.88,
+    0.93,
+    0.95,
+    0.95,
+    0.89,
+    0.91,
+    0.94,
+    0.97,
+    0.98,
+    0.88
+   ]
+  },
+  "ornamento": {
+   "w": 42,
+   "h": 62
   }
  },
  "goncalves-dias/cancao-do-exilio": {
@@ -2064,12 +3015,68 @@
     0.88,
     0.85,
     0.79,
-    0.99
+    0.47
    ]
   },
   "ornamento": {
    "w": 72,
    "h": 59
+  }
+ },
+ "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro": {
+  "topo": {
+   "alt": "As cordas de uma harpa.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A harpista"
+    ],
+    "obra": "A partir de Melchior Lorck",
+    "link": "https://commons.wikimedia.org/wiki/File:Turkish_woman_playing_the_harp%2C_Melchior_Lorich%2C_17th_century.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher sentada toca uma harpa enorme, junto de uma cortina.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 420,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.89,
+    0.87
+   ]
   }
  },
  "gustavo-adolfo-becquer/volveran-las-obscuras-golondrinas": {
@@ -2133,7 +3140,7 @@
   },
   "ornamento": {
    "w": 93,
-   "h": 56
+   "h": 53
   }
  },
  "heinrich-heine/die-lore-ley": {
@@ -2244,6 +3251,63 @@
     0.95,
     0.93,
     0.84
+   ]
+  }
+ },
+ "heinrich-heine/ein-fichtenbaum": {
+  "topo": {
+   "alt": "Palmeiras contra o céu.",
+   "movimento": [
+    "areia"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Paisagem dos trópicos",
+     "Paisagem das regiões polares"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n52"
+   }
+  ],
+  "lateral": {
+   "alt": "Abetos numa encosta, junto de uma torrente.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -2390,13 +3454,6 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n399"
-   },
-   {
-    "legendas": [
-     "Paisagem de inverno"
-    ],
-    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
-    "link": "https://archive.org/details/atmosphere00flamiala/page/n249"
    }
   ],
   "lateral": {
@@ -2470,10 +3527,79 @@
     0.9,
     0.87
    ]
+  }
+ },
+ "johann-wolfgang-von-goethe/selige-sehnsucht": {
+  "topo": {
+   "alt": "Uma vela acesa no escuro.",
+   "movimento": [
+    "luz",
+    "brasas"
+   ],
+   "brilho": [
+    0.49,
+    0.28,
+    0.9
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O Amor diante da vela"
+    ],
+    "obra": "Otto van Veen, Amorum emblemata, Antuérpia, 1608",
+    "link": "https://archive.org/details/amorumemblemataf00veen/page/n122"
+   },
+   {
+    "legendas": [
+     "Mariposa urânia"
+    ],
+    "obra": "Charles d’Orbigny, Dictionnaire universel d’histoire naturelle, Paris",
+    "link": "https://commons.wikimedia.org/wiki/File:Urania_riphaeus_(dorsal).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mariposa de asas abertas.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 225,
+   "alcance": [
+    0,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.96,
+    0.94,
+    0.93,
+    0.91,
+    0.9,
+    0.89,
+    0.87,
+    0.86,
+    0.84,
+    0.81,
+    0.83,
+    0.83,
+    0.84,
+    0.85,
+    0.84,
+    0.85,
+    0.82,
+    0.83,
+    0.82,
+    0.84,
+    0.84,
+    0.86,
+    0.87,
+    0.87
+   ]
   },
   "ornamento": {
-   "w": 30,
-   "h": 45
+   "w": 79,
+   "h": 60
   }
  },
  "john-keats/la-belle-dame-sans-merci": {
@@ -2585,6 +3711,185 @@
    ]
   }
  },
+ "jose-de-espronceda/cancion-del-pirata": {
+  "topo": {
+   "alt": "Navios de velas abertas em combate no mar.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O corsário Petrel"
+    ],
+    "obra": "Gravura americana, c. 1863",
+    "link": "https://commons.wikimedia.org/wiki/File:%22Destruction_of_the_Privateer_Petrel_by_the_St._Lawrence.%22.jpg"
+   },
+   {
+    "legendas": [
+     "O Ark Royal"
+    ],
+    "obra": "Gravura inglesa, 1587",
+    "link": "https://commons.wikimedia.org/wiki/File:Ark-Royal-1587.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um navio armado, de velas cheias e bandeiras ao vento.",
+   "movimento": [
+    "agua",
+    "vento"
+   ],
+   "w": 300,
+   "h": 262,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.76
+   ]
+  }
+ },
+ "joseph-von-eichendorff/mondnacht": {
+  "topo": {
+   "alt": "A lua por trás da copa das árvores.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A lua entre as árvores",
+     "A noite no campo"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_4.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O clarão da lua sobre colinas e um campo florido.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.35,
+    0.42,
+    0.4
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
+ "lautreamont/vieil-ocean": {
+  "topo": {
+   "alt": "Ondas que se enrolam umas nas outras.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "As ondas",
+     "O navio na tempestade"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_18.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O oceano inteiro em ondas, e um navio minúsculo no meio.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
  "liev-tolstoi/o-ceu-de-austerlitz": {
   "topo": {
    "alt": "Cavaleiros e soldados na batalha de Austerlitz."
@@ -2683,10 +3988,6 @@
     0.91,
     0.81
    ]
-  },
-  "ornamento": {
-   "w": 102,
-   "h": 44
   }
  },
  "lima-barreto/a-patria-que-quisera-ter": {
@@ -2774,37 +4075,37 @@
   "lateral": {
    "alt": "O Cupido diante da chama de uma vela.",
    "w": 300,
-   "h": 435,
+   "h": 300,
    "alcance": [
-    0.98,
-    0.98,
-    0.96,
-    0.96,
-    0.94,
-    0.91,
-    0.93,
-    0.93,
-    0.94,
-    0.95,
-    0.93,
-    0.9,
-    0.91,
-    0.91,
     0.95,
     0.97,
     0.97,
-    0.95,
-    0.95,
-    0.93,
+    0.96,
+    0.96,
+    0.96,
     0.94,
-    0.95,
-    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
     0.95,
     0.95,
     0.92,
-    0.9,
-    0.9,
-    0.87
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
    ]
   },
   "ornamento": {
@@ -2861,10 +4162,6 @@
     0.9,
     0.87
    ]
-  },
-  "ornamento": {
-   "w": 42,
-   "h": 42
   }
  },
  "luis-de-camoes/o-adamastor": {
@@ -2894,37 +4191,37 @@
   "lateral": {
    "alt": "O gigante de cabelos crespos sai dos rochedos, sobre o mar.",
    "w": 300,
-   "h": 200,
+   "h": 245,
    "alcance": [
     0.96,
-    0.97,
     0.98,
-    0.97,
-    0.96,
-    0.95,
+    0.98,
     0.96,
     0.96,
-    0.95,
+    0.96,
+    0.96,
     0.94,
     0.92,
     0.9,
-    0.91,
     0.92,
     0.93,
     0.93,
     0.93,
-    0.92,
     0.93,
     0.94,
     0.95,
     0.95,
     0.93,
+    0.9,
+    0.89,
     0.91,
-    0.89,
-    0.89,
-    0.89,
-    0.87,
-    0.71
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.96,
+    0.75
    ]
   }
  },
@@ -2984,10 +4281,6 @@
     0.9,
     0.87
    ]
-  },
-  "ornamento": {
-   "w": 63,
-   "h": 33
   }
  },
  "marcel-proust/la-petite-madeleine": {
@@ -3373,6 +4666,63 @@
    ]
   }
  },
+ "mikhail-lermontov/saio-sozinho-para-a-estrada": {
+  "topo": {
+   "alt": "Um caminho de pedra que brilha no escuro.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Dois homens na estrada, à noite"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_36.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um caminho de pedras à noite, com luzes ao longe e homens que partem.",
+   "movimento": [
+    "estrelas",
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
  "paul-verlaine/chanson-d-automne": {
   "topo": {
    "alt": "Galhos tortos e folhas de uma árvore velha."
@@ -3406,33 +4756,33 @@
    "h": 435,
    "alcance": [
     0,
+    0,
     0.99,
-    0.24,
+    0.78,
     0.78,
     0.81,
-    0.81,
     0.82,
     0.77,
     0.77,
     0.77,
     0.77,
-    0.82,
-    0.89,
+    0.77,
+    0.88,
     0.91,
     0.92,
     0.92,
-    0.92,
+    0.91,
     0.92,
     0.88,
     0.94,
-    0.95,
-    0.97,
-    0.97,
-    0.97,
-    0.97,
     0.94,
-    0.89,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
     1,
+    0,
     0
    ]
   },
@@ -3597,6 +4947,62 @@
    "h": 55
   }
  },
+ "rainer-maria-rilke/blaue-hortensie": {
+  "topo": {
+   "alt": "Flores de hortênsia.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Hortênsia"
+    ],
+    "obra": "Siebold e Zuccarini, Flora Japonica, Leiden, 1835–1870",
+    "link": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_SZ53.png"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma hortênsia em flor, com folhas largas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 359,
+   "alcance": [
+    0.99,
+    0.81,
+    0.82,
+    0.92,
+    0.94,
+    0.95,
+    0.97,
+    0.98,
+    0.93,
+    0.84,
+    0.79,
+    0.77,
+    0.77,
+    0.77,
+    0.77,
+    0.81,
+    0.86,
+    0.96,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.66,
+    0.65,
+    0.64
+   ]
+  }
+ },
  "rainer-maria-rilke/der-panther": {
   "topo": {
    "alt": "A pantera vai e volta atrás das barras."
@@ -3682,10 +5088,6 @@
     0.94,
     0.76
    ]
-  },
-  "ornamento": {
-   "w": 60,
-   "h": 47
   }
  },
  "rainer-maria-rilke/herbst": {
@@ -3851,7 +5253,7 @@
    ]
   },
   "ornamento": {
-   "w": 43,
+   "w": 35,
    "h": 62
   }
  },
@@ -3912,8 +5314,72 @@
    ]
   },
   "ornamento": {
-   "w": 76,
-   "h": 61
+   "w": 68,
+   "h": 53
+  }
+ },
+ "stephane-mallarme/brise-marine": {
+  "topo": {
+   "alt": "Um navio inclinado entre ondas, na tempestade.",
+   "agua": true,
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O naufrágio"
+    ],
+    "obra": "Gustave Doré, c. 1860",
+    "link": "https://commons.wikimedia.org/wiki/File:Corsaire_-Shipwreck_by_Gustav_Dore_-circa_1860.jpg"
+   },
+   {
+    "legendas": [
+     "O marinheiro e as aves"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_22.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem debruçado na borda do navio, com aves sobre o mar.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "walt-whitman/a-noiseless-patient-spider": {
@@ -4135,6 +5601,68 @@
    ]
   }
  },
+ "william-blake/london": {
+  "topo": {
+   "alt": "Gente de chapéu e xale numa rua escura.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Londres à noite",
+     "Gente sem abrigo"
+    ],
+    "obra": "Gustave Doré, London: A Pilgrimage, 1872",
+    "link": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_08.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Pessoas dormem no chão da rua, sob um lampião, e um homem de cartola as observa.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.24,
+    0.2,
+    0.35
+   ],
+   "w": 300,
+   "h": 365,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.92
+   ]
+  }
+ },
  "william-blake/the-sick-rose": {
   "topo": {
    "alt": "Nuvens de tempestade numa noite de lua.",
@@ -4198,8 +5726,8 @@
    ]
   },
   "ornamento": {
-   "w": 69,
-   "h": 62
+   "w": 56,
+   "h": 54
   }
  },
  "william-blake/the-tyger": {

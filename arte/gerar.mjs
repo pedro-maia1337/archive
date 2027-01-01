@@ -47,9 +47,9 @@ function original(fonte) {
   const arquivo = path.join(ORIGINAIS, fonte.replace(/[^\p{L}\p{N}.-]+/gu, '_').slice(0, 140) + '.img');
   if (fs.existsSync(arquivo)) return arquivo;
   if (!baixando.has(fonte)) baixando.set(fonte, (async () => {
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 8; i++) {
       // o Commons recusa tamanho maior que o do arquivo: tenta os menores, que ele já tem prontos
-      const r = await fetch(endereco(fonte, [1600, 1280, 960][i % 3]), { headers: AGENTE, signal: AbortSignal.timeout(45000) }).catch(() => null);
+      const r = await fetch(endereco(fonte, [1600, 1280, 960, 500][i % 4]), { headers: AGENTE, signal: AbortSignal.timeout(45000) }).catch(() => null);
       if (r?.ok) { fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); return arquivo; }
       await new Promise((ok) => setTimeout(ok, 1000 * (+(r?.headers.get('retry-after') ?? 0) || 3 * (i + 1))));
     }
@@ -75,11 +75,20 @@ async function semBeira(img) {
   return sharp(await img.extract({ left: a + folga, top: 0, width: b - a + 1 - 2 * folga, height: h }).toBuffer());
 }
 
+/** Apaga rótulos impressos dentro do desenho. Cada traço é uma linha em frações da imagem inteira: [grossura, [x, y], …]. */
+async function semLetras(img, tracos, width, height) {
+  const fundo = await img.clone().median(Math.round(height / 45) | 1).blur(1.2).toBuffer();
+  const svg = `<svg width="${width}" height="${height}">${tracos.map(([g, ...p]) => `<path fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="${g * height}" d="M${p.map(([x, y]) => `${x * width} ${y * height}`).join('L')}"/>`).join('')}</svg>`;
+  const mancha = await sharp(fundo).ensureAlpha().composite([{ input: Buffer.from(svg), blend: 'dest-in' }]).png().toBuffer();
+  return sharp(await img.composite([{ input: mancha }]).png().toBuffer());
+}
+
 /** Recorta (frações da imagem), gira, espelha e reduz. Devolve o tom de 0 a 1, com preto e branco esticados. */
 async function tons(r, W, H, encaixe, emenda = false) {
   let img = sharp(await original(r.fonte)).rotate().flatten({ background: '#fff' });
   const { width, height } = await sharp(await img.toBuffer()).metadata();
   img = sharp(await img.toBuffer());
+  if (r.apaga) img = await semLetras(img, r.apaga, width, height);
   const [x, y, w, h] = r.corte ?? [0, 0, 1, 1];
   img = img.extract({ left: Math.round(x * width), top: Math.round(y * height), width: Math.round(w * width), height: Math.round(h * height) });
   if (r.gira) img = sharp(await img.rotate(r.gira, { background: '#fff' }).toBuffer());
@@ -139,7 +148,7 @@ async function topo(r, arquivo) {
     const rugas = 0.05 * Math.sin(x / 31) + 0.04 * Math.sin(x / 13 + 2) + 0.03 * Math.sin(x / 71 + 1);
     let v = suave((y / H - rugas - 0.03) / ceu);
     if (solto) v = solto[j] * (r.sozinho && volta ? 0 : 1);
-    else if (r.sozinho) v *= suave(Math.min(x - inicio, inicio + L - x) / 70);
+    else if (r.sozinho) v *= suave(Math.min(x - inicio, inicio + L - x) / Math.min(70, L / 6));
     m[i] = v;
   }
   await gravar(arquivo, t, m, W, H);
@@ -165,6 +174,23 @@ async function lateral(r, arquivo) {
   return { w: W, h: H, alcance };
 }
 
+/** Tira as ilhas pequenas da máscara (menos de 4% da maior): restos de outro desenho em volta da figura. */
+function semCiscos(m, W, H) {
+  const visto = new Uint8Array(m.length), ilhas = [];
+  for (let i = 0; i < m.length; i++) if (m[i] > 0.5 && !visto[i]) {
+    const ilha = [i]; visto[i] = 1;
+    for (let k = 0; k < ilha.length; k++) {
+      const x = ilha[k] % W, y = (ilha[k] / W) | 0;
+      for (let b = Math.max(0, y - 1); b <= Math.min(H - 1, y + 1); b++) for (let a = Math.max(0, x - 1); a <= Math.min(W - 1, x + 1); a++) {
+        const j = b * W + a; if (m[j] > 0.5 && !visto[j]) { visto[j] = 1; ilha.push(j); }
+      }
+    }
+    ilhas.push(ilha);
+  }
+  const maior = Math.max(...ilhas.map((l) => l.length));
+  for (const l of ilhas) if (l.length < maior * 0.04) for (const i of l) m[i] = 0;
+}
+
 /** Figura pequena já em pontos, na cor do filete. */
 async function ornamento(r, arquivo) {
   const H = 62, a = await tons(r, r.largura ?? 62, H, 'inside'), p = r.contorno && (await poligono(r.contorno, a.W, a.H, 1));
@@ -172,6 +198,7 @@ async function ornamento(r, arquivo) {
   // sombra: só o que é mais escuro que o limiar, em silhueta clara
   if (r.sombra) { m = m.map((_, i) => +(a.t[i] < r.sombra)); a.t.fill(1); }
   if (p) m = m.map((v, i) => v * p[i]);
+  semCiscos(m, a.W, a.H);
   let n = [[0]];
   for (let k = 1; k < 8; k *= 2) n = [...n.map((l) => [...l.map((v) => 4 * v), ...l.map((v) => 4 * v + 2)]), ...n.map((l) => [...l.map((v) => 4 * v + 3), ...l.map((v) => 4 * v + 1)])];
   const b = Buffer.alloc(a.W * a.H * 4);

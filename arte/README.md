@@ -11,6 +11,7 @@ As gravuras em pontos de cada texto nascem aqui. As regras estão em `DESIGN.md`
 ## Peças
 
 - **topo**: a cena da placa. Repete em espelho até preencher a largura, e se desfaz para cima.
+- **apaga** (em qualquer peça): tira rótulos impressos dentro do desenho. Lista de traços `[grossura, [x, y], …]`, em frações da imagem inteira.
 - **lateral**: a gravura que invade a página. O texto corre em degraus ao lado do contorno dela.
 - **segunda** e **terceira**: acompanham a continuação do original e a tradução. Opcionais.
 - **ornamento**: a figura pequena dos dois lados do título. Opcional.
@@ -30,6 +31,7 @@ As gravuras em pontos de cada texto nascem aqui. As regras estão em `DESIGN.md`
 | `brasas` | Sobem e se apagam |
 | `areia`, `vento` | Riscos que correm: perto do chão ou na cena toda |
 | `aves`, `morcegos` | Cruzam o céu |
+| `cadentes` | Estrelas cadentes, uma ou outra |
 
 Dá para juntar dois: `["agua", "estrelas"]`. O desenho de cada um está em `site/src/lib/movimento.ts`. Todos param com `prefers-reduced-motion`.
 
