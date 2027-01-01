@@ -3,6 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getEntry } from 'astro:content';
 import Base from '../../../../layouts/Base.astro';
 import Gravura from '../../../../components/Gravura.astro';
+import ArteDoTexto from '../../../../components/leitor/ArteDoTexto.astro';
 import Assinatura from '../../../../components/leitor/Assinatura.astro';
 import BateauIvre from '../../../../components/leitor/BateauIvre.astro';
 import Painel from '../../../../components/leitor/Painel.astro';
@@ -11,6 +12,7 @@ import Traducao from '../../../../components/leitor/Traducao.astro';
 import Versos from '../../../../components/leitor/Versos.astro';
 import { TEXTO_DO_DIA, abertura, autorDe, rota, textosPublicados, type Texto } from '../../../../lib/acervo';
 import { FICHA, gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
+import { arteDoTexto, pastaDaArte } from '../../../../lib/artes';
 import { creditoTraducao, ehProsa, forma, ladoDaCapitular, temCirilico, totalDe } from '../../../../lib/leitor';
 import { lerCorpo } from '../../../../lib/texto';
 import '../../../../styles/leitor.css';
@@ -29,10 +31,18 @@ const { data } = texto;
 const corpo = lerCorpo(texto.body);
 const prosa = ehProsa(corpo), total = totalDe(corpo.original), temTraducao = corpo.traducao.length > 0;
 const exclusiva = texto.id === TEXTO_DO_DIA;
-const tema = exclusiva ? undefined : temaDoTexto(texto.id);
+const arte = exclusiva ? undefined : arteDoTexto(texto.id);
+// texto ainda sem arte própria: a gravura do tema, numa prancha
+const tema = exclusiva || arte ? undefined : temaDoTexto(texto.id);
 const gravura = tema && gravuraDoTema(tema);
 // movimento só no que se move na cena: a água e as estrelas
 const ONDA: Partial<Record<string, number>> = { mar: 0.5, barco: 0.58 };
+const cena = exclusiva
+  ? { nome: 'topo', alt: 'Navio tombado entre ondas altas', agua: true, ornamento: { src: '/arte/bateau-ivre/hipocampo-pixel.png', w: 61, h: 125 } }
+  : arte && {
+      ...arte.topo, nome: `${pastaDaArte(texto.id)}/topo`,
+      ornamento: arte.ornamento && { src: `${pastaDaArte(texto.id)}/ornamento.png`, w: arte.ornamento.w * 2, h: arte.ornamento.h * 2 },
+    };
 const autor = await getEntry('autores', autorDe(texto));
 const credito = creditoTraducao(data.tradutor);
 ---
@@ -41,14 +51,14 @@ const credito = creditoTraducao(data.tradutor);
   <a slot="controles" id="livro" href={rota.livro(texto.id)}>Livro</a>
 
   <main id="conteudo" class="leitor" data-total={total} data-prosa={prosa || undefined}>
-    <header class:list={['placa', exclusiva ? 'placa-mar' : 'placa-letra']}>
-      <div class="titulo">
-        {exclusiva && <img class="arte" src="/arte/bateau-ivre/hipocampo-pixel.png" width="61" height="125" alt="" />}
+    <header class:list={['placa', cena ? 'placa-mar' : 'placa-letra', arte && 'cena-propria']}>
+      <div class="titulo" style={cena?.ornamento && `--ornamento:${cena.ornamento.w}px`}>
+        {cena?.ornamento && <img class="arte" src={cena.ornamento.src} width={cena.ornamento.w} height={cena.ornamento.h} alt="" />}
         <Titulo texto={texto} />
-        {exclusiva && <img class="arte" src="/arte/bateau-ivre/hipocampo-pixel.png" width="61" height="125" alt="" />}
+        {cena?.ornamento && <img class="arte" src={cena.ornamento.src} width={cena.ornamento.w} height={cena.ornamento.h} alt="" />}
       </div>
       <p class="sub versal"><span>{forma(texto, corpo)},</span> <Assinatura texto={texto} /></p>
-      {exclusiva && <canvas class="arte" data-mar="topo" data-luz data-largo role="img" aria-label="Navio tombado entre ondas altas"></canvas>}
+      {cena && <canvas class="arte" data-mar={cena.nome} data-quieto={cena.agua ? undefined : ''} data-luz data-largo role="img" aria-label={cena.alt}></canvas>}
     </header>
     <div class="renda arte"></div>
 
@@ -57,6 +67,8 @@ const credito = creditoTraducao(data.tradutor);
         {temTraducao && <p class="atalho" data-pagefind-ignore><a href="#traducao">Ir para a tradução</a></p>}
         {exclusiva ? (
           <BateauIvre corpo={corpo} tradutor={data.tradutor} />
+        ) : arte ? (
+          <div class:list={['artes', { russo: temCirilico(texto.body ?? '') }]}><ArteDoTexto texto={texto} corpo={corpo} arte={arte} prosa={prosa} /></div>
         ) : (
           <div class:list={['quadro', gravura ? 'com-prancha' : 'so-letra', { russo: temCirilico(texto.body ?? '') }]} style={prosa ? undefined : `--lado:${ladoDaCapitular(corpo.original[0])}`}>
             {gravura && (
@@ -73,6 +85,7 @@ const credito = creditoTraducao(data.tradutor);
         <footer class="colofao" data-pagefind-ignore>
           <p><b>Texto.</b> {data.fonte.replace(/\.$/, '')}.{data.link && <> <a href={data.link}>Ver a fonte</a>.</>}{data.direitos === undefined && ' Domínio público.'}{temTraducao && credito && ` ${credito}.`}</p>
           {exclusiva && <p class="arte"><b>Arte.</b> Gravuras de Hildibrand para <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Domínio público.</p>}
+          {arte && <p class="arte"><b>Arte.</b> {arte.origens.map((o) => <>{o.legendas.join('; ')}. <a href={o.link}>{o.obra}</a>. </>)}Domínio público.</p>}
           {gravura && <p class="arte"><b>Arte.</b> {FICHA[gravura].alt}. {FICHA[gravura].origem}. Domínio público.</p>}
         </footer>
       </div>

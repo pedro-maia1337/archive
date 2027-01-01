@@ -10,6 +10,8 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   --linhas: 2;
   --vao: calc(min(100vw, 1500px) - 120px);
   --largura-letra: .42;
+  /* o que os ornamentos tiram do título, dos dois lados */
+  --enfeite: 0px;
 }
 .leitor canvas { display: block; width: 100%; image-rendering: pixelated; }
 
@@ -22,23 +24,26 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 }
 .leitor .placa-mar::before { inset: 10px 10px 90px; border-bottom: 0; -webkit-mask: linear-gradient(#000 55%, #0000); mask: linear-gradient(#000 55%, #0000); }
 .leitor .placa-mar canvas { position: relative; height: 300px; width: calc(100% + 48px); max-width: none; margin: -52px -24px 0; }
+/* só o barco do Bateau ivre sobe entre as metades do subtítulo; as outras cenas começam abaixo dele */
+.leitor .placa-mar.cena-propria canvas { height: 270px; margin-top: -4px; }
 .leitor .placa-letra { padding: 54px 34px 50px; }
 
 .leitor .titulo { position: relative; display: flex; justify-content: center; align-items: center; gap: clamp(20px, 4vw, 64px); }
-.leitor .titulo img { width: auto; height: 125px; max-width: none; flex: none; image-rendering: pixelated; }
+.leitor .titulo[style] { --enfeite: calc(2 * (var(--ornamento) + clamp(20px, 4vw, 64px))); }
+.leitor .titulo img { width: var(--ornamento); height: auto; max-width: none; flex: none; image-rendering: pixelated; }
 .leitor .titulo img:first-child { transform: scaleX(-1); }
 .leitor h1 {
   margin: 0; min-width: 0; text-align: center; text-wrap: balance; font-family: var(--font-titulo); font-weight: 400; line-height: .95;
   font-size: min(
     clamp(84px, 12vw, 168px),
-    calc(var(--vao) / (var(--maior) * var(--largura-letra))),
-    calc(var(--vao) * var(--linhas) / (var(--letras) * var(--largura-letra)))
+    calc((var(--vao) - var(--enfeite)) / (var(--maior) * var(--largura-letra))),
+    calc((var(--vao) - var(--enfeite)) * var(--linhas) / (var(--letras) * var(--largura-letra)))
   );
 }
 .leitor h1 .pal i { translate: 0 calc(sin(var(--i) * .95) * .055em); rotate: calc(cos(var(--i) * .95) * 3.2deg); }
 .leitor h1 .aparte { display: block; margin-top: .25em; font-size: max(30px, .4em); line-height: 1; }
 .leitor h1.cirilico { --largura-letra: .6; font-family: var(--font-leitura); line-height: 1.12; }
-.leitor h1.cirilico { font-size: min(clamp(40px, 6.4vw, 88px), calc(var(--vao) / (var(--maior) * .66)), calc(var(--vao) * var(--linhas) / (var(--letras) * .6))); }
+.leitor h1.cirilico { font-size: min(clamp(40px, 6.4vw, 88px), calc((var(--vao) - var(--enfeite)) / (var(--maior) * .66)), calc((var(--vao) - var(--enfeite)) * var(--linhas) / (var(--letras) * .6))); }
 
 .leitor .sub { position: relative; margin: 22px auto 0; max-width: 1240px; text-align: center; font-size: clamp(14px, 1.4vw, 18px); }
 .leitor .sub > span { display: inline-block; }
@@ -98,18 +103,28 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 
 /* ---------- Le Bateau ivre ---------- */
 .leitor .fig { margin: 0; }
-.leitor .fig canvas { aspect-ratio: 480 / 695; }
+.leitor .fig canvas { aspect-ratio: var(--forma, 480 / 695); }
 .leitor .com-proa { position: relative; min-height: 850px; }
 .leitor .proa { position: absolute; top: 0; left: calc(var(--m) * -1); width: var(--fig); }
 .leitor .dupla { display: grid; grid-template-columns: minmax(0, 1fr) min(42%, 460px); gap: 30px; margin: 0 0 54px; }
-.leitor .espada { position: sticky; top: 90px; align-self: start; margin: 40px 0 0; }
+.leitor :is(.espada, .segunda) { position: sticky; top: 90px; align-self: start; margin: 40px 0 0; }
 .leitor .espada canvas { aspect-ratio: 1260 / 1320; }
 .leitor .viagem { display: grid; grid-template-columns: calc(var(--fig) - var(--m)) minmax(0, 1fr); gap: 20px; }
 .leitor .mar { --alt: min(calc(100vh - 78px), calc(var(--fig) * 1.449)); position: sticky; top: 63px; align-self: start; height: var(--alt); width: calc(var(--alt) / 1.449); margin-left: calc(var(--m) * -1); }
 .leitor .mar canvas { height: 100%; }
 .leitor .respiro { display: none; }
 
-/* ---------- demais textos ---------- */
+/* ---------- textos com arte própria (ArteDoTexto.astro) ---------- */
+.leitor .artes .proa { width: calc(var(--fig) * var(--parte)); }
+.leitor .artes .com-proa { min-height: calc(var(--fig) * var(--parte) * var(--prop) + 30px); }
+.leitor .dupla:last-child { margin-bottom: 0; }
+.leitor .dupla > .traducao { margin-top: 0; }
+.leitor .segunda { margin-top: 0; width: min(100%, calc((100vh - 110px) / var(--prop))); justify-self: end; }
+.leitor .ao-lado { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 30px; margin-bottom: 54px; }
+/* a gravura inteira cabe na janela enquanto a prosa corre */
+.leitor .ao-lado .proa { position: sticky; top: 63px; left: auto; align-self: start; margin-left: calc(var(--m) * -1); width: min(calc(var(--fig) * var(--parte)), calc((100vh - 78px) / var(--prop))); }
+
+/* ---------- textos ainda sem arte própria ---------- */
 .leitor .quadro {
   --entre: clamp(34px, 5vw, 84px);
   /* a largura automática não soma a capitular ao verso que fica ao lado dela */
@@ -148,7 +163,9 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .so-texto .leitor h1 { font-size: min(clamp(56px, 8vw, 96px), calc(var(--vao) / (var(--maior) * var(--largura-letra))), calc(var(--vao) * var(--linhas) / (var(--letras) * var(--largura-letra)))); }
 .so-texto .leitor h1.cirilico { font-size: clamp(34px, 5vw, 60px); }
 .so-texto .leitor .com-proa { min-height: 0; }
-.so-texto .leitor :is(.dupla, .viagem) { display: block; margin: 0; }
+.so-texto .leitor .artes .com-proa { min-height: 0; }
+.so-texto .leitor :is(.dupla, .viagem, .ao-lado) { display: block; margin: 0; }
+.so-texto .leitor .dupla > .traducao { margin-top: 44px; }
 .so-texto .leitor .com-prancha { grid-template-columns: minmax(min(100%, var(--piso)), max-content); }
 
 /* ---------- larguras ---------- */
@@ -168,15 +185,19 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   .leitor .com-proa { min-height: 72vw; }
 }
 @media (max-width: 1000px) {
+  .leitor .titulo[style] { --enfeite: 0px; }
   .leitor .titulo img { display: none; }
   .leitor .placa-mar .sub { display: block; }
   .leitor .placa-mar .sub > span { display: block; text-align: center !important; }
   .leitor .placa-mar canvas { margin-top: 4px; }
-  .leitor .com-proa { min-height: 0; }
-  .leitor .proa { position: static; width: auto; max-width: 640px; margin: 0 auto 26px calc(var(--m) * -1); }
-  .leitor :is(.dupla, .viagem) { display: block; }
+  .leitor :is(.com-proa, .artes .com-proa) { min-height: 0; }
+  .leitor :is(.proa, .artes .proa, .ao-lado .proa) { position: static; width: auto; max-width: 640px; margin: 0 auto 26px calc(var(--m) * -1); }
+  /* gravura estreita não cresce até a largura toda, ou passaria da tela */
+  .leitor .artes .proa { width: calc((100% + 2 * var(--m)) * var(--parte)); max-width: calc(640px * var(--parte)); }
+  .leitor :is(.dupla, .viagem, .ao-lado) { display: block; }
+  .leitor .dupla > .traducao { margin-top: 44px; }
   .leitor .mar { display: none; }
-  .leitor .espada { position: static; width: min(78%, 340px); margin: 0 auto 26px; }
+  .leitor :is(.espada, .segunda) { position: static; width: min(78%, 340px); margin: 26px auto; }
   .leitor .respiro { display: block; max-width: 640px; margin: 0 auto 28px calc(var(--m) * -1); }
 }
 @media (max-width: 900px) {
@@ -194,7 +215,7 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   .leitor .folha { padding-top: 20px; }
   .leitor .atalho { text-align: left; }
   .leitor .quadro { grid-template-columns: minmax(0, 1fr); }
-  .leitor :is(.proa, .respiro) { margin-right: calc(var(--m) * -1); }
+  .leitor :is(.proa, .ao-lado .proa, .respiro) { margin-right: calc(var(--m) * -1); }
   .leitor .letra { font-size: 124px; line-height: 82px; height: 84px; }
   .leitor .letra.desce { height: 106px; }
   .leitor .letra.menor { font-size: 104px; line-height: 70px; }

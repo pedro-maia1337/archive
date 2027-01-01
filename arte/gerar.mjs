@@ -1,0 +1,203 @@
+/**
+ * Gera as artes do leitor a partir de arte/receitas.json.
+ * Uso, na raiz do projeto: node arte/gerar.mjs [id do texto ...]
+ *
+ * Cada texto tem as suas peças, em site/public/arte/textos/<autor>/<texto>/:
+ *   topo.png      cena larga da placa, 1100×150 pontos
+ *   lateral.png   gravura que invade a página, 300×435 pontos
+ *   segunda.png   gravura ao lado da tradução ou da segunda metade (opcional)
+ *   terceira.png  outra, para texto longo com tradução (opcional)
+ *   ornamento.png figura pequena dos dois lados do título, 62 pontos de altura, já em pontos
+ * Canal vermelho = tom; verde = recorte. 1 ponto = 2px na tela (site/src/lib/mar.ts).
+ * Os originais são baixados uma vez para arte/originais/, que não vai para o Git: a receita guarda o endereço.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const sharp = createRequire(path.join(AQUI, '../site/package.json'))('sharp');
+const ORIGINAIS = path.join(AQUI, 'originais'), SAIDA = path.join(AQUI, '../site/public/arte/textos');
+const { obras, textos: receitas } = JSON.parse(fs.readFileSync(path.join(AQUI, 'receitas.json'), 'utf8'));
+const AGENTE = { 'User-Agent': 'acervo-art-fetch/1.0' };
+fs.mkdirSync(ORIGINAIS, { recursive: true });
+
+/** "ia:livro/n123" é uma página do Internet Archive; "wc:Nome do arquivo.jpg", um arquivo do Wikimedia Commons. */
+const endereco = (fonte) => {
+  const [, tipo, resto] = fonte.match(/^(ia|wc):(.+)$/);
+  if (tipo === 'ia') { const [livro, pagina] = resto.split('/'); return `https://archive.org/download/${livro}/page/${pagina}_w1600.jpg`; }
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(resto)}?width=1600`;
+};
+/** Origem de cada peça: a legenda e a obra de onde saiu, com o endereço da página ou do arquivo. */
+function origens(r) {
+  const lista = new Map();
+  for (const peca of Object.keys(r)) {
+    const { fonte, legenda } = r[peca], [, tipo, resto] = fonte.match(/^(ia|wc):(.+)$/), obra = r[peca].obra ?? obras[resto.split('/')[0]];
+    if (!legenda || !obra) throw new Error(`${peca} sem legenda ou obra`);
+    const link = tipo === 'ia' ? `https://archive.org/details/${resto.split('/')[0]}/page/${resto.split('/')[1]}` : `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(resto.replaceAll(' ', '_'))}`;
+    const um = lista.get(obra) ?? { legendas: [], obra, link };
+    if (!um.legendas.includes(legenda)) um.legendas.push(legenda);
+    lista.set(obra, um);
+  }
+  return [...lista.values()];
+}
+const baixando = new Map();
+function original(fonte) {
+  const arquivo = path.join(ORIGINAIS, fonte.replace(/[^\p{L}\p{N}.-]+/gu, '_').slice(0, 140) + '.img');
+  if (fs.existsSync(arquivo)) return arquivo;
+  if (!baixando.has(fonte)) baixando.set(fonte, (async () => {
+    for (let i = 0; i < 6; i++) {
+      const r = await fetch(endereco(fonte), { headers: AGENTE, signal: AbortSignal.timeout(45000) }).catch(() => null);
+      if (r?.ok) { fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); return arquivo; }
+      await new Promise((ok) => setTimeout(ok, 1000 * (+(r?.headers.get('retry-after') ?? 0) || 3 * (i + 1))));
+    }
+    throw new Error(`Não baixou: ${fonte}`);
+  })());
+  return baixando.get(fonte);
+}
+
+const limitar = (v) => Math.min(1, Math.max(0, v));
+const suave = (v) => { const x = limitar(v); return x * x * (3 - 2 * x); };
+
+/** Tira o papel e o filete das beiras laterais: a cena se repete em espelho e a beira viraria uma coluna clara. */
+async function semBeira(img) {
+  const { data, info: { width: w, height: h, channels: c } } = await img.clone().greyscale().raw().toBuffer({ resolveWithObject: true });
+  const papel = (x) => { // coluna clara e lisa em quase toda a altura
+    const v = Array.from({ length: h }, (_, y) => data[(y * w + x) * c]).sort((a, b) => a - b);
+    return v[Math.floor(h / 2)] > 140 && v[Math.floor(h * 0.95)] - v[Math.floor(h * 0.15)] < 30;
+  };
+  let a = 0, b = w - 1;
+  while (a < w * 0.2 && papel(a)) a++;
+  while (b > w * 0.8 && papel(b)) b--;
+  const folga = Math.round(w * 0.012);
+  return sharp(await img.extract({ left: a + folga, top: 0, width: b - a + 1 - 2 * folga, height: h }).toBuffer());
+}
+
+/** Recorta (frações da imagem), gira, espelha e reduz. Devolve o tom de 0 a 1, com preto e branco esticados. */
+async function tons(r, W, H, encaixe, emenda = false) {
+  let img = sharp(await original(r.fonte)).rotate().flatten({ background: '#fff' });
+  const { width, height } = await sharp(await img.toBuffer()).metadata();
+  img = sharp(await img.toBuffer());
+  const [x, y, w, h] = r.corte ?? [0, 0, 1, 1];
+  img = img.extract({ left: Math.round(x * width), top: Math.round(y * height), width: Math.round(w * width), height: Math.round(h * height) });
+  if (r.gira) img = sharp(await img.rotate(r.gira, { background: '#fff' }).toBuffer());
+  if (r.vira) img = sharp(await img.flop().toBuffer());
+  if (emenda) img = await semBeira(img);
+  const { data, info } = await img.greyscale().resize({ width: W, height: H, fit: encaixe, background: '#fff', position: r.posicao ?? 'centre', kernel: 'lanczos3' })
+    .sharpen({ sigma: 0.7 }).raw().toBuffer({ resolveWithObject: true });
+  const passo = info.channels, t = new Float32Array(info.width * info.height);
+  for (let i = 0; i < t.length; i++) t[i] = data[i * passo] / 255;
+  const o = [...t].sort((a, b) => a - b), [pe, pd] = r.niveis ?? [0.02, 0.9], preto = o[Math.floor(pe * (o.length - 1))], branco = Math.max(preto + 0.05, o[Math.floor(pd * (o.length - 1))]);
+  for (let i = 0; i < t.length; i++) { const v = limitar((t[i] - preto) / (branco - preto)) ** (r.gama ?? 1); t[i] = (r.inverte ? 1 - v : v) * (r.teto ?? 1); }
+  return { t, W: info.width, H: info.height };
+}
+
+/** Papel branco ligado à borda vira transparente: isola bicho, planta ou objeto. */
+function semPapel({ t, W, H }, limiar) {
+  const m = new Float32Array(W * H).fill(1), pilha = [];
+  // tom médio da vizinhança, para a hachura não virar papel
+  const md = new Float32Array(W * H);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    let s = 0, n = 0;
+    for (let j = -1; j <= 1; j++) for (let i = -1; i <= 1; i++) { const a = x + i, b = y + j; if (a >= 0 && b >= 0 && a < W && b < H) { s += t[b * W + a]; n++; } }
+    md[y * W + x] = s / n;
+  }
+  const por = (x, y) => { const i = y * W + x; if (x >= 0 && y >= 0 && x < W && y < H && m[i] && md[i] > limiar) { m[i] = 0; pilha.push(i); } };
+  for (let x = 0; x < W; x++) { por(x, 0); por(x, H - 1); }
+  for (let y = 0; y < H; y++) { por(0, y); por(W - 1, y); }
+  while (pilha.length) { const i = pilha.pop(), x = i % W, y = (i / W) | 0; por(x + 1, y); por(x - 1, y); por(x, y + 1); por(x, y - 1); }
+  return m;
+}
+
+/** Polígono em frações da peça, com a borda esfumada em pontos. */
+async function poligono(pontos, W, H, borda = 5) {
+  const svg = `<svg width="${W}" height="${H}"><path fill="#fff" d="M${pontos.map(([x, y]) => `${(x * W).toFixed(1)} ${(y * H).toFixed(1)}`).join('L')}Z"/></svg>`;
+  const { data, info } = await sharp({ create: { width: W, height: H, channels: 3, background: '#000' } }).composite([{ input: Buffer.from(svg) }]).blur(borda).raw().toBuffer({ resolveWithObject: true });
+  return Float32Array.from({ length: W * H }, (_, i) => data[i * info.channels] / 255);
+}
+
+const gravar = (arquivo, t, m, W, H) => {
+  const b = Buffer.alloc(W * H * 3);
+  for (let i = 0; i < W * H; i++) { b[i * 3] = Math.round(t[i] * 255); b[i * 3 + 1] = Math.round(m[i] * 255); }
+  return sharp(b, { raw: { width: W, height: H, channels: 3 } }).png({ compressionLevel: 9 }).toFile(arquivo);
+};
+
+/** Cena da placa: ocupa a largura toda por espelhamento e se desfaz para cima. `largura` = pontos da cena antes de repetir. */
+async function topo(r, arquivo) {
+  const W = 1100, H = 150, L = r.largura ?? 550, a = await tons(r, L, H, 'cover', !r.sozinho);
+  const t = new Float32Array(W * H), m = new Float32Array(W * H), solto = r.isola ? semPapel(a, r.isola) : null;
+  const inicio = Math.floor((W - L) / 2), ceu = r.ceu ?? 0.45;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    let u = x - inicio; const volta = Math.floor(u / L); u = ((u % L) + L) % L; if (volta & 1) u = L - 1 - u;
+    const i = y * W + x, j = y * L + u;
+    t[i] = a.t[j];
+    // grade: barras claras na frente da cena, a cada `grade` pontos
+    if (r.grade && x % r.grade < 4) t[i] = [0.55, 1, 0.8, 0.3][x % r.grade];
+    // beira de cima irregular, para o horizonte não virar uma faixa reta
+    const rugas = 0.05 * Math.sin(x / 31) + 0.04 * Math.sin(x / 13 + 2) + 0.03 * Math.sin(x / 71 + 1);
+    let v = suave((y / H - rugas - 0.03) / ceu);
+    if (solto) v = solto[j] * (r.sozinho && volta ? 0 : 1);
+    else if (r.sozinho) v *= suave(Math.min(x - inicio, inicio + L - x) / 70);
+    m[i] = v;
+  }
+  await gravar(arquivo, t, m, W, H);
+}
+
+/** Gravura de página. Sem `contorno` nem `isola`, a borda direita e a de baixo se desfazem. Devolve até onde o desenho vai, faixa a faixa. */
+async function lateral(r, arquivo) {
+  const W = r.largura ?? 300, H = r.altura ?? 435, a = await tons(r, W, H, r.isola ? 'contain' : 'cover');
+  let m = r.isola ? semPapel(a, r.isola) : new Float32Array(W * H).fill(1);
+  if (r.contorno) { const p = await poligono(r.contorno, W, H); m = m.map((v, i) => v * p[i]); }
+  else if (!r.isola) m = m.map((v, i) => {
+    const x = i % W, y = (i / W) | 0, rugas = 7 * Math.sin(y / 17) + 5 * Math.sin(y / 41 + 1) + 4 * Math.sin(y / 7);
+    return v * suave((W - 4 - x + rugas - 10) / 34) * suave((H - 2 - y + 5 * Math.sin(x / 23)) / 26) * (r.topoSolto ? suave((y + 5 * Math.sin(x / 19)) / 30) : 1) * (r.livre ? suave((x + rugas) / 34) : 1);
+  });
+  await gravar(arquivo, a.t, m, W, H);
+  const faixas = 29, alcance = [];
+  for (let f = 0; f < faixas; f++) {
+    let fim = 0;
+    for (let y = Math.floor(f * H / faixas); y < Math.floor((f + 1) * H / faixas); y++)
+      for (let x = W - 1; x > fim; x--) if (m[y * W + x] > 0.12) { fim = x + 1; break; }
+    alcance.push(+(fim / W).toFixed(2));
+  }
+  return { w: W, h: H, alcance };
+}
+
+/** Figura pequena já em pontos, na cor do filete. */
+async function ornamento(r, arquivo) {
+  const H = 62, a = await tons(r, r.largura ?? 62, H, 'inside'), p = r.contorno && (await poligono(r.contorno, a.W, a.H, 1));
+  let m = r.sombra || r.isola === 0 ? new Float32Array(a.t.length).fill(1) : semPapel(a, r.isola ?? 0.86);
+  // sombra: só o que é mais escuro que o limiar, em silhueta clara
+  if (r.sombra) { m = m.map((_, i) => +(a.t[i] < r.sombra)); a.t.fill(1); }
+  if (p) m = m.map((v, i) => v * p[i]);
+  let n = [[0]];
+  for (let k = 1; k < 8; k *= 2) n = [...n.map((l) => [...l.map((v) => 4 * v), ...l.map((v) => 4 * v + 2)]), ...n.map((l) => [...l.map((v) => 4 * v + 3), ...l.map((v) => 4 * v + 1)])];
+  const b = Buffer.alloc(a.W * a.H * 4);
+  for (let y = 0; y < a.H; y++) for (let x = 0; x < a.W; x++) {
+    const i = y * a.W + x, g = limitar((a.t[i] - 0.5) * 1.2 + 0.6);
+    if (m[i] > 0.5 && g > (n[y & 7][x & 7] + 0.5) / 64) b.set([0xcd, 0xc5, 0xa4, 255], i * 4);
+  }
+  const { info } = await sharp(b, { raw: { width: a.W, height: a.H, channels: 4 } }).trim({ threshold: 1 }).png({ compressionLevel: 9 }).toBuffer({ resolveWithObject: true }).then(async (o) => { fs.writeFileSync(arquivo, o.data); return o; });
+  return { w: info.width, h: info.height };
+}
+
+const medidas = path.join(AQUI, '../site/src/lib/artes.json');
+const saida = fs.existsSync(medidas) ? JSON.parse(fs.readFileSync(medidas, 'utf8')) : {};
+const pedidos = process.argv.slice(2), ids = Object.keys(receitas).filter((id) => !pedidos.length || pedidos.some((p) => id.includes(p)));
+let falhas = 0;
+await Promise.all(ids.map(async (id) => {
+  const r = receitas[id], pasta = path.join(SAIDA, id);
+  fs.mkdirSync(pasta, { recursive: true });
+  try {
+    const um = { topo: { alt: r.topo.alt, agua: r.topo.agua }, origens: origens(r) };
+    await topo(r.topo, path.join(pasta, 'topo.png'));
+    um.lateral = { alt: r.lateral.alt, ...(await lateral(r.lateral, path.join(pasta, 'lateral.png'))) };
+    for (const p of ['segunda', 'terceira']) if (r[p]) um[p] = { alt: r[p].alt, ...(await lateral({ livre: true, ...r[p] }, path.join(pasta, `${p}.png`))) };
+    if (r.ornamento) um.ornamento = await ornamento(r.ornamento, path.join(pasta, 'ornamento.png'));
+    saida[id] = um;
+  } catch (e) { falhas++; console.error(id, e.message); }
+}));
+fs.writeFileSync(medidas, JSON.stringify(Object.fromEntries(Object.entries(saida).filter(([id]) => receitas[id]).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
+console.log(`${ids.length - falhas} de ${ids.length} textos gerados.`);
+if (falhas) process.exitCode = 1;

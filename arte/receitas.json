@@ -1,0 +1,211 @@
+{
+ "obras": {
+  "astronomie-populaire-description-generale-.-camille-flammarion": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+  "picturesqueeurop01tayl": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+  "picturesqueeurop02tayl": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
+  "atmosphere00flamiala": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+  "brehmstierlebena001breh": "Brehms Tierleben, v. 1, Leipzig, 1893",
+  "brehmstierlebena002breh": "Brehms Tierleben, v. 2, Leipzig, 1893",
+  "brehmstierlebena009breh": "Brehms Tierleben, v. 9, Leipzig, 1893",
+  "bnf-bpt6k10443224": "Gustave Doré, Fables de La Fontaine, t. 1, Paris, 1867",
+  "bnf-bpt6k1044324z": "Gustave Doré, Fables de La Fontaine, t. 2, Paris, 1867",
+  "boytravellersinr00knox": "Thomas W. Knox, The Boy Travellers in the Russian Empire, Nova York, 1886",
+  "tableaudeparis01texi": "Edmond Texier, Tableau de Paris, t. 1, Paris, 1852",
+  "tableaudeparis02texi": "Edmond Texier, Tableau de Paris, t. 2, Paris, 1852",
+  "amorumemblemataf00veen": "Otto van Veen, Amorum emblemata, Antuérpia, 1608",
+  "structurelifehis00mial": "L. C. Miall e Alfred Denny, The Structure and Life-History of the Cockroach, 1886",
+  "vegetableworldbe00figu": "Louis Figuier, The Vegetable World, Londres, 1869",
+  "oceanworldbeingd00figuuoft": "Louis Figuier, The Ocean World, Nova York, 1872",
+  "violinitsfamousm84hart": "George Hart, The Violin, Londres, 1884",
+  "deuxannesaubr00biaruoft": "F. Biard, Deux années au Brésil, Paris, 1862"
+ },
+ "textos": {
+  "alberto-caeiro/o-tejo-e-mais-belo": {
+   "topo": {"fonte":"wc:Departure of fleet from Lisbon harbor.jpg","corte":[0,0.2,0.8,0.5],"largura":300,"agua":true,"obra":"Theodor de Bry, Americae tertia pars, 1592","legenda":"Partida da frota de Lisboa","alt":"Naus e barcos no porto de Lisboa."},
+   "lateral": {"fonte":"wc:Le Tour du monde-03-p312.jpg","corte":[0.42,0.04,0.47,0.94],"obra":"É. Thérond, Le Tour du monde, v. 3, Paris, 1861","legenda":"Torre de Belém","alt":"A Torre de Belém vista da margem."},
+   "ornamento": {"fonte":"wc:Le Tour du monde-03-p312.jpg","corte":[0.47,0.1,0.38,0.8],"isola":0,"largura":80,"contorno":[[0.079,0.225],[0.105,0.088],[0.184,0.088],[0.237,0.15],[0.447,0.125],[0.474,0.012],[0.553,0.012],[0.579,0.125],[0.789,0.15],[0.816,0.062],[0.895,0.075],[0.908,0.325],[0.961,0.35],[0.947,0.475],[0.921,0.625],[0.987,0.688],[0.947,0.85],[0.921,1],[0,1],[0,0.775],[0.026,0.625],[0.039,0.425],[0.013,0.35],[0.079,0.325]],"obra":"É. Thérond, Le Tour du monde, v. 3, Paris, 1861","legenda":"Torre de Belém"}
+  },
+  "aleksandr-puchkin/eu-amei-a-senhora": {
+   "topo": {"fonte":"ia:amorumemblemataf00veen/n122","corte":[0.14,0.2,0.72,0.42],"largura":330,"sozinho":true,"ceu":0.2,"legenda":"O Amor diante da vela","alt":"Uma vela acesa no escuro, e o Cupido ao lado da mesa."},
+   "lateral": {"fonte":"ia:bnf-bpt6k1044324z/n130","corte":[0.155,0.195,0.64,0.545],"legenda":"Tircis et Amarante","alt":"Um homem e uma mulher de mãos dadas à beira da água."},
+   "ornamento": {"fonte":"ia:amorumemblemataf00veen/n122","corte":[0.41,0.24,0.13,0.34],"isola":0,"largura":34,"contorno":[[0.5,0],[0.9,0.25],[0.72,0.6],[0.95,0.88],[0.5,1],[0.1,0.9],[0.3,0.6],[0.1,0.25]],"legenda":"O Amor diante da vela"}
+  },
+  "alphonsus-de-guimaraens/ismalia": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n126","corte":[0.135,0.265,0.64,0.2],"largura":330,"sozinho":true,"ceu":0.08,"legenda":"A lua","alt":"A lua entre nuvens e a luz dela na água."},
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n248","corte":[0.3,0.09,0.56,0.76],"legenda":"The Mouse Tower","alt":"Uma torre alta à beira da água."},
+   "ornamento": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n227","corte":[0.395,0.203,0.11,0.0715],"isola":0,"contorno":[[0.96,0.5],[0.944,0.619],[0.898,0.73],[0.825,0.825],[0.73,0.898],[0.619,0.944],[0.5,0.96],[0.381,0.944],[0.27,0.898],[0.175,0.825],[0.102,0.73],[0.056,0.619],[0.04,0.5],[0.056,0.381],[0.102,0.27],[0.175,0.175],[0.27,0.102],[0.381,0.056],[0.5,0.04],[0.619,0.056],[0.73,0.102],[0.825,0.175],[0.898,0.27],[0.944,0.381]],"legenda":"A Terra vista da Lua"}
+  },
+  "alvaro-de-campos/tabacaria": {
+   "topo": {"fonte":"ia:tableaudeparis01texi/n52","corte":[0,0.14,0.95,0.185],"largura":640,"legenda":"Os bulevares de Paris","alt":"Fachadas de uma rua movimentada, com carruagens e gente a pé."},
+   "lateral": {"fonte":"wc:Gustave Doré - Ludgate Hill.jpg","corte":[0,0,1,1],"obra":"Gustave Doré, London: A Pilgrimage, 1872","legenda":"Ludgate Hill","alt":"Uma rua cheia de carroças e gente, com um comboio a passar na ponte."},
+   "segunda": {"fonte":"ia:tableaudeparis01texi/n49","corte":[0.28,0.505,0.42,0.39],"legenda":"Um frequentador do bulevar","alt":"Um homem de barba fuma um charuto, com a sombra na parede."},
+   "ornamento": {"fonte":"ia:tableaudeparis01texi/n49","corte":[0.33,0.505,0.3,0.2],"isola":0.8,"largura":70,"contorno":[[0.1,1],[0.12,0.8],[0.3,0.6],[0.25,0.2],[0.5,0],[0.72,0.1],[0.85,0.42],[0.72,0.6],[0.98,0.85],[1,1]],"legenda":"Um frequentador do bulevar"}
+  },
+  "anton-tchekhov/o-mar-em-oreanda": {
+   "topo": {"fonte":"wc:Побережье около Ореанды.jpg","corte":[0,0.45,1,0.44],"obra":"Nikanor Tchernetsov, 1834","legenda":"Costa perto de Oreanda","alt":"Rochedos e mar na costa de Oreanda."},
+   "lateral": {"fonte":"wc:Вид в Ореанде Айвазовского.jpg","corte":[0,0,1,1],"isola":0.97,"obra":"Ivan Aivazovski, 1858","legenda":"Vista em Oreanda","alt":"Um caminho sob árvores e rochedos, com o mar de Oreanda ao fundo."},
+   "segunda": {"fonte":"wc:Orianda. Carlo Bossoli.jpg","corte":[0.02,0.02,0.96,0.96],"altura":205,"obra":"Carlo Bossoli, 24 vistas da Crimeia, 1842","legenda":"Oreanda","alt":"Montanhas, árvores e nuvens sobre Oreanda."},
+   "ornamento": {"fonte":"wc:Вид в Ореанде Айвазовского.jpg","corte":[0.12,0.05,0.48,0.6],"sombra":0.38,"largura":80,"obra":"Ivan Aivazovski, 1858","legenda":"Vista em Oreanda"}
+  },
+  "arthur-rimbaud/sensation": {
+   "topo": {"fonte":"ia:picturesqueeurop01tayl/n488","corte":[0.1,0.12,0.44,0.78],"gira":90,"largura":600,"legenda":"Inverness","alt":"Campos abertos até o horizonte."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n206","corte":[0.07,0.085,0.79,0.8],"legenda":"The Vale of Avoca","alt":"Alguém parado entre árvores altas olha um rio e os campos."}
+  },
+  "augusto-dos-anjos/versos-intimos": {
+   "topo": {"fonte":"ia:vegetableworldbe00figu/n82","corte":[0.06,0.7,0.735,0.2],"largura":360,"legenda":"O cipreste","alt":"Túmulos entre troncos de ciprestes."},
+   "lateral": {"fonte":"ia:vegetableworldbe00figu/n82","corte":[0.05,0.15,0.755,0.755],"legenda":"O cipreste","alt":"Ciprestes altos sobre um cemitério, com alguém ajoelhado junto a um túmulo."},
+   "ornamento": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.07,0.27,0.8,0.42],"isola":0.72,"largura":96,"contorno":[[0.02,0.5],[0.16,0.28],[0.36,0.06],[0.62,0.03],[0.84,0.2],[0.92,0.5],[0.72,0.5],[0.84,0.72],[0.78,0.92],[0.55,0.92],[0.5,0.66],[0.25,0.56],[0.26,0.72],[0.1,0.8]],"legenda":"Pantera-negra"}
+  },
+  "cesario-verde/de-tarde": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n104","corte":[0.135,0.29,0.63,0.2],"largura":310,"legenda":"A terra dá ao homem os seus frutos","alt":"Árvores, rochas e um vale à tarde."},
+   "lateral": {"fonte":"wc:Papaver rhoeas - Köhler–s Medizinal-Pflanzen-101.jpg","corte":[0,0,1,0.97],"isola":0.93,"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Papoula","alt":"Uma papoula aberta, com folhas, botões e cápsulas."},
+   "ornamento": {"fonte":"wc:Papaver rhoeas - Köhler–s Medizinal-Pflanzen-101.jpg","corte":[0.37,0.005,0.47,0.315],"isola":0.93,"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Papoula"}
+  },
+  "charles-baudelaire/a-une-passante": {
+   "topo": {"fonte":"ia:tableaudeparis01texi/n52","corte":[0,0.47,0.95,0.185],"largura":640,"legenda":"Os bulevares de Paris","alt":"Fachadas de um bulevar, com carruagens e passantes."},
+   "lateral": {"fonte":"ia:tableaudeparis02texi/n59","corte":[0.475,0.525,0.15,0.375],"largura":210,"altura":435,"isola":0.85,"niveis":[0.02,0.6],"legenda":"Uma modelo","alt":"Uma mulher de vestido escuro e touca, de perfil."},
+   "ornamento": {"fonte":"ia:tableaudeparis02texi/n59","corte":[0.475,0.525,0.15,0.375],"isola":0.85,"niveis":[0.02,0.6],"largura":36,"legenda":"Uma modelo"},
+   "segunda": {"fonte":"ia:bnf-bpt6k10443224/n464","corte":[0.165,0.21,0.625,0.555],"legenda":"La jeune veuve","alt":"Uma mulher de luto e um homem passam sob a lua, entre túmulos e um salgueiro."}
+  },
+  "charles-baudelaire/l-albatros": {
+   "topo": {"fonte":"ia:picturesqueeurop02tayl/n56","corte":[0.36,0.12,0.49,0.76],"gira":90,"largura":640,"agua":true,"legenda":"Mumble Rocks","alt":"Mar bravo entre rochedos, com um barco a adernar."},
+   "lateral": {"fonte":"wc:Rime of the Ancient Mariner-Albatross-Dore.jpg","corte":[0.02,0.01,0.94,0.96],"obra":"Gustave Doré, The Rime of the Ancient Mariner, 1876","legenda":"The Albatross","alt":"Marinheiros encapuzados cercam o albatroz pousado no convés, entre cordas e gelo."},
+   "segunda": {"fonte":"wc:Dore - the ice was all around.jpg","corte":[0.02,0.02,0.96,0.95],"obra":"Gustave Doré, The Rime of the Ancient Mariner, 1876","legenda":"The Ice Was All Around","alt":"Um navio entre paredões de gelo, com o albatroz a voar sob um arco de luz."},
+   "ornamento": {"fonte":"wc:Rime of the Ancient Mariner-Albatross-Dore.jpg","corte":[0.63,0.39,0.24,0.23],"isola":0,"contorno":[[0,0.1],[0.1,0],[0.3,0.05],[0.38,0.24],[0.78,0.55],[1,0.9],[0.6,0.95],[0.3,0.84],[0.14,0.5],[0.16,0.2]],"obra":"Gustave Doré, The Rime of the Ancient Mariner, 1876","legenda":"The Albatross"}
+  },
+  "dante-alighieri/inferno-canto-i": {
+   "topo": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 2 (the panther).jpg","corte":[0.03,0.42,0.94,0.33],"largura":560,"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"A onça diante de Dante","alt":"Dante entre rochas, diante da onça."},
+   "lateral": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 1 (I found myself within a forest dark...).jpg","corte":[0.03,0.02,0.94,0.89],"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"A selva escura","alt":"Dante sozinho na selva escura, entre troncos e raízes."},
+   "segunda": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 3 (The lion).jpg","corte":[0.02,0.02,0.95,0.95],"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"O leão","alt":"Dante num vale de pedras, diante do leão."},
+   "ornamento": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 2 (the panther).jpg","corte":[0.215,0.46,0.13,0.19],"sombra":0.45,"largura":66,"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"A onça diante de Dante"}
+  },
+  "edgar-allan-poe/a-dream-within-a-dream": {
+   "topo": {"fonte":"ia:picturesqueeurop01tayl/n253","corte":[0.5,0.1,0.36,0.8],"gira":90,"largura":560,"agua":true,"legenda":"Costa da Cornualha","alt":"Ondas que chegam à praia, com rochedos ao longe."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n263","corte":[0.155,0.085,0.775,0.775],"legenda":"Eddystone Lighthouse","alt":"Ondas enormes quebram contra um farol."},
+   "segunda": {"fonte":"ia:picturesqueeurop01tayl/n187","corte":[0.12,0.065,0.78,0.44],"gira":90,"legenda":"Off Tantallon","alt":"Um barco entre ondas altas e nuvens escuras."}
+  },
+  "fernando-pessoa/autopsicografia": {
+   "topo": {"fonte":"wc:Locomotive gravure (1899).jpg","corte":[0.02,0.3,0.95,0.53],"largura":350,"sozinho":true,"ceu":0.05,"niveis":[0.01,0.55],"inverte":true,"obra":"Revue générale des chemins de fer, Paris, 1899","legenda":"Locomotiva","alt":"Uma locomotiva a vapor sobre os trilhos."},
+   "lateral": {"fonte":"wc:Gray internal structure of heart.png","corte":[0.17,0,0.7,1],"altura":380,"isola":0,"contorno":[[0.1,0.1],[0.3,0.02],[0.62,0.02],[0.76,0.14],[0.78,0.3],[0.9,0.42],[0.98,0.62],[0.97,0.82],[0.8,0.96],[0.6,0.95],[0.3,0.82],[0.08,0.56],[0.02,0.36]],"obra":"Henry V. Carter, para a Anatomy de Henry Gray, 1858","legenda":"O coração por dentro","alt":"Desenho anatômico de um coração aberto."},
+   "ornamento": {"fonte":"wc:Gray internal structure of heart.png","corte":[0.17,0,0.7,1],"isola":0,"largura":58,"contorno":[[0.1,0.1],[0.3,0.02],[0.62,0.02],[0.76,0.14],[0.78,0.3],[0.9,0.42],[0.98,0.62],[0.97,0.82],[0.8,0.96],[0.6,0.95],[0.3,0.82],[0.08,0.56],[0.02,0.36]],"obra":"Henry V. Carter, para a Anatomy de Henry Gray, 1858","legenda":"O coração por dentro"}
+  },
+  "fiodor-dostoievski/noites-brancas": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n703","corte":[0.115,0.3,0.64,0.14],"largura":550,"ceu":0.2,"niveis":[0.3,0.997],"gama":1.8,"legenda":"A contemplação dos céus","alt":"Céu estrelado sobre montanhas."},
+   "lateral": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n68","corte":[0.1,0.15,0.665,0.645],"legenda":"O viajante sobre as ruínas","alt":"Alguém sentado no alto, sozinho, olha o céu e a cidade ao longe."},
+   "segunda": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n703","corte":[0.115,0.14,0.64,0.48],"altura":330,"legenda":"A contemplação dos céus","alt":"O céu cheio de estrelas sobre montanhas e árvores."}
+  },
+  "florbela-espanca/fanatismo": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n623","corte":[0.14,0.23,0.64,0.27],"largura":300,"sozinho":true,"ceu":0.1,"gama":1.6,"legenda":"Os cometas","alt":"Um cometa sobre o mar, com barcos."},
+   "lateral": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n661","corte":[0.12,0.155,0.65,0.62],"legenda":"O cometa de 1858","alt":"Um cometa no céu estrelado, sobre a cidade."},
+   "ornamento": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n661","corte":[0.43,0.222,0.235,0.208],"isola":0,"contorno":[[0.02,0.98],[0.1,0.66],[0.4,0.25],[0.7,0.04],[1,0],[1,0.3],[0.6,0.4],[0.25,0.75],[0.14,1]],"legenda":"O cometa de 1858"}
+  },
+  "florbela-espanca/languidez": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n128","corte":[0.5,0.1,0.48,0.84],"gira":90,"largura":620,"agua":true,"legenda":"Pôr do sol no mar","alt":"O fim da tarde sobre o mar."},
+   "lateral": {"fonte":"wc:Lilium candidum in Les liliacees.jpg","corte":[0.06,0,0.9,0.91],"isola":0.85,"niveis":[0.01,0.62],"obra":"Pierre-Joseph Redouté, Les Liliacées, Paris, 1802–1816","legenda":"Açucena","alt":"Uma haste de açucenas abertas."},
+   "ornamento": {"fonte":"wc:Lilium candidum in Les liliacees.jpg","corte":[0.3,0.1,0.64,0.33],"isola":0.9,"largura":82,"niveis":[0.01,0.7],"gama":1.6,"obra":"Pierre-Joseph Redouté, Les Liliacées, Paris, 1802–1816","legenda":"Açucena"}
+  },
+  "francisca-julia/musa-impassivel": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n293","corte":[0.1,0.34,0.66,0.195],"largura":420,"legenda":"O sol","alt":"Nuvens altas sob os raios do sol."},
+   "lateral": {"fonte":"wc:Rondanini Medusa Denkm985.png","corte":[0,0,1,1],"altura":272,"isola":0,"contorno":[[0,0.18],[0.2,0.1],[0.35,0.02],[0.65,0.02],[0.8,0.1],[1,0.18],[0.98,0.4],[0.88,0.52],[0.88,0.72],[0.74,0.9],[0.5,0.96],[0.26,0.9],[0.16,0.72],[0.12,0.5],[0.02,0.38]],"obra":"A. Baumeister, Denkmäler des klassischen Altertums, v. 2, Munique, 1885","legenda":"Medusa Rondanini","alt":"Uma cabeça antiga de pedra, de olhos vazios e cabelos revoltos."},
+   "ornamento": {"fonte":"wc:Rondanini Medusa Denkm985.png","corte":[0,0,1,1],"isola":0,"largura":68,"contorno":[[0,0.18],[0.2,0.1],[0.35,0.02],[0.65,0.02],[0.8,0.1],[1,0.18],[0.98,0.4],[0.88,0.52],[0.88,0.72],[0.74,0.9],[0.5,0.96],[0.26,0.9],[0.16,0.72],[0.12,0.5],[0.02,0.38]],"obra":"A. Baumeister, Denkmäler des klassischen Altertums, v. 2, Munique, 1885","legenda":"Medusa Rondanini"}
+  },
+  "franz-kafka/die-verwandlung": {
+   "topo": {"fonte":"ia:bnf-bpt6k10443224/n360","corte":[0.165,0.47,0.625,0.25],"largura":370,"legenda":"La vieille et les deux servantes","alt":"Uma cama desfeita num quarto escuro."},
+   "lateral": {"fonte":"ia:structurelifehis00mial/n83","corte":[0.3,0.09,0.5,0.84],"largura":215,"altura":586,"isola":0,"contorno":[[0.22,0],[0.78,0],[0.74,0.13],[0.9,0.24],[0.96,0.5],[0.94,0.78],[0.86,0.98],[0.16,0.98],[0.12,0.78],[0.12,0.5],[0.14,0.24],[0.3,0.13]],"legenda":"Barata: músculos do dorso","alt":"Uma barata de costas, aberta num desenho anatômico."},
+   "segunda": {"fonte":"ia:structurelifehis00mial/n155","corte":[0.27,0.12,0.44,0.76],"largura":215,"altura":586,"isola":0.85,"niveis":[0.02,0.5],"legenda":"Barata: traqueias","alt":"O corpo de uma barata visto por dentro, em linhas finas."},
+   "ornamento": {"fonte":"ia:structurelifehis00mial/n155","corte":[0.27,0.12,0.44,0.76],"isola":0,"largura":30,"inverte":true,"contorno":[[0.5,0.02],[0.9,0.2],[0.94,0.5],[0.9,0.8],[0.5,0.98],[0.1,0.8],[0.06,0.5],[0.1,0.2]],"legenda":"Barata: traqueias"}
+  },
+  "franz-kafka/kleine-fabel": {
+   "topo": {"fonte":"ia:bnf-bpt6k10443224/n154","corte":[0.165,0.52,0.625,0.2],"largura":360,"legenda":"Conseil tenu par les rats","alt":"Uma multidão de ratos reunidos."},
+   "lateral": {"fonte":"ia:bnf-bpt6k10443224/n262","corte":[0.16,0.195,0.625,0.54],"legenda":"Le chat et le vieux rat","alt":"Um gato pendurado pelas patas de trás sobre ratos que fogem."},
+   "ornamento": {"fonte":"ia:brehmstierlebena002breh/n655","corte":[0.2,0.35,0.68,0.22],"isola":0.7,"largura":110,"contorno":[[0.04,0.42],[0.2,0.16],[0.5,0.02],[0.72,0.14],[0.8,0.5],[1,0.62],[1,0.78],[0.7,0.84],[0.4,0.94],[0.16,0.84],[0.02,0.6]],"legenda":"Rato"}
+  },
+  "goncalves-dias/cancao-do-exilio": {
+   "topo": {"fonte":"ia:deuxannesaubr00biaruoft/n380","corte":[0.09,0.31,0.66,0.28],"largura":330,"agua":true,"legenda":"À beira do rio","alt":"Palmeiras e mata à beira de um rio do Brasil."},
+   "lateral": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n52","corte":[0.16,0.22,0.605,0.555],"legenda":"Paisagem dos trópicos","alt":"Palmeiras altas à beira da água, com montanhas ao fundo."},
+   "ornamento": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n52","corte":[0.55,0.265,0.22,0.2],"sombra":0.42,"largura":80,"legenda":"Paisagem dos trópicos"}
+  },
+  "johann-wolfgang-von-goethe/ein-gleiches": {
+   "topo": {"fonte":"ia:picturesqueeurop02tayl/n317","corte":[0.12,0.5,0.82,0.37],"largura":520,"legenda":"In the Val d’Ossau","alt":"Abetos e rochas no fundo de um vale."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n378","corte":[0.045,0.05,0.82,0.8],"legenda":"Giant’s Causeway","alt":"Um cume sobre a encosta, e alguém sentado nas pedras."},
+   "ornamento": {"fonte":"ia:picturesqueeurop01tayl/n378","corte":[0.05,0.045,0.82,0.5],"isola":0,"largura":96,"contorno":[[0.549,0],[0.622,0.13],[0.695,0.31],[0.817,0.45],[0.939,0.61],[0.988,0.91],[0.793,0.99],[0.549,0.91],[0.305,0.99],[0,0.97],[0,0.47],[0.183,0.29],[0.341,0.31],[0.451,0.17]],"legenda":"Giant’s Causeway"}
+  },
+  "johann-wolfgang-von-goethe/erlkonig": {
+   "topo": {"fonte":"ia:picturesqueeurop02tayl/n226","corte":[0.5,0.1,0.35,0.8],"gira":90,"largura":620,"legenda":"Carvalhos de Fontainebleau","alt":"Troncos e sombras de uma floresta."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n399","corte":[0.15,0.105,0.775,0.77],"legenda":"Smailholm Tower","alt":"Cavaleiros num vale sob a lua coberta de nuvens."},
+   "segunda": {"fonte":"ia:picturesqueeurop01tayl/n123","corte":[0.13,0.47,0.72,0.44],"gira":90,"legenda":"Burnham Beeches","alt":"Troncos velhos e retorcidos numa floresta."},
+   "ornamento": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.55,0.44,0.37,0.29],"gira":270,"sombra":0.3,"largura":80,"legenda":"Paisagem de inverno"}
+  },
+  "liev-tolstoi/o-ceu-de-austerlitz": {
+   "topo": {"fonte":"wc:Bataille d'Austerlitz, 2 décembre 1805.jpg","corte":[0.03,0.34,0.94,0.32],"largura":560,"obra":"Gravura de livro francês, 1855, British Library","legenda":"Batalha de Austerlitz","alt":"Cavaleiros e soldados na batalha de Austerlitz."},
+   "lateral": {"fonte":"ia:bnf-bpt6k1044324z/n230","corte":[0.165,0.18,0.635,0.545],"legenda":"Jupiter et le passager","alt":"Um homem caído de costas no chão, sob nuvens altas."},
+   "segunda": {"fonte":"ia:boytravellersinr00knox/n240","corte":[0.07,0.16,0.8,0.58],"altura":320,"legenda":"Batalha entre franceses e russos","alt":"Cavaleiros e soldados em luta, sob nuvens de fumaça."},
+   "ornamento": {"fonte":"ia:bnf-bpt6k1044324z/n230","corte":[0.165,0.583,0.318,0.114],"isola":0,"largura":110,"contorno":[[0,0.095],[0.2,0.143],[0.4,0.476],[0.7,0.429],[0.94,0.286],[0.92,0.619],[0.6,0.905],[0.36,0.857],[0.1,0.524]],"legenda":"Jupiter et le passager"}
+  },
+  "lima-barreto/a-patria-que-quisera-ter": {
+   "topo": {"fonte":"ia:deuxannesaubr00biaruoft/n412","corte":[0.12,0.31,0.6,0.31],"largura":330,"agua":true,"legenda":"Plantas da bacia do Amazonas","alt":"Folhas largas à beira de um rio."},
+   "lateral": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n613","corte":[0.115,0.165,0.68,0.64],"legenda":"Le Verrier no gabinete","alt":"Um homem debruçado sobre papéis, à luz do lampião, num gabinete com livros e globo."},
+   "ornamento": {"fonte":"ia:deuxannesaubr00biaruoft/n412","corte":[0.12,0.3,0.6,0.27],"isola":0.8,"largura":96,"legenda":"Plantas da bacia do Amazonas"}
+  },
+  "luis-de-camoes/amor-e-fogo-que-arde-sem-se-ver": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n11","corte":[0.21,0.53,0.65,0.27],"largura":330,"ceu":0.15,"niveis":[0.05,0.97],"legenda":"Erupções do Sol","alt":"Línguas de fogo na superfície do Sol."},
+   "lateral": {"fonte":"ia:amorumemblemataf00veen/n122","corte":[0.18,0.19,0.43,0.68],"legenda":"O Amor diante da vela","alt":"O Cupido diante da chama de uma vela."},
+   "ornamento": {"fonte":"ia:amorumemblemataf00veen/n122","corte":[0.41,0.24,0.13,0.34],"isola":0,"largura":34,"contorno":[[0.5,0],[0.9,0.25],[0.72,0.6],[0.95,0.88],[0.5,1],[0.1,0.9],[0.3,0.6],[0.1,0.25]],"legenda":"O Amor diante da vela"}
+  },
+  "luis-de-camoes/mudam-se-os-tempos-mudam-se-as-vontades": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.06,0.1,0.55,0.84],"gira":270,"largura":620,"legenda":"Paisagem de inverno","alt":"Uma casa e árvores nuas num campo coberto de neve."},
+   "lateral": {"fonte":"ia:atmosphere00flamiala/n236","corte":[0.08,0.1,0.84,0.45],"gira":90,"legenda":"Paisagem de verão","alt":"Árvores cheias de folhas junto de um moinho de água."},
+   "ornamento": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.55,0.44,0.37,0.29],"gira":270,"sombra":0.3,"largura":70,"legenda":"Paisagem de inverno"}
+  },
+  "machado-de-assis/olhos-de-ressaca": {
+   "topo": {"fonte":"ia:picturesqueeurop01tayl/n187","corte":[0.55,0.08,0.34,0.8],"gira":90,"largura":600,"agua":true,"legenda":"Off Tantallon","alt":"Ondas altas que arrastam um barco."},
+   "lateral": {"fonte":"ia:atmosphere00flamiala/n371","corte":[0.06,0.26,0.88,0.42],"gira":90,"legenda":"Tromba no mar","alt":"Uma onda enorme que se ergue e puxa o mar em volta."},
+   "ornamento": {"fonte":"ia:picturesqueeurop01tayl/n187","corte":[0.635,0.25,0.13,0.24],"gira":90,"sombra":0.3,"largura":90,"legenda":"Off Tantallon"}
+  },
+  "marcel-proust/la-petite-madeleine": {
+   "topo": {"fonte":"ia:picturesqueeurop01tayl/n420","corte":[0.13,0.42,0.7,0.2],"largura":420,"legenda":"Canterbury","alt":"Telhados e torres de uma igreja entre árvores."},
+   "lateral": {"fonte":"wc:Tilia cordata - Köhler–s Medizinal-Pflanzen-139.jpg","corte":[0,0.01,0.99,0.92],"isola":0.93,"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Tília","alt":"Um ramo de tília com folhas, flores e frutos."},
+   "segunda": {"fonte":"ia:oceanworldbeingd00figuuoft/n413","corte":[0.25,0.275,0.5,0.305],"altura":290,"isola":0.9,"legenda":"Vieira","alt":"Uma concha de vieira, com as estrias em leque."},
+   "ornamento": {"fonte":"ia:oceanworldbeingd00figuuoft/n413","corte":[0.25,0.275,0.5,0.305],"isola":0.9,"legenda":"Vieira"}
+  },
+  "mario-de-sa-carneiro/quasi": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n104","corte":[0.05,0.2,0.9,0.16],"largura":600,"ceu":0.2,"legenda":"As aves e a altura do voo","alt":"Aves de asas abertas sobre picos altos."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n281","corte":[0.125,0.145,0.765,0.735],"legenda":"Melrose Abbey","alt":"Ruínas de uma abadia, com ogivas abertas para o céu."},
+   "ornamento": {"fonte":"ia:atmosphere00flamiala/n104","corte":[0.63,0.085,0.29,0.055],"sombra":0.4,"largura":96,"legenda":"As aves e a altura do voo"}
+  },
+  "paul-verlaine/chanson-d-automne": {
+   "topo": {"fonte":"ia:picturesqueeurop01tayl/n141","corte":[0.35,0.1,0.5,0.78],"gira":90,"largura":520,"legenda":"Hayes Common","alt":"Galhos tortos e folhas de uma árvore velha."},
+   "lateral": {"fonte":"ia:violinitsfamousm84hart/n205","corte":[0.02,0.09,0.95,0.8],"isola":0.8,"niveis":[0.02,0.5],"legenda":"Dois violinos","alt":"Dois violinos, um de frente e outro de costas."},
+   "segunda": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.05,0.1,0.9,0.42],"gira":270,"legenda":"Paisagem de inverno","alt":"Árvores sem folhas num campo de neve."},
+   "ornamento": {"fonte":"ia:violinitsfamousm84hart/n205","corte":[0.05,0.1,0.43,0.78],"isola":0.8,"niveis":[0.02,0.5],"largura":30,"legenda":"Dois violinos"}
+  },
+  "rainer-maria-rilke/der-panther": {
+   "topo": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.045,0.265,0.84,0.37],"largura":225,"ceu":0.05,"grade":22,"teto":0.5,"legenda":"Pantera-negra","alt":"A pantera vai e volta atrás das barras."},
+   "lateral": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.035,0.2,0.855,0.51],"altura":272,"legenda":"Pantera-negra","alt":"Uma pantera-negra encolhida sobre um tronco, de cabeça baixa."},
+   "segunda": {"fonte":"ia:brehmstierlebena001breh/n484","corte":[0.045,0.21,0.83,0.5],"altura":270,"legenda":"Pantera-nebulosa","alt":"Uma pantera-nebulosa deitada num tronco, de olhar fixo."},
+   "ornamento": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.07,0.27,0.8,0.42],"isola":0.72,"largura":96,"contorno":[[0.02,0.5],[0.16,0.28],[0.36,0.06],[0.62,0.03],[0.84,0.2],[0.92,0.5],[0.72,0.5],[0.84,0.72],[0.78,0.92],[0.55,0.92],[0.5,0.66],[0.25,0.56],[0.26,0.72],[0.1,0.8]],"legenda":"Pantera-negra"}
+  },
+  "rainer-maria-rilke/herbsttag": {
+   "topo": {"fonte":"ia:tableaudeparis01texi/n167","corte":[0.03,0.07,0.94,0.2],"largura":600,"legenda":"Vinhas de Thomery","alt":"Vinhas numa encosta à beira do rio."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n482","corte":[0.1,0.1,0.74,0.71],"legenda":"The Lime-Walk","alt":"Uma alameda de árvores altas, com gente ao fundo."},
+   "segunda": {"fonte":"wc:Vitis vinifera - Köhler–s Medizinal-Pflanzen-145.jpg","corte":[0,0,1,0.97],"isola":0.93,"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Videira","alt":"Um ramo de videira com folhas e um cacho de uvas."},
+   "ornamento": {"fonte":"wc:Vitis vinifera - Köhler–s Medizinal-Pflanzen-145.jpg","corte":[0.6,0.53,0.4,0.47],"isola":0.93,"largura":50,"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Videira"}
+  },
+  "ricardo-reis/as-rosas-amo-dos-jardins-de-adonis": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n122","corte":[0.38,0.12,0.55,0.8],"gira":90,"largura":560,"legenda":"O nascer do sol visto do Righi","alt":"A luz da manhã sobre as montanhas."},
+   "lateral": {"fonte":"wc:Redoute - Rosa centifolia foliacea.jpg","corte":[0,0.03,0.97,0.865],"isola":0.95,"obra":"Pierre-Joseph Redouté, Les Roses, Paris, 1817–1824","legenda":"Rosa centifolia","alt":"Uma rosa aberta, com botões, folhas e espinhos."},
+   "ornamento": {"fonte":"wc:Redoute - Rosa centifolia foliacea.jpg","corte":[0.28,0.08,0.56,0.31],"isola":0.95,"largura":76,"obra":"Pierre-Joseph Redouté, Les Roses, Paris, 1817–1824","legenda":"Rosa centifolia"}
+  },
+  "walt-whitman/a-noiseless-patient-spider": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n828","corte":[0.14,0.3,0.84,0.2],"largura":620,"ceu":0.1,"niveis":[0.25,0.99],"gama":1.6,"legenda":"O céu do norte","alt":"Estrelas espalhadas no espaço."},
+   "lateral": {"fonte":"ia:brehmstierlebena009breh/n775","corte":[0.1,0.275,0.43,0.345],"niveis":[0.01,0.6],"legenda":"Aranha-de-cruz","alt":"Uma aranha e a teia que ela estende entre os ramos."},
+   "ornamento": {"fonte":"ia:brehmstierlebena009breh/n808","corte":[0.41,0.31,0.52,0.31],"sombra":0.72,"niveis":[0.01,0.6],"largura":78,"legenda":"Tarântula"}
+  },
+  "william-blake/the-tyger": {
+   "topo": {"fonte":"ia:bnf-bpt6k1044324z/n184","corte":[0.175,0.38,0.64,0.2],"largura":400,"legenda":"Le loup et le chasseur","alt":"Troncos de uma floresta à noite."},
+   "lateral": {"fonte":"ia:brehmstierlebena001breh/n459","corte":[0.08,0.07,0.86,0.83],"legenda":"Tigre","alt":"Um tigre de frente, com filhotes, na mata."},
+   "segunda": {"fonte":"wc:SFR b+w - tiger.jpg","corte":[0.03,0.03,0.94,0.94],"altura":240,"obra":"J. D. Wyss, The Swiss Family Robinson, Londres, 1891","legenda":"Um tigre salta","alt":"Um tigre salta sobre a presa, no meio do mato."},
+   "ornamento": {"fonte":"ia:brehmstierlebena001breh/n459","corte":[0.5,0.445,0.225,0.155],"isola":0,"niveis":[0.2,0.62],"contorno":[[0.96,0.5],[0.944,0.619],[0.898,0.73],[0.825,0.825],[0.73,0.898],[0.619,0.944],[0.5,0.96],[0.381,0.944],[0.27,0.898],[0.175,0.825],[0.102,0.73],[0.056,0.619],[0.04,0.5],[0.056,0.381],[0.102,0.27],[0.175,0.175],[0.27,0.102],[0.381,0.056],[0.5,0.04],[0.619,0.056],[0.73,0.102],[0.825,0.175],[0.898,0.27],[0.944,0.381]],"legenda":"Tigre"}
+  }
+ }
+}

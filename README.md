@@ -11,7 +11,7 @@ Acervo online de poemas, trechos e citações. Cada texto é lido em uma página
 | `BUSCAR.md` | Instruções para coletar os textos |
 | `conteudo/` | Textos, autores e pendências |
 | `prototipos/` | Protótipos aprovados; abrem direto no navegador |
-| `arte/` | Gravuras originais e fichas de origem |
+| `arte/` | Gerador das gravuras em pontos, com a receita e a origem de cada uma |
 | `site/` | Código do site, em Astro |
 
 ## Ver os protótipos

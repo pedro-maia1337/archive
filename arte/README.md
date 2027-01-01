@@ -1,5 +1,31 @@
 # Arte
 
-Gravuras originais e versões em pontos usadas pelo site. Ainda vazia: as artes dos protótipos estão em `prototipos/*/comum/arte/`, com a origem em cada `ficha-de-arte.yaml`.
+As gravuras em pontos de cada texto nascem aqui. As regras estão em `DESIGN.md`, na seção "Gravuras em pontos".
 
-Uma pasta por texto, com a gravura de origem, o recorte e a ficha. O processo e as regras estão em `DESIGN.md`, na seção "Gravuras em pontos".
+| Arquivo | O que é |
+| --- | --- |
+| `receitas.json` | Para cada texto: gravura de origem, recorte, legenda, texto alternativo e ajustes. Em `obras`, a fonte de cada livro |
+| `gerar.mjs` | Baixa os originais e escreve as peças em `site/public/arte/textos/` e as medidas e origens em `site/src/lib/artes.json` |
+| `originais/` | Cópias baixadas. Fora do Git: o endereço de cada uma está na receita |
+
+## Peças
+
+- **topo**: a cena da placa. Repete em espelho até preencher a largura, e se desfaz para cima.
+- **lateral**: a gravura que invade a página. O texto corre em degraus ao lado do contorno dela.
+- **segunda** e **terceira**: acompanham a continuação do original e a tradução. Opcionais.
+- **ornamento**: a figura pequena dos dois lados do título. Opcional.
+
+## Gerar
+
+Na raiz do projeto, depois de `npm install` em `site/`:
+
+```sh
+node arte/gerar.mjs            # todos os textos
+node arte/gerar.mjs albatros   # só os que têm "albatros" no id
+```
+
+Para dar arte a um texto novo, acrescente a receita dele e gere. Sem receita, a página usa a gravura do tema.
+
+Só entram gravuras em domínio público ou originais, e a cena parte de uma imagem concreta da obra. A origem aparece no fim de cada leitura.
+
+Le Bateau ivre tem arte exclusiva, feita à mão, em `site/public/arte/bateau-ivre/`. As artes dos protótipos continuam em `prototipos/*/comum/arte/`.

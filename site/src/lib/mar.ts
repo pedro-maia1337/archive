@@ -1,9 +1,9 @@
 /**
- * Arte do Bateau ivre em pontos, ao vivo. Portado de prototipos/leitor/comum/mar.js.
+ * Gravuras do leitor em pontos, ao vivo. Portado de prototipos/leitor/comum/mar.js.
  * <canvas data-mar="barco afogado navio">: a rolagem dissolve uma gravura na seguinte.
  * data-trilho: seletor do bloco cuja leitura comanda a dissolução. data-quieto: sem ondulação.
  * data-luz: sempre claro sobre escuro. data-largo: preenche a largura, com o centro da gravura no centro.
- * Imagens em /arte/bateau-ivre/: R = tom, G = recorte.
+ * Imagens em /arte/bateau-ivre/, ou no caminho dado ("/arte/textos/autor/texto/topo"): R = tom, G = recorte.
  */
 import { BAYER } from './pontos';
 
@@ -26,7 +26,7 @@ export function iniciarMar() {
 
   for (const nome of new Set(artes.flatMap((a) => a.nomes))) {
     const img = new Image();
-    img.src = `/arte/bateau-ivre/${nome}.png`;
+    img.src = nome.startsWith('/') ? `${nome}.png` : `/arte/bateau-ivre/${nome}.png`;
     imagens.set(nome, img);
   }
 

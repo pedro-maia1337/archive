@@ -13,7 +13,7 @@ const quadras = (de: number, ate: number) => corpo.original.slice(de - 1, ate);
 ---
 
 <section class="com-proa" id="original">
-  <figure class="fig proa arte"><canvas data-mar="proa" data-quieto role="img" aria-label="Proa de um veleiro sobre um polvo gigante entre as ondas"></canvas></figure>
+  <figure class="fig proa arte" data-contorno="0.24:0.91 0.42:0.88 0.6:0.74 1:1"><canvas data-mar="proa" data-quieto role="img" aria-label="Proa de um veleiro sobre um polvo gigante entre as ondas"></canvas></figure>
   <Versos estrofes={quadras(1, 6)} lang="fr" capitular />
 </section>
 <section class="dupla">
@@ -36,28 +36,8 @@ const quadras = (de: number, ate: number) => corpo.original.slice(de - 1, ate);
 </section>
 
 <script>
+  import { iniciarDegraus } from '../../lib/degraus';
   import { iniciarMar } from '../../lib/mar';
   iniciarMar();
-
-  // Texto em degraus: cada estrofe recua conforme o contorno da proa. [até esta fração da altura, largura ocupada]
-  const CONTORNO = [[0.24, 0.91], [0.42, 0.88], [0.6, 0.74], [1, 1]];
-  const PROPORCAO = 0.995 * 1.449; // altura útil do desenho em relação à largura
-  const secao = document.querySelector<HTMLElement>('.com-proa')!, proa = secao.querySelector<HTMLElement>('.proa')!;
-  const estrofes = [...secao.querySelectorAll<HTMLElement>('.estrofe')];
-  const degraus = () => {
-    for (const e of estrofes) e.style.marginLeft = '';
-    const estilo = getComputedStyle(proa);
-    if (estilo.position !== 'absolute' || estilo.display === 'none') return;
-    const r = proa.getBoundingClientRect(), altura = r.width * PROPORCAO, x0 = secao.getBoundingClientRect().left;
-    for (const e of estrofes) {
-      const b = e.getBoundingClientRect(), de = (b.top - r.top) / altura, ate = (b.bottom - r.top) / altura;
-      let largura = 0, topo = 0;
-      for (const [y, l] of CONTORNO) { if (ate > topo && de < y) largura = Math.max(largura, l); topo = y; }
-      if (largura) e.style.marginLeft = `${Math.max(0, r.left + r.width * largura + 16 - x0)}px`;
-    }
-  };
-  degraus();
-  addEventListener('resize', degraus);
-  addEventListener('modo', degraus);
-  document.fonts.ready.then(degraus);
+  iniciarDegraus();
 </script>
