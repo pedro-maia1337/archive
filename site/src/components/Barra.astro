@@ -1,0 +1,35 @@
+---
+import { SITE, TEXTO_DO_DIA, rota } from '../lib/acervo';
+
+interface Props {
+  tela: string;
+}
+const { tela } = Astro.props;
+const links = [
+  ['leitura', rota.texto(TEXTO_DO_DIA), 'Leitura'],
+  ['autores', rota.autores, 'Autores'],
+  ['temas', rota.temas, 'Temas'],
+  ['indice', rota.indice, 'Índice'],
+];
+// em uma seção, mas não na página dela: aria-current="true"
+const atual = (k: string) =>
+  k === tela ? (k === 'leitura' ? 'true' : 'page') : k === 'autores' && tela === 'autor' ? 'true' : undefined;
+---
+
+<header class="barra" data-pagefind-ignore>
+  <nav class="links" aria-label="Principal">
+    {links.map(([k, href, nome]) => <a href={href} aria-current={atual(k)}>{nome}</a>)}
+  </nav>
+  <a class="marca" href={rota.inicio} aria-current={tela === 'inicio' ? 'page' : undefined}>{SITE}.</a>
+  <div class="controles">
+    <slot name="controles" />
+    <button type="button" data-acao="menor" aria-label="Diminuir o texto">A−</button>
+    <button type="button" data-acao="maior" aria-label="Aumentar o texto">A+</button>
+    <button type="button" data-acao="texto" aria-pressed="false">Só texto</button>
+    <button type="button" data-acao="noite" aria-pressed="false">Noite</button>
+  </div>
+</header>
+
+<script>
+  import '../lib/modos';
+</script>

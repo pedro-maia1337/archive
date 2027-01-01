@@ -1,21 +1,42 @@
 ---
 import '../styles/global.css';
+import Barra from '../components/Barra.astro';
 import { SITE } from '../lib/acervo';
 
 interface Props {
   titulo?: string;
+  descricao?: string;
+  /** Item da barra a sublinhar. */
+  tela: 'inicio' | 'leitura' | 'autores' | 'autor' | 'temas' | 'indice';
+  /** O modo livro tem a própria barra e não usa esta. */
+  semBarra?: boolean;
 }
-const { titulo } = Astro.props;
+const { titulo, descricao = 'Poemas, trechos e citações, cada um em uma página própria.', tela, semBarra = false } = Astro.props;
 ---
 
 <!doctype html>
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{titulo ? `${titulo} · ${SITE}` : SITE}</title>
+    <meta name="description" content={descricao} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      // antes da primeira pintura, para a página não piscar de dia quando o modo é noite
+      try {
+        const r = document.documentElement, g = (k) => localStorage.getItem('leitor.' + k);
+        if (g('noite') === '1') r.dataset.modo = 'noite';
+        if (g('texto') === '1') r.classList.add('so-texto');
+        r.style.setProperty('--escala', g('escala') || '1');
+      } catch {}
+    </script>
   </head>
-  <body>
+  <body data-tela={tela}>
+    {!semBarra && (
+      <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+      <Barra tela={tela}><slot name="controles" slot="controles" /></Barra>
+    )}
     <slot />
   </body>
 </html>

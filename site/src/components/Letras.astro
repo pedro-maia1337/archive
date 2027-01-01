@@ -1,0 +1,11 @@
+---
+// Letras góticas que flutuam, uma a uma. Vai dentro de um título; o leitor de tela recebe o texto inteiro.
+interface Props {
+  texto: string;
+}
+const { texto } = Astro.props;
+let n = 0;
+const palavras = texto.split(' ').map((p) => [...p].map((c) => ({ c, i: n++ })));
+---
+
+<span class="sr-only">{texto}</span><span class="deriva" aria-hidden="true" data-pagefind-ignore>{palavras.map((p, k) => <>{k > 0 && ' '}<span class="pal">{p.map(({ c, i }) => <i style={`--i:${i}`}>{c}</i>)}</span></>)}</span>

@@ -1,11 +1,41 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { lerCorpo, textoPuro } from './texto';
 
 export const SITE = 'Acervo literário';
 
+export type Texto = CollectionEntry<'textos'>;
+export type Autor = CollectionEntry<'autores'>;
+
 /** Os sete temas com imagem, na ordem da tela de Temas. */
 export const TEMAS = ['mar', 'noite', 'janela', 'flor', 'olhos', 'horas', 'barco'] as const;
+export type Tema = (typeof TEMAS)[number];
+export const NOME_TEMA: Record<Tema, string> = {
+  mar: 'Mar', noite: 'Noite', janela: 'Janela', flor: 'Flor', olhos: 'Olhos', horas: 'Horas', barco: 'Barco',
+};
 
-export const autorDe = (texto: CollectionEntry<'textos'>) => texto.id.split('/')[0];
+export const LINGUA: Record<Texto['data']['idioma'], string> = {
+  pt: 'português', fr: 'francês', en: 'inglês', es: 'espanhol', de: 'alemão', it: 'italiano', ru: 'russo',
+};
+
+/** Texto do dia: abre o início e é o destino de "Leitura" na barra. É o único com arte exclusiva. */
+export const TEXTO_DO_DIA = 'arthur-rimbaud/le-bateau-ivre';
+
+/* Endereços: usar sempre estas funções, para nenhum link ser montado à mão. */
+export const rota = {
+  inicio: '/',
+  autores: '/autores/',
+  temas: '/temas/',
+  indice: '/indice/',
+  /** `verso` é o número da linha (poema) ou do parágrafo (prosa) no original. */
+  texto: (id: string, verso?: number) => `/leitura/${id}/${verso ? `#v${verso}` : ''}`,
+  livro: (id: string, verso?: number) => `/leitura/${id}/livro/${verso ? `#v${verso}` : ''}`,
+  autor: (id: string) => `/autores/${id}/`,
+  tema: (tema: Tema) => `/temas/#${tema}`,
+  /** Índice já filtrado. */
+  busca: (f: { q?: string; autor?: string; tema?: string }) => `/indice/?${new URLSearchParams(f)}`,
+};
+
+export const autorDe = (texto: Texto) => texto.id.split('/')[0];
 
 /** Só o que foi conferido com a fonte e pode ser publicado. */
 export const textosPublicados = () =>
@@ -19,3 +49,17 @@ export async function autoresPublicados() {
   const comTexto = new Set(textos.map(autorDe));
   return autores.filter((a) => comTexto.has(a.id));
 }
+
+/** Primeiro verso ou primeira frase, sem cortar palavra. */
+export function abertura(texto: Texto, max = 110) {
+  const s = textoPuro(lerCorpo(texto.body).original[0][0]).trim();
+  if (s.length <= max) return s;
+  const c = s.slice(0, max);
+  const fim = c.search(/[.?!](?=[^.?!]*$)/);
+  return fim > 40 ? c.slice(0, fim + 1) : c.replace(/[\s,;:]*\s\S*$/, '') + ' …';
+}
+
+export const plural = (n: number, s: string, p = s + 's') => `${n} ${n === 1 ? s : p}`;
+
+/** Ano de uma data da ficha ("1854-10-20", "c. 1524"); vazio se não houver. */
+export const ano = (data: string) => data.match(/^(c\. )?\d{4}/)?.[0] ?? '';

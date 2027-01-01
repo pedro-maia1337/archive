@@ -1,0 +1,36 @@
+---
+// Gravura em pontos desenhada no navegador. O tamanho vem do CSS de quem usa; some em "Só texto".
+import { FICHA, GRAVURAS, type Gravura } from '../lib/arte';
+
+interface Props {
+  nome: Gravura;
+  alt?: string;
+  /** Sempre clara sobre escuro: para as placas. */
+  luz?: boolean;
+  estrelas?: boolean;
+  /** Alinha a gravura ao pé da caixa, e não ao topo. */
+  pe?: boolean;
+  /** Fração da altura a partir da qual a água ondula. */
+  onda?: number;
+  densidade?: number;
+  class?: string;
+}
+const { nome, alt = FICHA[nome].alt, luz, estrelas, pe, onda, densidade, class: classe } = Astro.props;
+---
+
+<canvas
+  class:list={['gravura arte', classe]}
+  data-gravura={nome}
+  data-foco={GRAVURAS[nome].foco}
+  data-luz={luz || undefined}
+  data-estrelas={estrelas || undefined}
+  data-pe={pe || undefined}
+  data-onda={onda}
+  data-densidade={densidade}
+  role="img"
+  aria-label={alt}></canvas>
+
+<script>
+  import { iniciarPontos } from '../lib/pontos';
+  iniciarPontos();
+</script>

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./tokens.css";
+@import "./comum.css";
 
 @theme inline {
   --color-fundo: var(--fundo);
@@ -17,7 +18,7 @@
 }
 
 @layer base {
-  body { background: var(--fundo); color: var(--texto); font: 18px/1.45 var(--font-leitura); }
-  a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+  body { background: var(--fundo); color: var(--texto); font: calc(18px * var(--escala))/1.45 var(--font-leitura); }
+  a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
   :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 }
