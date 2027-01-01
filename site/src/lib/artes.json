@@ -1,4 +1,114 @@
 {
+ "afanassi-fet/sussurro-respiracao-timida": {
+  "topo": {
+   "alt": "Um riacho entre árvores altas.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O riacho na mata"
+    ],
+    "obra": "Charles-François Daubigny, A Stream in the Mondois Valley",
+    "link": "https://commons.wikimedia.org/wiki/File:A_Stream_in_the_Mondois_Valley_MET_DP822239.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um riacho sob árvores altas, com claridade entre as copas.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 297,
+   "h": 470,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.92,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ "alberto-caeiro/da-mais-alta-janela-da-minha-casa": {
+  "topo": {
+   "alt": "Um homem de braços cruzados olha para fora, sobre a meia-porta.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Homem debruçado na porta"
+    ],
+    "obra": "Adriaen van Ostade, 1653 ou antes",
+    "link": "https://commons.wikimedia.org/wiki/File:Boer_leunend_op_onderdeur._NL-HlmNHA_1477_53010932.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem debruçado na meia-porta de casa, sob uma trepadeira.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 349,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.9
+   ]
+  }
+ },
  "alberto-caeiro/o-meu-olhar-e-nitido-como-um-girassol": {
   "topo": {
    "alt": "Girassóis abertos, em fila.",
@@ -121,6 +231,123 @@
    "h": 61
   }
  },
+ "alberto-de-oliveira/vaso-grego": {
+  "topo": {
+   "alt": "Figuras de túnica num friso grego.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Friso de um vaso grego"
+    ],
+    "obra": "Thomas Kirk, Outlines from the Figures upon Greek Vases, Londres, 1804",
+    "link": "https://archive.org/details/outlinesfromfigu00hami/page/n96"
+   },
+   {
+    "legendas": [
+     "Ânfora com tocador de cítara"
+    ],
+    "obra": "A. S. Murray, Handbook of Greek Archaeology, Londres, 1892",
+    "link": "https://archive.org/details/handbookofgreeka00murruoft/page/n112"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma ânfora grega com um tocador de cítara pintado em negro.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 300,
+   "h": 399,
+   "alcance": [
+    0.79,
+    0.84,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.9,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.95,
+    0.94,
+    0.92,
+    0.9,
+    0.88,
+    0.85,
+    0.82,
+    0.79,
+    0.75,
+    0.7,
+    0.71,
+    0.75,
+    0.74
+   ]
+  }
+ },
+ "aleksandr-blok/noite-rua-lampiao-farmacia": {
+  "topo": {
+   "alt": "Um canal à noite, com uma ponte e janelas acesas.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A ponte Ferdinand, em Viena"
+    ],
+    "obra": "Litografia vienense, c. 1840",
+    "link": "https://commons.wikimedia.org/wiki/File:Ferdinand's_bridge%2C_Vienna%2C_ca.1840.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A lua sobre um canal e uma ponte, à noite.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 325,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.91,
+    0.81
+   ]
+  }
+ },
  "aleksandr-puchkin/eu-amei-a-senhora": {
   "topo": {
    "alt": "Uma vela acesa no escuro, e o Cupido ao lado da mesa."
@@ -182,6 +409,118 @@
    "h": 60
   }
  },
+ "alfonsina-storni/tu-me-quieres-blanca": {
+  "topo": {
+   "alt": "Flores brancas de miolo escuro.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Crisântemo"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_131)_(7851513726).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de crisântemos brancos.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 423,
+   "alcance": [
+    0.58,
+    0.64,
+    0.64,
+    0.57,
+    0.69,
+    0.91,
+    0.96,
+    0.68,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.86,
+    0.91,
+    1,
+    0.88,
+    0.89,
+    0.99,
+    0.8,
+    0.81,
+    0.77,
+    0.77,
+    0.84,
+    0.85,
+    0.95,
+    0.72,
+    0.7,
+    1
+   ]
+  }
+ },
+ "almeida-garrett/a-janella-do-valle": {
+  "topo": {
+   "alt": "Flores de madressilva.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Madressilva"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_123)_(7851508046).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de madressilva em flor.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 395,
+   "alcance": [
+    0.64,
+    0.89,
+    0.9,
+    0.9,
+    0.94,
+    0.94,
+    0.93,
+    0.93,
+    0.85,
+    0.85,
+    0.84,
+    0.64,
+    0.64,
+    0.78,
+    0.78,
+    0.77,
+    0.77,
+    0.76,
+    0.73,
+    0.72,
+    0.78,
+    0.78,
+    0.78,
+    0.77,
+    0.74,
+    0.65,
+    0.5,
+    0.43,
+    0.42
+   ]
+  }
+ },
  "almeida-garrett/barca-bella": {
   "topo": {
    "alt": "Um barco entre as ondas.",
@@ -233,6 +572,118 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "almeida-garrett/este-inferno-de-amar": {
+  "topo": {
+   "alt": "Frisos e ornamentos no alto de uma lareira.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Lareira"
+    ],
+    "obra": "Giovanni Battista Piranesi, Diverse maniere d’adornare i cammini, Roma, 1769",
+    "link": "https://commons.wikimedia.org/wiki/File:Bird_in_shell_at_the_center_of_the_lintel%2C_with_a_frieze_of_trophies%2C_surmounted_by_an_overmantel_with_candelabra_and_flanked_by_chairs._(Ch._d%C3%A9cor%C3%A9e_d'une_frise_de_casques_et_d'armures_._._.)_MET_DP828305.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O fogo aceso numa lareira esculpida.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 207,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.93,
+    0.91,
+    0.9,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.88,
+    0.73
+   ]
+  }
+ },
+ "alphonsus-de-guimaraens/a-cathedral": {
+  "topo": {
+   "alt": "A torre e o telhado de uma igreja entre casas.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Saint-Étienne-du-Mont"
+    ],
+    "obra": "Charles Meryon, Eaux-fortes sur Paris, 1852",
+    "link": "https://commons.wikimedia.org/wiki/File:Eaux-fortes_sur_Paris_%3B_13%2C_num%C3%A9rot%C3%A9e_7._(Saint-Etienne-du-Mont)_-_(estampe)._Num%C3%A9risation_de_RESERVE_EF-397_(1)-BOITE_ECU_-_Charles_Meryon_-_btv1b55002272x.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma igreja estreita, de torre alta, entre muros escuros.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 281,
+   "h": 470,
+   "alcance": [
+    0.98,
+    0.98,
+    0.95,
+    0.96,
+    0.93,
+    0.92,
+    0.92,
+    0.93,
+    0.94,
+    0.94,
+    0.89,
+    0.9,
+    0.9,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.95,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.9,
+    0.91,
+    0.94,
+    0.93
    ]
   }
  },
@@ -361,6 +812,296 @@
    ]
   }
  },
+ "alvares-de-azevedo/lembranca-de-morrer": {
+  "topo": {
+   "alt": "Cruzes e ciprestes contra a lua.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O cemitério ao luar"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-15.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A lua nasce atrás das cruzes de um cemitério.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 406,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.84
+   ]
+  }
+ },
+ "alvares-de-azevedo/pallida-a-luz-da-lampada-sombria": {
+  "topo": {
+   "alt": "Ondas de espuma à noite.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O mar sob a lua",
+     "A aparição sobre o mar"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-24.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma figura de véu claro flutua sobre o mar, sob a lua.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 426,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.89,
+    0.87
+   ]
+  }
+ },
+ "alvares-de-azevedo/se-eu-morresse-amanha": {
+  "topo": {
+   "alt": "Uma mulher de véu escuro olha pela janela.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A mulher na janela"
+    ],
+    "obra": "James McNeill Whistler, Once a Week, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Count_Burkhardt_(Whistler).png"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher de véu escuro, de pé, olha pela janela.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.25,
+    0.2,
+    0.4
+   ],
+   "w": 300,
+   "h": 467,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.93,
+    0.92,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ "alvaro-de-campos/aniversario": {
+  "topo": {
+   "alt": "Uma mulher põe a mesa diante da lareira.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A mesa posta"
+    ],
+    "obra": "Walter Crane, em Clarence Cook, The House Beautiful, Nova York, 1878",
+    "link": "https://commons.wikimedia.org/wiki/File:Clarence_Cook%2C_The_House_Beautiful._Frontispiz_Ausgabe_1878.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher arruma a mesa de chá numa sala cheia de louça; um gato dorme no tapete.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.5,
+    0.4
+   ],
+   "w": 300,
+   "h": 448,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.9,
+    0.89
+   ]
+  }
+ },
+ "alvaro-de-campos/poema-em-linha-recta": {
+  "topo": {
+   "alt": "Mascarados de chapéu de pluma, curvados em reverência.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Guatsetto e Mestolino",
+     "Guatsetto"
+    ],
+    "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
+    "link": "https://commons.wikimedia.org/wiki/File:Balli_di_Sfessania%2C_Guatsetto_-_Mestolino._Septi%C3%A8me_num%C3%A9ro_d'une_suite_de_24_pi%C3%A8ces_(Lieure_385%2C_Meaume_645)%2C_GDUT1321.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um mascarado de chapéu de pluma, curvado em reverência.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 358,
+   "alcance": [
+    0.65,
+    0.67,
+    0.68,
+    0.68,
+    0.78,
+    0.78,
+    0.78,
+    0.75,
+    0.7,
+    0.68,
+    0.7,
+    0.71,
+    0.63,
+    0.65,
+    0.66,
+    0.67,
+    0.67,
+    0.67,
+    0.58,
+    0.9,
+    0.99,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
  "alvaro-de-campos/tabacaria": {
   "topo": {
    "alt": "Fachadas de uma rua movimentada, com carruagens e gente a pé."
@@ -457,6 +1198,175 @@
   "ornamento": {
    "w": 46,
    "h": 60
+  }
+ },
+ "alvaro-de-campos/todas-as-cartas-de-amor": {
+  "topo": {
+   "alt": "Uma mulher lê uma folha de papel sob uma árvore em flor.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A leitora"
+    ],
+    "obra": "Walter Crane, A Flower Wedding, c. 1905",
+    "link": "https://commons.wikimedia.org/wiki/File:Jonquils_and_English_Leaves.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher de saia longa lê uma carta sob uma árvore em flor.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 198,
+   "h": 470,
+   "alcance": [
+    0.96,
+    0.96,
+    0.93,
+    0.94,
+    0.89,
+    0.89,
+    0.89,
+    0.89,
+    0.92,
+    0.92,
+    0.85,
+    0.86,
+    0.86,
+    0.93,
+    0.95,
+    0.94,
+    0.93,
+    0.92,
+    0.88,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.89,
+    0.85,
+    0.85,
+    0.88,
+    0.93,
+    0.93
+   ]
+  }
+ },
+ "antero-de-quental/mors-amor": {
+  "topo": {
+   "alt": "Cabeças de cavalo na sombra.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O corcel"
+    ],
+    "obra": "Odilon Redon, Le Coursier, 1894",
+    "link": "https://commons.wikimedia.org/wiki/File:Le_coursier_(BM_1926%2C0313.103).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A cabeça de um cavalo que sai da sombra.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 351,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ "antero-de-quental/na-mao-de-deus": {
+  "topo": {
+   "alt": "Um lavrador e seus bois no alto de uma colina.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A lavra no alto da colina",
+     "O pastor adormecido"
+    ],
+    "obra": "Samuel Palmer, The Sleeping Shepherd, 1857",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_(British%2C_1805-1881)_-_The_Sleeping_Shepherd_-_1966.186_-_Cleveland_Museum_of_Art.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um pastor dorme sob uma latada; ao longe, bois lavram a colina.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 368,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.92
+   ]
   }
  },
  "antero-de-quental/o-palacio-da-ventura": {
@@ -688,6 +1598,340 @@
    "h": 61
   }
  },
+ "antonio-machado/anoche-cuando-dormia": {
+  "topo": {
+   "alt": "Uma cascata entre árvores.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "As quedas do Clyde"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1809",
+    "link": "https://commons.wikimedia.org/wiki/File:Drawing_of_the_Clyde_(Liber_Studiorum%2C_part_IV%2C_plate_18)_MET_DP821384.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma cascata cai entre rochas e árvores.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 328,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.92,
+    0.81
+   ]
+  }
+ },
+ "antonio-machado/caminante-son-tus-huellas": {
+  "topo": {
+   "alt": "Uma estrada de terra entre árvores sem folhas.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Entrada de aldeia"
+    ],
+    "obra": "Adolphe Appian, Entrée du village d’Artemare, século XIX",
+    "link": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_village_d'Artemare.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Sulcos de rodas numa estrada de terra, entre árvores altas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 321,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.81
+   ]
+  }
+ },
+ "antonio-nobre/ballada-do-caixao": {
+  "topo": {
+   "alt": "Dois homens com uma tocha, numa cripta.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A cripta"
+    ],
+    "obra": "Gustave Doré, Les Compagnons de Jéhu, 1858",
+    "link": "https://commons.wikimedia.org/wiki/File:Dumas_-_Les_compagnons_de_J%C3%A9hu%2C_1858%2C_p226.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Dois homens com uma tocha diante de um caixão, numa cripta.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 409,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.86
+   ]
+  }
+ },
+ "antonio-nobre/menino-e-moco": {
+  "topo": {
+   "alt": "Torres de um castelo, entre nuvens.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O castelo alegre"
+    ],
+    "obra": "Victor Hugo, Le Gai Château, c. 1847",
+    "link": "https://commons.wikimedia.org/wiki/File:Le_gai_ch%C3%A2teau.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um castelo de muitas torres sobre um rochedo.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 313,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.78
+   ]
+  }
+ },
+ "arthur-rimbaud/le-dormeur-du-val": {
+  "topo": {
+   "alt": "Gente e ovelhas deitadas na relva, sob as árvores.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Pastores na mata"
+    ],
+    "obra": "Charles-François Daubigny, 1874",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Shepherd_and_Shepherdess_(Le_Berger_et_la_bergere)%2C_1874%2C_NGA_41953.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Gente e ovelhas descansam na relva, sob árvores altas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 380,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92
+   ]
+  }
+ },
+ "arthur-rimbaud/ma-boheme": {
+  "topo": {
+   "alt": "Uma torre com luz, sob um céu de estrelas.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A torre solitária"
+    ],
+    "obra": "Samuel Palmer, The Lonely Tower, 1879",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_The_Lonely_Tower.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma torre acesa no alto da colina, sob as estrelas.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 351,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.9
+   ]
+  }
+ },
  "arthur-rimbaud/sensation": {
   "topo": {
    "alt": "Campos abertos até o horizonte."
@@ -736,6 +1980,118 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "arthur-rimbaud/voyelles": {
+  "topo": {
+   "alt": "Blocos de gelo de uma geleira, em preto e branco.",
+   "movimento": [
+    "neve"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A geleira do Ródano"
+    ],
+    "obra": "Félix Vallotton, Glacier du Rhône, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_Glacier_du_Rh%C3%B4ne.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Lanças de gelo de uma geleira.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 300,
+   "h": 303,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  }
+ },
+ "augusto-dos-anjos/budhismo-moderno": {
+  "topo": {
+   "alt": "Urubus sobre a relva.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Urubus"
+    ],
+    "obra": "John James Audubon, The Birds of America, Londres, 1827–1838",
+    "link": "https://commons.wikimedia.org/wiki/File:106_Black_Vulture_or_Carrion_Crow.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Dois urubus sobre um animal morto.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 169,
+   "alcance": [
+    0.56,
+    0.64,
+    0.62,
+    0.63,
+    0.66,
+    0.81,
+    0.83,
+    0.86,
+    0.86,
+    0.86,
+    0.84,
+    0.72,
+    0.7,
+    0.69,
+    0.72,
+    0.75,
+    0.78,
+    0.79,
+    0.91,
+    0.97,
+    0.99,
+    0.99,
+    1,
+    0.99,
+    0.99,
+    0.99,
+    0.99,
+    1,
+    1
    ]
   }
  },
@@ -803,6 +2159,118 @@
    "h": 28
   }
  },
+ "augusto-dos-anjos/psychologia-de-um-vencido": {
+  "topo": {
+   "alt": "O corpo anelado de um verme, enrolado em laços.",
+   "movimento": [
+    "balanco"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Um verme"
+    ],
+    "obra": "Brehms Tierleben, Leipzig",
+    "link": "https://commons.wikimedia.org/wiki/File:Arenia_fragilis.png"
+   }
+  ],
+  "lateral": {
+   "alt": "O corpo anelado de um verme, enrolado em laços.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 201,
+   "alcance": [
+    0.8,
+    0.87,
+    0.9,
+    0.93,
+    0.94,
+    0.95,
+    0.97,
+    0.98,
+    0.98,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.93,
+    0.91,
+    0.87,
+    0.52,
+    0.53,
+    0.53,
+    0.53,
+    0.52,
+    0.51,
+    0.5,
+    0.45,
+    0.42,
+    0
+   ]
+  }
+ },
+ "augusto-dos-anjos/vandalismo": {
+  "topo": {
+   "alt": "Arcos de uma igreja em ruína.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Saint-André-des-Arts em demolição"
+    ],
+    "obra": "Gravura francesa, século XIX",
+    "link": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_de_Saint-Andr%C3%A9_des_Arts%2C_lors_de_sa_d%C3%A9molition_en_1815.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma igreja gótica sem teto, com a torre de pé e pedras pelo chão.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 448,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.9,
+    0.89
+   ]
+  }
+ },
  "augusto-dos-anjos/versos-intimos": {
   "topo": {
    "alt": "Túmulos entre troncos de ciprestes."
@@ -850,6 +2318,507 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "auta-de-souza/flores": {
+  "topo": {
+   "alt": "Rosas abertas e uma borboleta.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rosas"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_141)_(7851521424).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de rosas com borboletas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 352,
+   "alcance": [
+    0.62,
+    0.66,
+    0.7,
+    0.75,
+    0.76,
+    0.8,
+    0.8,
+    0.78,
+    0.76,
+    0.8,
+    0.86,
+    0.87,
+    0.87,
+    0.88,
+    0.88,
+    0.89,
+    0.95,
+    1,
+    0.99,
+    0.91,
+    0.87,
+    0.83,
+    0.81,
+    0.81,
+    0.68,
+    0.6,
+    0.6,
+    0.57,
+    0.57
+   ]
+  }
+ },
+ "bernardim-ribeiro/menina-e-moca": {
+  "topo": {
+   "alt": "Um barco parado num lago entre montes.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Inverary, no lago Fyne"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1811",
+    "link": "https://commons.wikimedia.org/wiki/File:Inverary_Pier%2C_Loch_Fyne%2C_Morning_(Liber_Studiorum%2C_part_VII%2C_plate_35)_MET_DP821402.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um barco à vela num lago calmo, entre montes.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 444,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.89,
+    0.9,
+    0.91,
+    0.88
+   ]
+  }
+ },
+ "bocage/magro-de-olhos-azues": {
+  "topo": {
+   "alt": "Um homem de chapéu, com um cachimbo, sorri.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O fumante risonho"
+    ],
+    "obra": "Adriaen van Ostade, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_Smiling_Smoker.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem de chapéu, sentado à mesa com um cachimbo, sorri.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 287,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
+   ]
+  }
+ },
+ "camilo-pessanha/chorae-arcadas": {
+  "topo": {
+   "alt": "Os arcos de uma ponte sobre o rio.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A ponte sobre o Sena"
+    ],
+    "obra": "Auguste Lepère, Le Pont Neuf, 1913",
+    "link": "https://commons.wikimedia.org/wiki/File:Auguste_Lep%C3%A8re%2C_Le_Pont_Neuf%2C_1913%2C_NGA_133994.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Os arcos de uma ponte, com barcos à margem do rio.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 329,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.93,
+    0.81
+   ]
+  }
+ },
+ "camilo-pessanha/floriram-por-engano-as-rosas-bravas": {
+  "topo": {
+   "alt": "Rosas de cinco pétalas entre folhas.",
+   "movimento": [
+    "petalas",
+    "neve"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rosas bravas"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_128)_(7851511328).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de rosas bravas, com frutos.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 300,
+   "h": 378,
+   "alcance": [
+    0.73,
+    0.46,
+    0.8,
+    0.81,
+    0.89,
+    0.91,
+    0.94,
+    0.94,
+    1,
+    0.99,
+    0.93,
+    0.94,
+    0.92,
+    0.91,
+    0.81,
+    0.8,
+    0.71,
+    0.86,
+    0.94,
+    0.94,
+    0.91,
+    0.87,
+    0.89,
+    0.84,
+    0.84,
+    0.41,
+    0.4,
+    0.39,
+    0.73
+   ]
+  }
+ },
+ "camilo-pessanha/inscripcao": {
+  "topo": {
+   "alt": "Um cavaleiro e seu rebanho numa planície vasta.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rebanho na planície"
+    ],
+    "obra": "Água-tinta, Library of Congress",
+    "link": "https://commons.wikimedia.org/wiki/File:Goats_in_the_field_LCCN2003656038.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um rochedo e uma planície sob nuvens, com um cavaleiro ao longe.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 174,
+   "alcance": [
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.91,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.92,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.81,
+    0.7
+   ]
+  }
+ },
+ "camilo-pessanha/singra-o-navio": {
+  "topo": {
+   "alt": "Peixes chatos nadam em água clara.",
+   "movimento": [
+    "agua"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Peixes no fundo da água"
+    ],
+    "obra": "Brehms Tierleben, Leipzig",
+    "link": "https://commons.wikimedia.org/wiki/File:BonyFlatfish.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Peixes chatos descem pela água clara.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 393,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.86
+   ]
+  }
+ },
+ "casimiro-de-abreu/meus-oito-annos": {
+  "topo": {
+   "alt": "Palmeiras diante do mar e dos morros do Rio de Janeiro.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Praia Rodrigues"
+    ],
+    "obra": "Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:Praya_Rodriguez.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Palmeiras altas diante do mar e dos morros.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 457,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.93,
+    0.92,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.91,
+    0.92,
+    0.92
+   ]
+  }
+ },
+ "castro-alves/adormecida": {
+  "topo": {
+   "alt": "Flores e folhas de jasmim.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Jasmineiro"
+    ],
+    "obra": "Pierre-Joseph Redouté, em Duhamel du Monceau, Traité des arbres et arbustes, Paris, 1801",
+    "link": "https://commons.wikimedia.org/wiki/File:Jasmin_officinale_-_Jasmin_officinal_(NYPL_b14485031-1108756).tiff"
+   }
+  ],
+  "lateral": {
+   "alt": "Um galho de jasmineiro em flor.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 432,
+   "alcance": [
+    0.44,
+    0.55,
+    0.59,
+    0.59,
+    0.7,
+    0.7,
+    0.61,
+    0.58,
+    0.48,
+    0.5,
+    0.54,
+    0.55,
+    0.78,
+    0.77,
+    0.85,
+    0.89,
+    0.74,
+    0.75,
+    0.55,
+    0.58,
+    0.76,
+    0.75,
+    0.74,
+    0.9,
+    0.88,
+    0.94,
+    0.97,
+    0.98,
+    0.55
    ]
   }
  },
@@ -1062,6 +3031,118 @@
     0.95,
     0.93,
     0.84
+   ]
+  }
+ },
+ "cesar-vallejo/los-heraldos-negros": {
+  "topo": {
+   "alt": "Cavaleiros a galope numa planície.",
+   "movimento": [
+    "areia"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O tropel"
+    ],
+    "obra": "Johann Moritz Rugendas, El rapto, século XIX",
+    "link": "https://commons.wikimedia.org/wiki/File:El_rapto).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Cavalos e cavaleiros em disparada.",
+   "movimento": [
+    "areia"
+   ],
+   "w": 300,
+   "h": 280,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.94,
+    0.76
+   ]
+  }
+ },
+ "cesario-verde/contrariedades": {
+  "topo": {
+   "alt": "Homens curvados sobre uma folha de papel, à janela.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "À janela"
+    ],
+    "obra": "Adriaen van Ostade, c. 1667",
+    "link": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_-_Os_cantores.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Homens à janela, curvados sobre uma folha de papel.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 345,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
    ]
   }
  },
@@ -1329,6 +3410,62 @@
    "h": 55
   }
  },
+ "charles-baudelaire/l-ennemi": {
+  "topo": {
+   "alt": "Uma praia escura sob nuvens de tempestade.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A baía de Weymouth"
+    ],
+    "obra": "Maxime Lalanne, a partir de John Constable",
+    "link": "https://commons.wikimedia.org/wiki/File:Baie_de_Weymouth_(Constable)_-_Lalanne_sc._d'ap._Constable._LCCN2003674013.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um clarão entre nuvens de tempestade, sobre uma praia.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 300,
+   "h": 327,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.92,
+    0.81
+   ]
+  }
+ },
  "charles-baudelaire/l-homme-et-la-mer": {
   "topo": {
    "alt": "Um navio minúsculo entre ondas enormes.",
@@ -1442,6 +3579,344 @@
     0.94,
     0.95,
     0.92
+   ]
+  }
+ },
+ "christina-rossetti/remember": {
+  "topo": {
+   "alt": "Um vulto de manto na sombra.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O homem espiado"
+    ],
+    "obra": "Victor Hugo, L’Homme épié",
+    "link": "https://commons.wikimedia.org/wiki/File:L'homme_%C3%A9pi%C3%A9%2C_931.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um vulto de manto escuro, parado, junto a uma sombra.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 309,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.78
+   ]
+  }
+ },
+ "claudio-manuel-da-costa/destes-penhascos": {
+  "topo": {
+   "alt": "Paredes de pedra de um desfiladeiro.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Os penhascos"
+    ],
+    "obra": "Charles-François Daubigny, São Jerônimo, c. 1840",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Saint_Jerome%2C_c.1840%2C_NGA_156051.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Penhascos abruptos sobre um vale de pedra.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 363,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91
+   ]
+  }
+ },
+ "cruz-e-sousa/acrobata-da-dor": {
+  "topo": {
+   "alt": "Mascarados de plumas em passos largos de dança.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Esgangarato e Cocodrillo",
+     "Esgangarato"
+    ],
+    "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
+    "link": "https://commons.wikimedia.org/wiki/File:Cap._Esgangarato%2C_Cap._Cocodrillo._1621-1622_(21220002).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um mascarado de plumas salta num passo de dança.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 439,
+   "alcance": [
+    0.65,
+    0.66,
+    0.68,
+    0.69,
+    0.67,
+    0.63,
+    0.62,
+    0.59,
+    0.97,
+    0.67,
+    0.64,
+    0.52,
+    0.55,
+    0.55,
+    0.57,
+    0.61,
+    0.66,
+    0.69,
+    0.76,
+    0.78,
+    0.81,
+    0.87,
+    0.9,
+    0.92,
+    0.82,
+    0.96,
+    0.97,
+    1,
+    1
+   ]
+  }
+ },
+ "cruz-e-sousa/antifona": {
+  "topo": {
+   "alt": "Flores brancas de magnólia.",
+   "movimento": [
+    "petalas",
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Magnólia"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_104)_(7851491138).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de magnólia, com a flor aberta.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 419,
+   "alcance": [
+    0.98,
+    0.91,
+    1,
+    0.99,
+    0.86,
+    0.95,
+    0.93,
+    0.94,
+    0.8,
+    0.91,
+    0.97,
+    0.98,
+    0.92,
+    0.91,
+    0.88,
+    0.85,
+    0.96,
+    0.85,
+    0.94,
+    0.97,
+    0.86,
+    0.93,
+    0.99,
+    0.99,
+    0.93,
+    0.95,
+    0.84,
+    0.59,
+    0.79
+   ]
+  }
+ },
+ "cruz-e-sousa/carcere-das-almas": {
+  "topo": {
+   "alt": "Escadas e passadiços de uma prisão.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A ponte levadiça"
+    ],
+    "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
+    "link": "https://commons.wikimedia.org/wiki/File:Focillon-Piranesi_p0065-Les_prisons%2C_pl_7.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma prisão imensa, de escadas, pontes e cordas.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 397,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
+   ]
+  }
+ },
+ "cruz-e-sousa/sinfonias-do-ocaso": {
+  "topo": {
+   "alt": "A lua nasce atrás de ciprestes.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A lua nascente"
+    ],
+    "obra": "Samuel Palmer, The Rising Moon, 1857",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_The_Rising_Moon%2C_1857_(The_Etching_Club%2C_1857).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A lua nasce atrás de ciprestes, sobre um rebanho deitado.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 308,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.78
    ]
   }
  },
@@ -1597,6 +4072,235 @@
   "ornamento": {
    "w": 43,
    "h": 58
+  }
+ },
+ "dante-alighieri/tanto-gentile": {
+  "topo": {
+   "alt": "Uma mulher pensativa, com asas de borboleta.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O amor-perfeito"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, Paris, 1847",
+    "link": "https://commons.wikimedia.org/wiki/File:Pens%C3%A9e_(Grandville).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher de vestido longo e asas de borboleta, pensativa junto a um pedestal.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 300,
+   "h": 367,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.92
+   ]
+  }
+ },
+ "dino-campana/la-chimera": {
+  "topo": {
+   "alt": "Um perfil de mulher na sombra.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Perfil"
+    ],
+    "obra": "Odilon Redon, 1887",
+    "link": "https://commons.wikimedia.org/wiki/File:Dramatique_et_grandiose_avec_sa_figure_de_pr%C3%A9tresse_druidique_Odilon_Redon.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O perfil de uma mulher de cabelos escuros, meio na sombra.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.7,
+    0.45,
+    0.4
+   ],
+   "w": 300,
+   "h": 403,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.84
+   ]
+  }
+ },
+ "dom-dinis/ai-flores-do-verde-pino": {
+  "topo": {
+   "alt": "Um pinheiro no alto de um morro.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O pinheiro"
+    ],
+    "obra": "Ex-líbris, início do século XX",
+    "link": "https://commons.wikimedia.org/wiki/File:Ex_Libris_Emma_Eames_MET_DP873088.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um pinheiro de copa larga no alto de um morro, com aves ao longe.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 314,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.78
+   ]
+  }
+ },
+ "eca-de-queiros/falhamos-a-vida": {
+  "topo": {
+   "alt": "Telhados e paredes de pedra de uma rua velha.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rua velha"
+    ],
+    "obra": "Gravura francesa, século XIX",
+    "link": "https://commons.wikimedia.org/wiki/File:Derniers_restes_du_coll%C3%A8ge_de_Cluny_%C3%A0_l'angle_de_la_rue_de_Cluny_et_de_la_rue_des_Gr%C3%A8s%2C_1848.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma casa de pedra numa esquina, ao fim da tarde.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 408,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.85
+   ]
   }
  },
  "edgar-allan-poe/a-dream-within-a-dream": {
@@ -1789,6 +4493,118 @@
    ]
   }
  },
+ "edna-st-vincent-millay/afternoon-on-a-hill": {
+  "topo": {
+   "alt": "Um prado alto, com árvores ao fundo.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O prado em Villerville"
+    ],
+    "obra": "Charles-François Daubigny, 1875",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Meadow_at_Grave%2C_near_Villerville_(Le_Pre_des_Graves%2C_a_Villerville)%2C_1875%2C_NGA_33790.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um prado de capim ao vento, sob nuvens.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 305,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  }
+ },
+ "eduard-moerike/er-ists": {
+  "topo": {
+   "alt": "Folhas largas de violeta.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A violeta"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, Paris, 1847",
+    "link": "https://commons.wikimedia.org/wiki/File:Violette_(Grandville).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma moça sentada entre folhas e flores de violeta.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 315,
+   "alcance": [
+    0.44,
+    0.57,
+    0.81,
+    0.87,
+    0.84,
+    0.81,
+    0.81,
+    0.83,
+    0.86,
+    0.9,
+    0.99,
+    0.99,
+    1,
+    0.99,
+    1,
+    0.99,
+    0.97,
+    0.98,
+    0.98,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.95,
+    0.88,
+    0.85
+   ]
+  }
+ },
  "eduard-moerike/um-mitternacht": {
   "topo": {
    "alt": "Uma cidade escura à beira da água, sob estrelas.",
@@ -1843,6 +4659,452 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "emily-bronte/i-am-heathcliff": {
+  "topo": {
+   "alt": "Rochas à beira de um riacho, sob uma árvore.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Árvore e rochas"
+    ],
+    "obra": "Anthonie Waterloo, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:L'Anier_(Hollstein_48)%2C_GDUT9400.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma grande árvore sobre rochas, à beira de um riacho.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 261,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.75
+   ]
+  }
+ },
+ "emily-dickinson/because-i-could-not-stop-for-death": {
+  "topo": {
+   "alt": "Uma carruagem com seus cavalos.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A carruagem"
+    ],
+    "obra": "Thomas W. Knox, The Boy Travellers in the Russian Empire, Nova York, 1886",
+    "link": "https://archive.org/details/boytravellersinr00knox/page/n172"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma carruagem de três cavalos, com o cocheiro e gente à porta.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 214,
+   "alcance": [
+    0.71,
+    0.75,
+    0.78,
+    0.81,
+    0.83,
+    0.84,
+    0.87,
+    0.89,
+    0.9,
+    0.92,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.82,
+    0.86,
+    0.89,
+    0.73,
+    0.72,
+    0.68,
+    0.57
+   ]
+  }
+ },
+ "emily-dickinson/hope-is-the-thing-with-feathers": {
+  "topo": {
+   "alt": "Andorinhas sobre um lago, com nuvens de chuva.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "As andorinhas"
+    ],
+    "obra": "Félix Bracquemond, As andorinhas, c. 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bracquemond%2C_Les_Hirondelles_(The_Swallows)%2C_c._1884%2C_NGA_119768.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Andorinhas voam baixo sobre um lago, antes da tempestade.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 300,
+   "h": 334,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "emily-dickinson/i-died-for-beauty": {
+  "topo": {
+   "alt": "Túmulos e estátuas à beira de uma estrada antiga.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A via dos túmulos"
+    ],
+    "obra": "Giovanni Battista Piranesi, Le antichità romane, Roma, 1756",
+    "link": "https://commons.wikimedia.org/wiki/File:Antichina_piranese.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Túmulos antigos empilhados, com torres e estátuas.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 343,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "emily-dickinson/i-m-nobody": {
+  "topo": {
+   "alt": "Rãs à beira do brejo.",
+   "movimento": [
+    "balanco"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rãs"
+    ],
+    "obra": "Brehms Tierleben, Leipzig",
+    "link": "https://commons.wikimedia.org/wiki/File:Brehms_Tierleben_(Plate-_Brutpflegende_Laubfr)_BHL2977687.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Rãs entre o capim, à beira do brejo.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 452,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ "euclides-da-cunha/o-sertanejo-e-antes-de-tudo-um-forte": {
+  "topo": {
+   "alt": "Uma árvore seca diante de um vale e de montes.",
+   "movimento": [
+    "areia"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Caminho na serra"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n469"
+   }
+  ],
+  "lateral": {
+   "alt": "Um caminho entre rochas, com uma árvore seca diante de um vale.",
+   "movimento": [
+    "areia"
+   ],
+   "w": 300,
+   "h": 271,
+   "alcance": [
+    0.78,
+    0.83,
+    0.88,
+    0.91,
+    0.95,
+    0.96,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.97,
+    0.97,
+    0.98,
+    0.98,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.94,
+    0.93,
+    0.91,
+    0.88,
+    0.84,
+    0.8,
+    0.75
+   ]
+  }
+ },
+ "euclides-da-cunha/toda-esta-aparencia-de-cansaco-ilude": {
+  "topo": {
+   "alt": "Um vaqueiro a galope persegue um boi.",
+   "movimento": [
+    "areia"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O laço"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n376"
+   }
+  ],
+  "lateral": {
+   "alt": "Um vaqueiro a cavalo laça um boi em disparada.",
+   "movimento": [
+    "areia"
+   ],
+   "w": 300,
+   "h": 174,
+   "alcance": [
+    0.63,
+    0.89,
+    0.89,
+    0.8,
+    0.79,
+    0.81,
+    0.95,
+    0.79,
+    0.91,
+    0.91,
+    0.82,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.83,
+    0.86,
+    0.94,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.89,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.8,
+    0.62
+   ]
+  }
+ },
+ "fagundes-varela/cantico-do-calvario": {
+  "topo": {
+   "alt": "Um penhasco sobre o mar revolto.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A costa de Yorkshire"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Coast_of_Yorkshire%2C_Near_Whitby_(Liber_Studiorum%2C_part_V%2C_plate_24)_MET_DP821394.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um farol sobre o penhasco e o mar revolto embaixo.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 290,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
    ]
   }
  },
@@ -1905,6 +5167,118 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "federico-garcia-lorca/cancion-de-jinete-1860": {
+  "topo": {
+   "alt": "Cavaleiros numa estrada, entre árvores.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Cavaleiros à noite"
+    ],
+    "obra": "Max Klinger, Märztage III, 1883",
+    "link": "https://commons.wikimedia.org/wiki/File:Max_Klinger%2C_M%C3%A4rztage_III_(March_Days_III)%2C_1883%2C_NGA_159893.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Cavaleiros numa estrada escura, sob uma lua pequena.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 418,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.87
+   ]
+  }
+ },
+ "federico-garcia-lorca/romance-sonambulo": {
+  "topo": {
+   "alt": "A balaustrada de um terraço, à noite.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O terraço"
+    ],
+    "obra": "Max Klinger, 1883",
+    "link": "https://commons.wikimedia.org/wiki/File:Max_Klinger%2C_In_Flagranti%2C_1883%2C_NGA_159884.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma casa entre folhagens e um terraço, à noite.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 358,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9
    ]
   }
  },
@@ -2033,6 +5407,62 @@
    ]
   }
  },
+ "fernando-pessoa/o-sino-da-minha-aldeia": {
+  "topo": {
+   "alt": "Uma casa com torre no alto de um morro.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A torre no alto"
+    ],
+    "obra": "Caspar David Friedrich",
+    "link": "https://commons.wikimedia.org/wiki/File:FCDc025d_0163_Kiel_0.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma casa com torre de sino no alto de um morro.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 364,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91
+   ]
+  }
+ },
  "fiodor-dostoievski/noites-brancas": {
   "topo": {
    "alt": "Céu estrelado sobre montanhas."
@@ -2117,6 +5547,175 @@
     0.92,
     0.93,
     0.81
+   ]
+  }
+ },
+ "fiodor-tiutchev/com-a-razao-nao-se-entende-a-russia": {
+  "topo": {
+   "alt": "Uma capela e um casebre na estepe.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A estepe",
+     "Corrida perigosa"
+    ],
+    "obra": "Thomas W. Knox, The Boy Travellers in the Russian Empire, Nova York, 1886",
+    "link": "https://archive.org/details/boytravellersinr00knox/page/n402"
+   }
+  ],
+  "lateral": {
+   "alt": "Três cavalos arrastam um trenó pelo ar, à beira de um barranco.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 300,
+   "h": 333,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "fiodor-tiutchev/silentium": {
+  "topo": {
+   "alt": "Uma montanha branca sobre um mar de nuvens, sob a lua.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A Jungfrau"
+    ],
+    "obra": "Félix Vallotton, La Jungfrau, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_La_Jungfrau_1892.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma montanha branca sob a lua crescente e as estrelas.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 223,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.9,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.93,
+    0.9,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.88,
+    0.73
+   ]
+  }
+ },
+ "florbela-espanca/eu": {
+  "topo": {
+   "alt": "Uma mulher de manto escuro.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Finette"
+    ],
+    "obra": "James McNeill Whistler, Finette, 1859",
+    "link": "https://commons.wikimedia.org/wiki/File:Finette_LACMA_M.85.26.8.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher de manto escuro e vestido largo, de pé.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 436,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.88
    ]
   }
  },
@@ -2235,6 +5834,123 @@
   "ornamento": {
    "w": 73,
    "h": 62
+  }
+ },
+ "florbela-espanca/os-versos-que-te-fiz": {
+  "topo": {
+   "alt": "Uma mulher sentada junto à janela.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A mulher na janela"
+    ],
+    "obra": "James McNeill Whistler, Once a Week, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p090.png"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher de vestido longo, sentada junto à janela aberta.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.4,
+    0.2,
+    0.35
+   ],
+   "w": 300,
+   "h": 442,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.88
+   ]
+  }
+ },
+ "francesco-petrarca/solo-et-pensoso": {
+  "topo": {
+   "alt": "Um caminhante solitário junto a uma cerca, no campo.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A cotovia"
+    ],
+    "obra": "Samuel Palmer, The Skylark, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_The_Sky-Lark%2C_1850_(The_Etching_Club%2C_1857).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um caminhante solitário, no campo, sob um céu largo.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 403,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.84
+   ]
   }
  },
  "francisca-julia/inverno": {
@@ -2361,6 +6077,116 @@
    "h": 56
   }
  },
+ "francisca-julia/nocturno": {
+  "topo": {
+   "alt": "Um rio entre árvores escuras.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "As margens do Cousin"
+    ],
+    "obra": "Charles-François Daubigny, Les Bords du Cousin, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Banks_of_the_Cousin_(Les_Bords_du_Cousin)%2C_1850%2C_NGA_33792.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Árvores escuras e um caminho, com o rio ao fundo.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 374,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.92
+   ]
+  }
+ },
+ "francisco-de-quevedo/amor-constante-mas-alla-de-la-muerte": {
+  "topo": {
+   "alt": "Um barco com uma luz atravessa um rio, à noite.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Viagem de noite"
+    ],
+    "obra": "Charles-François Daubigny, Voyage de nuit, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Night_Journey%2C_2nd_Plate_(Voyage_de_nuit)%2C_1862%2C_NGA_60845.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um barco com uma luz na cabine, num rio escuro.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 302,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  }
+ },
  "francois-villon/ballade-des-pendus": {
   "topo": {
    "alt": "Enforcados numa árvore, entre soldados.",
@@ -2414,6 +6240,62 @@
     0.97,
     0.95,
     0.76
+   ]
+  }
+ },
+ "franz-kafka/die-baeume": {
+  "topo": {
+   "alt": "Troncos de árvore cravados no chão.",
+   "movimento": [
+    "neve"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Dois troncos"
+    ],
+    "obra": "Xilogravura holandesa, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Twee_boomstammen%2C_RP-P-1956-384.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Dois troncos de árvore cravados no chão.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 298,
+   "h": 470,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.92,
+    0.95,
+    0.95
    ]
   }
  },
@@ -2511,6 +6393,67 @@
    ]
   }
  },
+ "franz-kafka/eine-kaiserliche-botschaft": {
+  "topo": {
+   "alt": "Colunas e cúpula de um palácio imenso.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O templo antigo"
+    ],
+    "obra": "Giovanni Battista Piranesi, Prima parte di architetture, Roma, 1743",
+    "link": "https://commons.wikimedia.org/wiki/File:Ancient_Temple_LACMA_AC1995.54.1.14.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um salão imenso, de colunas e escadarias, com gente minúscula embaixo.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.35,
+    0.05,
+    0.5
+   ],
+   "w": 300,
+   "h": 417,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.87
+   ]
+  }
+ },
  "franz-kafka/kleine-fabel": {
   "topo": {
    "alt": "Uma multidão de ratos reunidos."
@@ -2571,6 +6514,62 @@
   "ornamento": {
    "w": 104,
    "h": 39
+  }
+ },
+ "franz-kafka/wunsch-indianer-zu-werden": {
+  "topo": {
+   "alt": "Cavalos a galope, com cavaleiros deitados no flanco.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Os guaicurus"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n377"
+   }
+  ],
+  "lateral": {
+   "alt": "Cavalos a galope, com cavaleiros deitados no flanco.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 157,
+   "alcance": [
+    0.37,
+    0.55,
+    0.58,
+    0.63,
+    0.67,
+    0.92,
+    0.9,
+    0.94,
+    0.94,
+    0.94,
+    0.6,
+    0.75,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.94,
+    0.93,
+    0.93,
+    0.9,
+    0.74,
+    0.69
+   ]
   }
  },
  "friedrich-hoelderlin/haelfte-des-lebens": {
@@ -2638,6 +6637,286 @@
    "h": 53
   }
  },
+ "friedrich-nietzsche/chaos-in-sich-haben": {
+  "topo": {
+   "alt": "Uma figura na noite, sob um astro.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O Buda"
+    ],
+    "obra": "Odilon Redon, Le Bouddha, 1896",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Le_Bouddha.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma figura de manto, sob um astro, diante de uma forma clara na noite.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 376,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.92
+   ]
+  }
+ },
+ "friedrich-nietzsche/der-mensch-ist-ein-seil": {
+  "topo": {
+   "alt": "Passadiços e cordas sobre o vazio.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A ponte levadiça"
+    ],
+    "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, c. 1750",
+    "link": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_The_Drawbridge_-_Google_Art_Project.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Cordas e pontes suspensas sobre um espaço imenso.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 411,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.89,
+    0.86
+   ]
+  }
+ },
+ "garcilaso-de-la-vega/en-tanto-que-de-rosa-y-azucena": {
+  "topo": {
+   "alt": "Rosas abertas e botões.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rosa"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_102)_(7851489188).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma rosa aberta, com botões e folhas.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 300,
+   "h": 370,
+   "alcance": [
+    0.8,
+    0.83,
+    0.87,
+    0.85,
+    0.86,
+    0.86,
+    0.83,
+    0.81,
+    0.79,
+    0.78,
+    0.81,
+    0.83,
+    0.71,
+    0.7,
+    0.69,
+    0.69,
+    0.68,
+    0.7,
+    0.75,
+    0.85,
+    0.9,
+    0.93,
+    0.94,
+    0.95,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.89
+   ]
+  }
+ },
+ "georg-heym/der-gott-der-stadt": {
+  "topo": {
+   "alt": "Uma torre imensa sobre uma cidade na noite.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A torre e a cidade"
+    ],
+    "obra": "Victor Hugo, 1860",
+    "link": "https://commons.wikimedia.org/wiki/File:La_L%C3%A9gende_des_si%C3%A8cles.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma torre imensa, como um ídolo, na noite.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 308,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.78
+   ]
+  }
+ },
+ "georg-trakl/grodek": {
+  "topo": {
+   "alt": "Soldados caídos no campo de batalha.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O cerco"
+    ],
+    "obra": "Gustave Doré, século XIX",
+    "link": "https://commons.wikimedia.org/wiki/File:French_releasing_pigs_durign_the_siege_of_Rennes_(G._Dor%C3%A9).png"
+   }
+  ],
+  "lateral": {
+   "alt": "Um campo de batalha diante de muralhas, com soldados caídos.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 341,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
  "georg-trakl/verfall": {
   "topo": {
    "alt": "Galhos sem folhas diante de torres, ao entardecer.",
@@ -2691,6 +6970,179 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "gerard-de-nerval/el-desdichado": {
+  "topo": {
+   "alt": "A torre de um castelo à beira da água.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Castelo na tempestade"
+    ],
+    "obra": "Victor Hugo, Vieux burg dans l’orage, 1837",
+    "link": "https://commons.wikimedia.org/wiki/File:Vieux_burg_dans_l'orage_by_Victor_Hugo%2C_1837.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A torre negra de um castelo, contra um céu de tempestade.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 300,
+   "h": 346,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "gerard-de-nerval/le-reve-est-une-seconde-vie": {
+  "topo": {
+   "alt": "Uma porta alta que se entreabre.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A porta"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:The_Raven_(1884)_pg_37.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma porta alta se entreabre e deixa ver uma figura.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.6,
+    0.4
+   ],
+   "w": 300,
+   "h": 454,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.91
+   ]
+  }
+ },
+ "gerard-manley-hopkins/pied-beauty": {
+  "topo": {
+   "alt": "Gente, cavalos e uma carroça na praia.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A praia de Villerville"
+    ],
+    "obra": "Charles-François Daubigny, Plage de Villerville",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Beach_at_Villerville_(Plage_de_Villerville)%2C_NGA_55348.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma carroça com seu cavalo, na praia.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 244,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.95,
+    0.95,
+    0.75
    ]
   }
  },
@@ -2759,6 +7211,62 @@
     0.91,
     0.89,
     0.87
+   ]
+  }
+ },
+ "giacomo-leopardi/l-infinito": {
+  "topo": {
+   "alt": "Um vale largo, com campos até o horizonte.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Aldeia no vale"
+    ],
+    "obra": "Anthonie Waterloo e Johannes Ruischer, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:Anthonie_Waterloo_and_Johannes_Ruischer%2C_Hamlet_in_a_Valley%2C_NGA_156067.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Campos e colinas até o horizonte, sob um céu aberto.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 334,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
    ]
   }
  },
@@ -2956,6 +7464,523 @@
    "h": 56
   }
  },
+ "goncalves-dias/i-juca-pirama-x": {
+  "topo": {
+   "alt": "Uma roda de gente numa aldeia, sob árvores.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Aldeia dos Tapuias"
+    ],
+    "obra": "Victor Adam, a partir de Johann Moritz Rugendas, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:Adam%2C_Victor._Aldea_des_Tapuyos.jpeg"
+   }
+  ],
+  "lateral": {
+   "alt": "Gente reunida numa aldeia, sob uma grande árvore.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 248,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.96,
+    0.75
+   ]
+  }
+ },
+ "goncalves-dias/leito-de-folhas-verdes": {
+  "topo": {
+   "alt": "A copa larga de uma árvore.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A grande árvore"
+    ],
+    "obra": "Walter Crane, em Laurence Sterne, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:STERN(1862)_p305_The_Monkey-bread_Tree.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Os galhos de uma árvore imensa sobre o capim alto.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 390,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.87
+   ]
+  }
+ },
+ "graciliano-ramos/comeco-declarando-que-me-chamo-paulo-honorio": {
+  "topo": {
+   "alt": "Um homem de barba longa.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Homem que escreve"
+    ],
+    "obra": "Gravura holandesa, 1639",
+    "link": "https://commons.wikimedia.org/wiki/File:Portret_van_Nicolaas_Boddink_van_Laer%2C_Inventarisnummer_NL-HlmNHA_53013601.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem de barba longa, com a pena na mão, diante de um caderno.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.85,
+    0.9,
+    0.35
+   ],
+   "w": 300,
+   "h": 345,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "gregorio-de-matos/nasce-o-sol": {
+  "topo": {
+   "alt": "Raios de sol sobre montanhas e planície.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.4,
+    0.1,
+    1.2
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Os Alpes de Grenoble a Chambéry"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Chain_of_Alps_from_Grenoble_to_Chamberi_(Liber_Studiorum%2C_part_X%2C_plate_49)_MET_DP821485.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Raios de sol descem sobre montanhas e uma planície.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "w": 300,
+   "h": 294,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
+   ]
+  }
+ },
+ "gregorio-de-matos/pequei-senhor": {
+  "topo": {
+   "alt": "Ovelhas juntas num cercado.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O rebanho no cercado"
+    ],
+    "obra": "Charles-François Daubigny, Le Grand Parc à moutons, 1860",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Large_Sheepfold_(Le_Grand_parc_a_moutons)%2C_1860%2C_NGA_33789.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Ovelhas juntas num cercado, sob um bando de aves.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 268,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.97,
+    0.94,
+    0.76
+   ]
+  }
+ },
+ "guerra-junqueiro/a-moleirinha": {
+  "topo": {
+   "alt": "Nuvens e lua sobre uma cabana.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O burrinho ao luar"
+    ],
+    "obra": "Émile Bayard e Alphonse de Neuville, em Jules Verne, Autour de la Lune, 1870",
+    "link": "https://commons.wikimedia.org/wiki/File:'Around_the_Moon'_by_Bayard_and_Neuville_20.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um burrinho ao lado de um poço, sob a lua.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 441,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.9,
+    0.91,
+    0.88
+   ]
+  }
+ },
+ "guerra-junqueiro/eiras-ao-luar": {
+  "topo": {
+   "alt": "Medas de feno à beira de um caminho.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Crepúsculo com medas"
+    ],
+    "obra": "Camille Pissarro, Crépuscule, c. 1879",
+    "link": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9puscule_-_(estampe)_((3e_%C3%A9tat)%2C_Epreuve_d'artiste%2C_n%C2%B02)_-_C._Pissarro_-_btv1b6955115k.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Medas de feno e duas pessoas num caminho, ao anoitecer.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 207,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.93,
+    0.91,
+    0.9,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.88,
+    0.73
+   ]
+  }
+ },
+ "guillaume-apollinaire/l-adieu": {
+  "topo": {
+   "alt": "Flores de urze.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Urze"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_115)_(7851500748).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de urze em flor.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 233,
+   "h": 470,
+   "alcance": [
+    0.98,
+    0.45,
+    0.45,
+    0.79,
+    0.45,
+    0.49,
+    0.52,
+    1,
+    0.55,
+    0.87,
+    0.88,
+    0.88,
+    0.88,
+    0.85,
+    0.85,
+    0.92,
+    0.92,
+    0.73,
+    0.69,
+    0.66,
+    0.64,
+    0.61,
+    0.59,
+    0.57,
+    0.54,
+    0.52,
+    0.5,
+    0.97,
+    1
+   ]
+  }
+ },
+ "guillaume-apollinaire/le-pont-mirabeau": {
+  "topo": {
+   "alt": "Uma ponte de arcos sobre o Sena, diante da cidade.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A Cité e a Pont-Neuf"
+    ],
+    "obra": "Litografia, Paris, 1878",
+    "link": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_et_Pont-Neuf_1878_B.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma ponte sobre o Sena, com as torres de Notre-Dame ao fundo.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 302,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  }
+ },
  "guillaume-apollinaire/les-colchiques": {
   "topo": {
    "alt": "Vacas num prado, e uma camponesa de cesto na cabeça.",
@@ -3023,6 +8048,62 @@
    "h": 59
   }
  },
+ "gustave-flaubert/un-chaudron-fele": {
+  "topo": {
+   "alt": "Um urso dança diante de um tocador de tambor.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O urso dançarino"
+    ],
+    "obra": "William Harvey, 1829",
+    "link": "https://commons.wikimedia.org/wiki/File:Grizzly_Bear%2C_Tower_Menaggerie%2C_1829.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um urso dança diante de um tocador e da multidão.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 189,
+   "alcance": [
+    0.85,
+    0.73,
+    0.8,
+    0.82,
+    0.82,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.99,
+    1,
+    1,
+    1,
+    1,
+    0.99,
+    1,
+    1,
+    1,
+    0.98,
+    0.98,
+    0.98,
+    1,
+    1,
+    0.98,
+    0.98,
+    0.96,
+    0.89,
+    0.8
+   ]
+  }
+ },
  "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro": {
   "topo": {
    "alt": "As cordas de uma harpa.",
@@ -3076,6 +8157,62 @@
     0.91,
     0.89,
     0.87
+   ]
+  }
+ },
+ "gustavo-adolfo-becquer/que-es-poesia": {
+  "topo": {
+   "alt": "Flores miúdas de não-me-esqueças.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Não-me-esqueças"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_112)_(7851498410).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de não-me-esqueças, de flores miúdas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 427,
+   "alcance": [
+    0.92,
+    0.94,
+    0.93,
+    0.92,
+    0.69,
+    0.74,
+    0.9,
+    0.94,
+    0.94,
+    0.95,
+    0.94,
+    0.77,
+    0.8,
+    0.87,
+    0.87,
+    0.87,
+    0.92,
+    0.9,
+    0.86,
+    0.9,
+    0.94,
+    0.94,
+    0.94,
+    0.94,
+    0.96,
+    0.96,
+    0.95,
+    0.56,
+    0.61
    ]
   }
  },
@@ -3311,6 +8448,284 @@
    ]
   }
  },
+ "heinrich-heine/im-wunderschoenen-monat-mai": {
+  "topo": {
+   "alt": "Uma moça num caminho, junto de árvores cerradas.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Caminho no campo"
+    ],
+    "obra": "Félix Bracquemond, século XIX",
+    "link": "https://commons.wikimedia.org/wiki/File:La_laiti%C3%A8re_et_le_pot_au_lait_(NYPL_b14506647-1128733).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma moça passa por um caminho, ao lado de árvores cerradas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 316,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.78
+   ]
+  }
+ },
+ "henry-david-thoreau/i-went-to-the-woods": {
+  "topo": {
+   "alt": "Uma cabana de palha entre árvores.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A cabana junto ao brejo"
+    ],
+    "obra": "Anthonie Waterloo, c. 1650",
+    "link": "https://commons.wikimedia.org/wiki/File:Print%2C_Thatched_Cottage_by_a_Swamp_in_Evening_Light%2C_ca._1650_(CH_18425789).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma cabana de palha sob uma árvore alta.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 289,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
+   ]
+  }
+ },
+ "herman-melville/call-me-ishmael": {
+  "topo": {
+   "alt": "Barcos ancorados diante de um porto.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Amsterdã vista do Tolhuis"
+    ],
+    "obra": "James McNeill Whistler, 1863",
+    "link": "https://commons.wikimedia.org/wiki/File:Amsterdam_from_the_Tolhuis_LACMA_AC1992.234.3.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Barcos de mastros altos parados na água.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 257,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.96,
+    0.75
+   ]
+  }
+ },
+ "ivan-turgueniev/a-lingua-russa": {
+  "topo": {
+   "alt": "Homens numa oficina de impressão.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A oficina do impressor"
+    ],
+    "obra": "Jan van de Velde II, 1628",
+    "link": "https://commons.wikimedia.org/wiki/File:De_drukkerij_van_Laurens_Jansz_Coster_in_1440%2C_1628_-_BBB-23.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Impressores trabalham junto à prensa, e um homem compõe a página.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 337,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "james-joyce/and-yes-i-said-yes": {
+  "topo": {
+   "alt": "Rosas abertas e botões.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rosa de cem folhas"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_132)_(7851514550).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de rosas de cem folhas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 365,
+   "alcance": [
+    0.39,
+    0.7,
+    0.86,
+    0.86,
+    0.86,
+    0.98,
+    0.95,
+    0.98,
+    0.97,
+    0.95,
+    0.96,
+    0.71,
+    0.68,
+    0.56,
+    0.59,
+    0.6,
+    0.73,
+    0.73,
+    0.75,
+    0.9,
+    0.92,
+    0.92,
+    0.89,
+    0.81,
+    0.8,
+    0.84,
+    0.87,
+    0.89,
+    0.9
+   ]
+  }
+ },
  "james-joyce/snow-was-general-all-over-ireland": {
   "topo": {
    "alt": "Um campo nevado, com uma igreja ao longe e a lua baixa.",
@@ -3374,6 +8789,62 @@
    ]
   }
  },
+ "joao-do-rio/eu-amo-a-rua": {
+  "topo": {
+   "alt": "Vendedores e passantes numa rua do Rio de Janeiro.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Cena de rua"
+    ],
+    "obra": "Jean-Baptiste Debret, Voyage pittoresque et historique au Brésil, Paris, 1834–1839",
+    "link": "https://commons.wikimedia.org/wiki/File:Maison_%C3%A0_louer%2C_Cheval_et_Ch%C3%A8vre_%C3%A0_vendre%3B_and_Int%C3%A9rieur_d%E2%80%99un_habitation_de_Cigannos.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Vendedores de capim e de milho numa rua do Rio de Janeiro.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 250,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.92,
+    0.95,
+    0.96,
+    0.96,
+    0.75
+   ]
+  }
+ },
  "johann-wolfgang-von-goethe/ein-gleiches": {
   "topo": {
    "alt": "Abetos e rochas no fundo de um vale."
@@ -3433,6 +8904,62 @@
   "ornamento": {
    "w": 69,
    "h": 58
+  }
+ },
+ "johann-wolfgang-von-goethe/eine-wunderbare-heiterkeit": {
+  "topo": {
+   "alt": "Um riacho entre árvores e capim alto.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O riacho na mata"
+    ],
+    "obra": "Charles-François Daubigny, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Satyr_(Le_Satyre)%2C_1850%2C_NGA_33791.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Árvores altas à beira de um riacho, com luz entre os galhos.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 389,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.88
+   ]
   }
  },
  "johann-wolfgang-von-goethe/erlkonig": {
@@ -3602,6 +9129,62 @@
    "h": 60
   }
  },
+ "john-donne/death-be-not-proud": {
+  "topo": {
+   "alt": "Flores de papoula.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Papoula"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_13)_(7851408636).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma papoula aberta, com a cápsula e as folhas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 388,
+   "alcance": [
+    1,
+    0.84,
+    0.86,
+    0.87,
+    0.88,
+    0.89,
+    0.92,
+    0.92,
+    0.91,
+    0.96,
+    1,
+    1,
+    0.97,
+    0.94,
+    0.91,
+    0.82,
+    0.82,
+    0.81,
+    0.65,
+    0.63,
+    0.65,
+    0.6,
+    0.62,
+    0.59,
+    0.45,
+    0.42,
+    0.41,
+    0.4,
+    0.74
+   ]
+  }
+ },
  "john-keats/la-belle-dame-sans-merci": {
   "topo": {
    "alt": "O cavaleiro adormecido na mata, com a dama ao lado.",
@@ -3711,6 +9294,177 @@
    ]
   }
  },
+ "john-keats/to-autumn": {
+  "topo": {
+   "alt": "Frutos maduros entre folhas.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Pêssego branco"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_138)_(7851519144).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um fruto maduro no galho, com uma gota na casca.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 388,
+   "alcance": [
+    0.38,
+    0.48,
+    0.54,
+    0.57,
+    0.58,
+    0.59,
+    0.59,
+    0.93,
+    0.95,
+    0.96,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.93,
+    0.89,
+    0.89,
+    0.88,
+    0.87,
+    0.84,
+    0.83,
+    0.62,
+    0.51,
+    0.43,
+    0.43,
+    0.57,
+    0.67,
+    0.96
+   ]
+  }
+ },
+ "jose-asuncion-silva/nocturno": {
+  "topo": {
+   "alt": "Duas sombras com uma lanterna, na estrada.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Dois na noite"
+    ],
+    "obra": "Charles-François Daubigny, La Recherche d’une auberge, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Search_for_an_Inn_(La_Recherche_d'une_auberge)%2C_1862%2C_NGA_60843.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Duas figuras com uma lanterna caminham na noite.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.6,
+    0.78,
+    0.45
+   ],
+   "w": 300,
+   "h": 326,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.91,
+    0.81
+   ]
+  }
+ },
+ "jose-de-alencar/verdes-mares-bravios": {
+  "topo": {
+   "alt": "Jangadas e velas diante de um farol.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A jangada"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n554"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma jangada de vela inclinada, diante do Recife.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 208,
+   "alcance": [
+    0.66,
+    0.78,
+    0.81,
+    0.81,
+    0.84,
+    0.84,
+    0.84,
+    0.87,
+    0.94,
+    0.94,
+    0.96,
+    0.95,
+    0.96,
+    0.94,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.96,
+    0.93,
+    0.93,
+    0.91,
+    0.89,
+    0.85,
+    0.84,
+    0.79,
+    0.78,
+    0.77,
+    0.71
+   ]
+  }
+ },
  "jose-de-espronceda/cancion-del-pirata": {
   "topo": {
    "alt": "Navios de velas abertas em combate no mar.",
@@ -3769,6 +9523,116 @@
     0.97,
     0.97,
     0.96,
+    0.76
+   ]
+  }
+ },
+ "jose-marti/cultivo-una-rosa-blanca": {
+  "topo": {
+   "alt": "Rosas claras entre folhas.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rosa-da-índia"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_122)_(7851507286).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma rosa clara, com botões e folhas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 329,
+   "alcance": [
+    0.61,
+    0.96,
+    1,
+    1,
+    1,
+    0.97,
+    0.88,
+    0.9,
+    0.9,
+    0.9,
+    0.89,
+    0.71,
+    0.7,
+    0.7,
+    0.7,
+    0.8,
+    0.8,
+    0.85,
+    0.87,
+    0.87,
+    0.98,
+    0.99,
+    0.97,
+    0.97,
+    0.87,
+    0.86,
+    0.85,
+    0.56,
+    0.55
+   ]
+  }
+ },
+ "joseph-conrad/going-up-that-river": {
+  "topo": {
+   "alt": "Um rio entre matas fechadas, com um barco.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O rio Inhomirim"
+    ],
+    "obra": "Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:Rio_Jnhomerim.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um barco com homens sobe um rio entre matas fechadas.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 283,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.94,
     0.76
    ]
   }
@@ -4052,6 +9916,172 @@
    "h": 62
   }
  },
+ "lord-byron/she-walks-in-beauty": {
+  "topo": {
+   "alt": "Um perfil de mulher iluminado, na noite.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A druidesa"
+    ],
+    "obra": "Odilon Redon, Druidesse, 1891",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Druidesse.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O perfil de uma mulher de véu, iluminado na noite.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 340,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "louise-labe/je-vis-je-meurs": {
+  "topo": {
+   "alt": "Uma onda enorme que se curva.",
+   "movimento": [
+    "agua"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Meu destino"
+    ],
+    "obra": "Victor Hugo, Ma destinée, 1867",
+    "link": "https://commons.wikimedia.org/wiki/File:Ma_destin%C3%A9e_(My_Destiny)_by_Victor_Hugo%2C_1867.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma onda enorme se curva, coberta de espuma.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 260,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.75
+   ]
+  }
+ },
+ "luis-de-camoes/alma-minha-gentil": {
+  "topo": {
+   "alt": "A lua entre nuvens, sobre uma água calma.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Luar sobre a água"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n126"
+   }
+  ],
+  "lateral": {
+   "alt": "A lua abre as nuvens e ilumina uma água calma.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 361,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91
+   ]
+  }
+ },
  "luis-de-camoes/amor-e-fogo-que-arde-sem-se-ver": {
   "topo": {
    "alt": "Línguas de fogo na superfície do Sol."
@@ -4111,6 +10141,170 @@
   "ornamento": {
    "w": 23,
    "h": 60
+  }
+ },
+ "luis-de-camoes/busque-amor-novas-artes": {
+  "topo": {
+   "alt": "O casco de um navio entre ondas escuras.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O navio na onda"
+    ],
+    "obra": "Victor Hugo, La Durande portée par la lame, 1866",
+    "link": "https://commons.wikimedia.org/wiki/File:La_Durande_port%C3%A9e_par_la_lame.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O casco de um navio erguido por uma onda.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 289,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
+   ]
+  }
+ },
+ "luis-de-camoes/erros-meus": {
+  "topo": {
+   "alt": "Um navio entre ondas, junto a uma torre.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A tempestade"
+    ],
+    "obra": "Claude Lorrain, La Tempête, 1630",
+    "link": "https://commons.wikimedia.org/wiki/File:Lorrain_-_La_tempestad.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um navio naufraga entre ondas, junto a uma torre.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 317,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.78
+   ]
+  }
+ },
+ "luis-de-camoes/ines-de-castro": {
+  "topo": {
+   "alt": "Um casal passeia entre árvores.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "No jardim"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-22.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um casal passeia abraçado por um bosque, junto de outras figuras.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 300,
+   "h": 393,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.86
+   ]
   }
  },
  "luis-de-camoes/mudam-se-os-tempos-mudam-se-as-vontades": {
@@ -4225,6 +10419,342 @@
    ]
   }
  },
+ "luis-de-camoes/sete-annos-de-pastor": {
+  "topo": {
+   "alt": "Um rebanho sai do redil, ao amanhecer.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A abertura do redil"
+    ],
+    "obra": "Samuel Palmer, Opening the Fold, 1880",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_(British%2C_1805-1881)_-_Opening_the_Fold_-_1966.201_-_Cleveland_Museum_of_Art.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um pastor abre o redil e as ovelhas saem, ao amanhecer.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 351,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ "luis-de-gongora/mientras-por-competir-con-tu-cabello": {
+  "topo": {
+   "alt": "Cravos abertos.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Cravos"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_1)_(7851396238).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de cravos de várias cores.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 377,
+   "alcance": [
+    0.9,
+    0.82,
+    0.83,
+    0.9,
+    0.89,
+    0.88,
+    0.84,
+    0.84,
+    0.85,
+    0.91,
+    0.95,
+    0.97,
+    0.93,
+    0.85,
+    0.92,
+    0.95,
+    0.96,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.91,
+    0.93,
+    0.94,
+    0.95,
+    0.96,
+    0.77,
+    0.78
+   ]
+  }
+ },
+ "machado-de-assis/a-carolina": {
+  "topo": {
+   "alt": "Flores de áster.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Áster-da-china"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Callistephus_sinensis.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de ásteres em flor.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 377,
+   "alcance": [
+    1,
+    0.87,
+    0.75,
+    0.81,
+    0.86,
+    0.87,
+    0.87,
+    0.88,
+    0.88,
+    0.89,
+    0.87,
+    0.83,
+    0.82,
+    0.82,
+    0.8,
+    0.8,
+    0.88,
+    0.93,
+    0.95,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.65,
+    0.8,
+    0.81,
+    0.61,
+    0.99
+   ]
+  }
+ },
+ "machado-de-assis/ao-vencedor-as-batatas": {
+  "topo": {
+   "alt": "Uma mulher curvada entre as plantas de uma horta.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Mulher na horta"
+    ],
+    "obra": "Camille Pissarro, Femme dans un potager, c. 1880",
+    "link": "https://commons.wikimedia.org/wiki/File:Femme_dans_un_potager_-_(estampe)_(2e_%C3%A9tat)_-_Camille_Pissarro_-_btv1b6955126c.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher curvada colhe numa horta, sob árvores nuas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 445,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.89,
+    0.9,
+    0.9,
+    0.88
+   ]
+  }
+ },
+ "machado-de-assis/circulo-vicioso": {
+  "topo": {
+   "alt": "Arcos góticos e colunas na penumbra.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Interior de igreja"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Church_(Liber_Studiorum%2C_part_XIV%2C_plate_70)_MET_DP821585.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma janela gótica ilumina a penumbra de uma igreja.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 292,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
+   ]
+  }
+ },
+ "machado-de-assis/das-negativas": {
+  "topo": {
+   "alt": "Carruagens de um enterro diante de uma igreja.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Cortejo fúnebre"
+    ],
+    "obra": "Jean-Baptiste Debret, Voyage pittoresque et historique au Brésil, Paris, 1834–1839",
+    "link": "https://commons.wikimedia.org/wiki/File:Divers_convois_fun%C3%A9bres_%3B_Q%C3%BBete_pour_l'entretien_de_l'%C3%A9glise_du_Rosario_-_J.B._Debret_et_la_Vesse._de_Portes%2C_del._%3B_lith._de_Thierry_Fr%C3%A8res%2C_succrs._de_Engelmann_%26_Cie._LCCN89711167.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Carruagens de um enterro diante da ladeira de uma igreja, no Rio de Janeiro.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 300,
+   "h": 396,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
+   ]
+  }
+ },
  "machado-de-assis/olhos-de-ressaca": {
   "topo": {
    "alt": "Ondas altas que arrastam um barco.",
@@ -4280,6 +10810,118 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "machado-de-assis/soneto-de-natal": {
+  "topo": {
+   "alt": "Uma velha e crianças ao pé do fogo, à noite.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Ao pé do fogo"
+    ],
+    "obra": "Jan van de Velde II, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:Pannenkoekenbakster._NL-HlmNHA_53012552.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma velha frita bolos para as crianças, ao pé do fogo, à noite.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 359,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9
+   ]
+  }
+ },
+ "machado-de-assis/uma-creatura": {
+  "topo": {
+   "alt": "Uma serpente enrolada entre folhas.",
+   "movimento": [
+    "balanco"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A serpente na árvore"
+    ],
+    "obra": "Brehms Tierleben, Leipzig, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:Ahaetulla_pulverulenta.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma serpente enrolada num galho agarra um animal.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 448,
+   "alcance": [
+    0.73,
+    0.85,
+    0.88,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.98,
+    0.99,
+    0.99,
+    0.99,
+    0.99,
+    0.97,
+    0.9
    ]
   }
  },
@@ -4387,6 +11029,473 @@
    "h": 57
   }
  },
+ "marcel-proust/la-vraie-vie": {
+  "topo": {
+   "alt": "Um homem pinta junto à janela de um barco.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O ateliê no barco"
+    ],
+    "obra": "Charles-François Daubigny, Le Bateau-atelier, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Studio_on_the_Boat_(Le_Bateau-atelier)%2C_1862%2C_NGA_60847.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem trabalha junto à janela de um barco, entre quadros e livros.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.4,
+    0.4
+   ],
+   "w": 300,
+   "h": 322,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.81
+   ]
+  }
+ },
+ "marcel-proust/longtemps-je-me-suis-couche": {
+  "topo": {
+   "alt": "A luz de uma lanterna no chão de um quarto escuro.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.47,
+    0.55,
+    0.8
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O quarto escuro"
+    ],
+    "obra": "Charles-François Daubigny, Intérieur d’une auberge, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Interior_of_an_Inn_(Interieur_d'une_auberge)%2C_1862%2C_NGA_60844.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um quarto escuro, com a luz de uma lanterna no chão.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.45,
+    0.78,
+    0.4
+   ],
+   "w": 300,
+   "h": 285,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.76
+   ]
+  }
+ },
+ "marceline-desbordes-valmore/les-roses-de-saadi": {
+  "topo": {
+   "alt": "Rosas abertas e botões.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Rosa de cem folhas"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_137)_(7851518482).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de rosas, com uma borboleta pousada.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 382,
+   "alcance": [
+    0.42,
+    0.49,
+    0.49,
+    0.48,
+    0.88,
+    0.9,
+    0.92,
+    0.91,
+    0.94,
+    0.95,
+    0.91,
+    0.91,
+    0.8,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.9,
+    0.57,
+    0.88,
+    0.91,
+    0.94,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.94,
+    0.9,
+    0.79
+   ]
+  }
+ },
+ "maria-firmina-dos-reis/vou-contar-te-o-meu-cativeiro": {
+  "topo": {
+   "alt": "O vulto negro de um navio no mar.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O navio"
+    ],
+    "obra": "Victor Hugo, Fracta sed invicta, 1866",
+    "link": "https://commons.wikimedia.org/wiki/File:Fracta_sed_invicta.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O vulto negro de um navio no mar, à noite.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 306,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  }
+ },
+ "marina-tsvetaieva/aos-meus-versos-escritos-tao-cedo": {
+  "topo": {
+   "alt": "Um homem junto à prensa e caixas de tipos.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A tipografia"
+    ],
+    "obra": "Jan van de Velde II, 1628",
+    "link": "https://commons.wikimedia.org/wiki/File:De_drukkerij_van_Laurens_Jansz_Coster_in_1440%2C_1628_-_BBB-22.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um impressor trabalha a folha na prensa; ao fundo, as caixas de tipos.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.6,
+    0.3,
+    0.4
+   ],
+   "w": 300,
+   "h": 339,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "mario-de-andrade/inspiracao": {
+  "topo": {
+   "alt": "Mascarados de capa em passos de dança.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Mascarados",
+     "Meo Squaquara"
+    ],
+    "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
+    "link": "https://commons.wikimedia.org/wiki/File:Balli_di_Sfessania%2C_Pasquariello_Truonno_-_Meo_Squaquara._Vingti%C3%A8me_num%C3%A9ro_d'une_suite_de_24_pi%C3%A8ces_(Lieure_398%2C_Meaume%2C_GDUT1336.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um mascarado de capa dança diante da multidão.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 344,
+   "alcance": [
+    0,
+    0.54,
+    0.61,
+    0.65,
+    0.68,
+    0.68,
+    0.67,
+    0.63,
+    0.63,
+    0.65,
+    0.65,
+    0.68,
+    0.72,
+    0.74,
+    0.75,
+    0.79,
+    0.65,
+    0.65,
+    0.66,
+    0.67,
+    0.66,
+    0.86,
+    0.87,
+    0.86,
+    0.87,
+    0.89,
+    0.93,
+    0.89,
+    0.95
+   ]
+  }
+ },
+ "mario-de-andrade/paisagem-n-3": {
+  "topo": {
+   "alt": "Gente e cavalos numa praça, sob a chuva.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Efeito de chuva"
+    ],
+    "obra": "Camille Pissarro, Effet de pluie, 1883",
+    "link": "https://commons.wikimedia.org/wiki/File:Effet_de_pluie%2C_place_de_la_R%C3%A9publique_%C3%A0_Rouen_-_(estampe)_((2e_%C3%A9tat)_Ep._defi_n%C2%B04)_-_C._Pissarro_-_btv1b6955142g.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Gente de capa e cavalos numa praça de Rouen, sob a chuva.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 300,
+   "h": 291,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.78
+   ]
+  }
+ },
+ "mario-de-sa-carneiro/dispersao": {
+  "topo": {
+   "alt": "Escadas que se cruzam numa prisão imensa.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O arco gótico"
+    ],
+    "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
+    "link": "https://commons.wikimedia.org/wiki/File:Piranesi_Carcere_XIV.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "Escadas e arcos que se perdem uns nos outros.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 353,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.9
+   ]
+  }
+ },
  "mario-de-sa-carneiro/quasi": {
   "topo": {
    "alt": "Aves de asas abertas sobre picos altos."
@@ -4446,6 +11555,62 @@
   "ornamento": {
    "w": 87,
    "h": 20
+  }
+ },
+ "martim-codax/ondas-do-mar-de-vigo": {
+  "topo": {
+   "alt": "Uma mulher ajoelhada olha para longe.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A mulher à espera"
+    ],
+    "obra": "James McNeill Whistler, Once a Week, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p088.png"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher de cabelos soltos, ajoelhada, olha para longe.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 359,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9
+   ]
   }
  },
  "mary-shelley/a-dreary-night-of-november": {
@@ -4513,6 +11678,118 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "michelangelo-buonarroti/o-notte-o-dolce-tempo": {
+  "topo": {
+   "alt": "Montanhas claras sob a lua.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Noite de luar"
+    ],
+    "obra": "Max Klinger, Mondnacht, 1881",
+    "link": "https://commons.wikimedia.org/wiki/File:Max_Klinger%2C_Moonlit_Night_(Mondnacht)_-_pl._4%2C_published_1881%2C_NGA_74927.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um penhasco claro entre montanhas, numa noite de lua.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 300,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  }
+ },
+ "miguel-de-cervantes/la-libertad-sancho": {
+  "topo": {
+   "alt": "Dois caminhantes diante de um castelo em ruína.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O castelo de Teylingen"
+    ],
+    "obra": "Jan van de Velde II, 1616",
+    "link": "https://commons.wikimedia.org/wiki/File:Teijlinghen%2C_Inventarisnummer_NL-HlmNHA_1100_KNA006003283.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "A torre em ruína de um castelo, com a porta aberta.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 384,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.9
    ]
   }
  },
@@ -4723,6 +12000,628 @@
    ]
   }
  },
+ "monteiro-lobato/o-sombrio-urupe-de-pau-podre": {
+  "topo": {
+   "alt": "Troncos e folhagens de uma mata fechada.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Mata virgem"
+    ],
+    "obra": "Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:For%C3%A8t_Vierge_Pr%C3%A8s_Manqueritipa.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Árvores altas e cipós numa mata fechada.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 470,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.92,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ "novalis/abwaerts-wend-ich-mich": {
+  "topo": {
+   "alt": "Arcos de uma cripta, com gado deitado.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A cripta de Kirkstall"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Crypt_of_Kirkstall_Abbey_(Liber_Studiorum%2C_part_VIII%2C_plate_39)_MET_DP821505.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A luz entra numa cripta de arcos baixos.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.25,
+    0.6,
+    0.4
+   ],
+   "w": 300,
+   "h": 320,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.81
+   ]
+  }
+ },
+ "olavo-bilac/lingua-portuguesa": {
+  "topo": {
+   "alt": "Flores de íris.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Íris"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_101)_(7851488402).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de íris, com flores abertas e um botão.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 447,
+   "alcance": [
+    0.53,
+    0.61,
+    0.66,
+    0.67,
+    0.89,
+    0.68,
+    0.68,
+    0.69,
+    0.71,
+    0.93,
+    0.93,
+    0.92,
+    0.92,
+    0.91,
+    0.89,
+    0.95,
+    0.95,
+    0.84,
+    0.81,
+    0.77,
+    0.75,
+    0.72,
+    0.69,
+    0.66,
+    0.65,
+    0.59,
+    0.58,
+    0.9,
+    0.91
+   ]
+  }
+ },
+ "olavo-bilac/nel-mezzo-del-camin": {
+  "topo": {
+   "alt": "Um caminho entre árvores.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O caminho no bosque"
+    ],
+    "obra": "Charles-François Daubigny, Les Petits Oiseaux, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Little_Birds_(Les_Petits_oiseaux)%2C_1850%2C_NGA_47753.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um caminho entre árvores altas, com aves nos galhos.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 440,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.9,
+    0.9,
+    0.91,
+    0.88
+   ]
+  }
+ },
+ "olavo-bilac/via-lactea-xiii": {
+  "topo": {
+   "alt": "A Via Láctea sobre montanhas.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A Via Láctea"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n703"
+   }
+  ],
+  "lateral": {
+   "alt": "A Via Láctea sobe no céu estrelado, atrás das montanhas.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 333,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "oscar-wilde/each-man-kills-the-thing-he-loves": {
+  "topo": {
+   "alt": "Arcos, traves e correntes de uma prisão.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O cavalete"
+    ],
+    "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
+    "link": "https://commons.wikimedia.org/wiki/File:Piranesi02.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma prisão de arcos altos, cordas e traves.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 333,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "oscar-wilde/suffering-is-one-very-long-moment": {
+  "topo": {
+   "alt": "Um arco claro entre muros escuros.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O grande arco"
+    ],
+    "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
+    "link": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_The_Prisons_(plate_IV)_-_WGA17845.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um arco enorme deixa entrar a luz numa prisão.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "w": 300,
+   "h": 393,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.86
+   ]
+  }
+ },
+ "ossip-mandelstam/insonia-homero-velas-tensas": {
+  "topo": {
+   "alt": "Navios num porto antigo.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Porto com grande torre"
+    ],
+    "obra": "Claude Lorrain, 1637–1641",
+    "link": "https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Porto_de_Mar_com_Grande_Torre.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Navios de velas altas num porto antigo, com gente na praia.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 437,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.9,
+    0.88
+   ]
+  }
+ },
+ "oswald-de-andrade/escapulario": {
+  "topo": {
+   "alt": "Veleiros diante do Pão de Açúcar.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O Pão de Açúcar"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n22"
+   }
+  ],
+  "lateral": {
+   "alt": "Veleiros em mar agitado, diante do Pão de Açúcar.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 185,
+   "alcance": [
+    0.61,
+    0.82,
+    0.9,
+    0.89,
+    0.9,
+    0.93,
+    0.95,
+    0.96,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.95,
+    0.94,
+    0.91,
+    0.8,
+    0
+   ]
+  }
+ },
+ "oswald-de-andrade/falacao": {
+  "topo": {
+   "alt": "Um trem à beira do rio.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A partida"
+    ],
+    "obra": "Charles-François Daubigny, Le Départ, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Departure_(Le_Depart)%2C_1862%2C_NGA_60851.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um trem parte soltando fumaça, à beira do rio.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 297,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  }
+ },
+ "oswald-de-andrade/secretario-dos-amantes": {
+  "topo": {
+   "alt": "Cravos, flores claras e borboletas.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Cravo e heléboro"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_135)_(7851516980).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de cravos e heléboros, com duas borboletas.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 373,
+   "alcance": [
+    0.86,
+    0.89,
+    0.9,
+    0.91,
+    0.89,
+    0.88,
+    0.96,
+    0.96,
+    0.94,
+    0.76,
+    0.9,
+    0.9,
+    0.86,
+    0.81,
+    0.93,
+    0.97,
+    0.94,
+    0.9,
+    0.86,
+    0.88,
+    0.88,
+    0.76,
+    0.76,
+    0.69,
+    0.7,
+    0.7,
+    0.7,
+    0.64,
+    0.88
+   ]
+  }
+ },
  "paul-verlaine/chanson-d-automne": {
   "topo": {
    "alt": "Galhos tortos e folhas de uma árvore velha."
@@ -4827,6 +12726,284 @@
    "h": 59
   }
  },
+ "paul-verlaine/clair-de-lune": {
+  "topo": {
+   "alt": "Mascarados dançam e tocam alaúde.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Riciulina e Metzetin"
+    ],
+    "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
+    "link": "https://commons.wikimedia.org/wiki/File:Balli_di_Sfessania%2C_Riciulina_-_Metzetin._Huiti%C3%A8me_num%C3%A9ro_d'une_suite_de_24_pi%C3%A8ces_(Lieure_386%2C_Meaume_648)%2C_GDUT1324.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um mascarado toca alaúde e dança.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 438,
+   "alcance": [
+    0.67,
+    0.63,
+    0.97,
+    0.95,
+    0.82,
+    0.79,
+    0.77,
+    0.77,
+    0.77,
+    0.75,
+    0.72,
+    0.74,
+    0.84,
+    1,
+    1,
+    1,
+    1,
+    0.97,
+    0.97,
+    0.98,
+    0.98,
+    0.99,
+    0.97,
+    0.93,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "paul-verlaine/colloque-sentimental": {
+  "topo": {
+   "alt": "Um parque gelado, de árvores nuas.",
+   "movimento": [
+    "neve"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Janeiro"
+    ],
+    "obra": "Jan van de Velde II, Januari, 1616",
+    "link": "https://commons.wikimedia.org/wiki/File:Januari_(Ianuarius)._Figuren_op_het_ijs_bij_een_dorp_met_links_een_landweg_met_houtspokkelaars%2C_voorstellende_de_maand_januari._Links-_en_rechtsboven_de_bij_deze_maand_behorende_symbolen_van%2C_NL-HlmNHA_53012346.JPG"
+   }
+  ],
+  "lateral": {
+   "alt": "Árvores nuas à beira de um lago gelado.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 300,
+   "h": 249,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.96,
+    0.96,
+    0.75
+   ]
+  }
+ },
+ "paul-verlaine/mon-reve-familier": {
+  "topo": {
+   "alt": "Um rosto de olhos fechados, que mal se define.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Olhos fechados"
+    ],
+    "obra": "Odilon Redon, Yeux clos, 1890",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon%2C_Yeux_Clos_(Closed_Eyes)%2C_1890%2C_NGA_40271.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um rosto de olhos fechados, que mal se define, acima de uma água calma.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 319,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.78
+   ]
+  }
+ },
+ "pedro-kilkerry/nao-sei-da-causa": {
+  "topo": {
+   "alt": "Navios entre ilhas de gelo.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Navios entre o gelo"
+    ],
+    "obra": "James Weddell, A Voyage towards the South Pole, Londres, 1827",
+    "link": "https://commons.wikimedia.org/wiki/File:A_voyage_towards_the_South_Pole%2C_performed_in_the_years_1822-24%2C_containing_an_examination_of_the_Antarctic_Sea%2C_to_the_seventy-fourth_degree_of_latitude_BHL47112839.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um navio de velas abertas em mar agitado, entre ilhas de gelo.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 301,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  }
+ },
+ "pedro-kilkerry/taca": {
+  "topo": {
+   "alt": "Vasos de bronze lavrado.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Vasos de bronze"
+    ],
+    "obra": "Félix Bracquemond",
+    "link": "https://commons.wikimedia.org/wiki/File:Deux_vases_japonais%2C_en_bronze_(NYPL_b14506647-1128860).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Dois vasos de bronze lavrado.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 225,
+   "alcance": [
+    0.81,
+    0.83,
+    0.83,
+    0.94,
+    0.95,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.9,
+    0.89,
+    0.88,
+    0.87,
+    0.86,
+    0.84,
+    0.82,
+    0.8,
+    0.78,
+    0.78,
+    0.79,
+    0.8,
+    0.8,
+    0.78,
+    0.78,
+    0.78,
+    0.64,
+    0.59,
+    0.42,
+    0
+   ]
+  }
+ },
  "percy-bysshe-shelley/ozymandias": {
   "topo": {
    "alt": "Duas estátuas enormes e gastas numa planície do Egito.",
@@ -4880,6 +13057,62 @@
     0.95,
     0.94,
     0.92
+   ]
+  }
+ },
+ "pierre-de-ronsard/quand-vous-serez-bien-vieille": {
+  "topo": {
+   "alt": "Uma velha fia junto à lareira.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A fiandeira"
+    ],
+    "obra": "A Family Flight around Home, Boston, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:A_family_flight_around_home_(1884)_(14597964180).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma velha fia com a roca junto à lareira.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 292,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
    ]
   }
  },
@@ -4945,6 +13178,67 @@
   "ornamento": {
    "w": 87,
    "h": 55
+  }
+ },
+ "raimundo-correia/mal-secreto": {
+  "topo": {
+   "alt": "Um rosto na sombra.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O rosto"
+    ],
+    "obra": "Odilon Redon, Christ, 1887",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Christ.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um rosto pálido, de olhos grandes, na sombra.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.6,
+    0.5,
+    0.4
+   ],
+   "w": 300,
+   "h": 352,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.95,
+    0.95,
+    0.9
+   ]
   }
  },
  "rainer-maria-rilke/blaue-hortensie": {
@@ -5257,6 +13551,230 @@
    "h": 62
   }
  },
+ "rainer-maria-rilke/in-wachsenden-ringen": {
+  "topo": {
+   "alt": "Aves de rapina pousadas.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O açor"
+    ],
+    "obra": "Thomas Bewick, Yale Center for British Art",
+    "link": "https://commons.wikimedia.org/wiki/File:Thomas_Bewick_-_The_Goshawk_-_B1994.4.672_-_Yale_Center_for_British_Art.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um açor pousado num galho.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 266,
+   "alcance": [
+    0,
+    0.24,
+    0.27,
+    0.28,
+    0.31,
+    0.38,
+    0.44,
+    0.9,
+    0.55,
+    0.6,
+    0.65,
+    0.71,
+    0.73,
+    0.79,
+    0.84,
+    0.88,
+    0.9,
+    0.87,
+    0.82,
+    0.85,
+    0.88,
+    0.92,
+    0.94,
+    0.96,
+    0.96,
+    0.94,
+    0.87,
+    0.78,
+    0.78
+   ]
+  }
+ },
+ "rainer-maria-rilke/um-eines-verses-willen": {
+  "topo": {
+   "alt": "Telhados e pátios de uma cidade vista do alto.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O colégio Henri IV"
+    ],
+    "obra": "Charles Meryon, 1864",
+    "link": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_Henri_IV_ou_Lyc%C3%A9e_Napol%C3%A9on_avec_ses_d%C3%A9pendances_et_constructions_voisines_-_estampe_-_C.M._(C._Meryon)_F.bat%2C_1863-64_-_btv1b55001151x.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma cidade vista do alto, com torre, pátios e telhados.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 303,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  }
+ },
+ "rainer-maria-rilke/was-wirst-du-tun-gott": {
+  "topo": {
+   "alt": "Um santo entre rochedos.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "São Jerônimo penitente"
+    ],
+    "obra": "Albrecht Dürer, c. 1496",
+    "link": "https://commons.wikimedia.org/wiki/File:Saint_J%C3%A9r%C3%B4me_en_p%C3%A9nitence_(Bartsch_61)%2C_GDUT3997.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "São Jerônimo ajoelhado entre rochedos, com o leão ao lado.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 410,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.92,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.86
+   ]
+  }
+ },
+ "raul-brandao/uma-villa-encardida": {
+  "topo": {
+   "alt": "Casas velhas numa rua estreita.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Casa antiga em Bourges"
+    ],
+    "obra": "Charles Meryon, 1860",
+    "link": "https://commons.wikimedia.org/wiki/File:Ancienne_habitation_%C3%A0_Bourges_-_(estampe)._Num%C3%A9risation_de_RESERVE_EF-397_(3)-BOITE_ECU_-_CM_(Charles_Meryon)_-_btv1b55002257b.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma casa velha de madeira numa rua estreita.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 272,
+   "h": 470,
+   "alcance": [
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.92,
+    0.92,
+    0.92,
+    0.92,
+    0.94,
+    0.94,
+    0.89,
+    0.9,
+    0.9,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.89,
+    0.91,
+    0.94,
+    0.93
+   ]
+  }
+ },
  "ricardo-reis/as-rosas-amo-dos-jardins-de-adonis": {
   "topo": {
    "alt": "A luz da manhã sobre as montanhas."
@@ -5316,6 +13834,453 @@
   "ornamento": {
    "w": 68,
    "h": 53
+  }
+ },
+ "ricardo-reis/vem-sentar-te-comigo-lidia": {
+  "topo": {
+   "alt": "Árvores e um templo à beira do rio.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Isleworth"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Isleworth_(Liber_Studiorum%2C_part_XIII%2C_plate_63)_MET_DP821595.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um templo redondo sob árvores, à beira do rio.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 279,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.94,
+    0.76
+   ]
+  }
+ },
+ "rosalia-de-castro/dicen-que-no-hablan-las-plantas": {
+  "topo": {
+   "alt": "Uma balsa à beira do rio, entre árvores.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A balsa"
+    ],
+    "obra": "Charles-François Daubigny, Le Bac, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Ferry_(Le_Bac)%2C_1850%2C_NGA_55345.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um rio calmo entre choupos e folhagens, com uma balsa.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 286,
+   "h": 470,
+   "alcance": [
+    0.98,
+    0.98,
+    0.95,
+    0.96,
+    0.93,
+    0.92,
+    0.92,
+    0.93,
+    0.94,
+    0.94,
+    0.9,
+    0.9,
+    0.9,
+    0.95,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.92,
+    0.95,
+    0.94
+   ]
+  }
+ },
+ "ruben-dario/cancion-de-otono-en-primavera": {
+  "topo": {
+   "alt": "Narcisos e amores-perfeitos.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Camélias, narcisos e amores-perfeitos"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_127)_(7851510466).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um ramo de camélias, narcisos e amores-perfeitos.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 402,
+   "alcance": [
+    0.61,
+    0.8,
+    0.82,
+    0.85,
+    0.88,
+    0.92,
+    0.95,
+    0.94,
+    0.93,
+    0.94,
+    0.94,
+    0.92,
+    0.89,
+    0.92,
+    0.93,
+    0.94,
+    0.94,
+    0.98,
+    1,
+    1,
+    0.99,
+    0.97,
+    0.83,
+    0.85,
+    0.87,
+    0.88,
+    0.88,
+    0.87,
+    0.84
+   ]
+  }
+ },
+ "ruben-dario/lo-fatal": {
+  "topo": {
+   "alt": "Árvores e um tronco seco à beira da água.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A granja junto à água"
+    ],
+    "obra": "Anthonie Waterloo, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:The_Farmhouse_by_the_Water_-_Vanderbilt_Fine_Arts_Gallery_-_1956.006.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um tronco seco à beira da água, ao lado de árvores vivas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 368,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.92
+   ]
+  }
+ },
+ "samuel-taylor-coleridge/kubla-khan": {
+  "topo": {
+   "alt": "Um templo redondo no alto da rocha.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O templo da Sibila, em Tívoli"
+    ],
+    "obra": "Giovanni Battista Piranesi, Vedute di Roma, c. 1761",
+    "link": "https://commons.wikimedia.org/wiki/File:Another_view_of_the_Temple_of_the_Sibyl_in_Tivoli_LACMA_M.66.32.1.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um templo redondo sobre arcos e cavernas.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 383,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91
+   ]
+  }
+ },
+ "sara-teasdale/i-am-not-yours": {
+  "topo": {
+   "alt": "Um rochedo escuro no mar.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O rochedo no mar"
+    ],
+    "obra": "Victor Hugo, Le Rocher Ortach, 1864",
+    "link": "https://commons.wikimedia.org/wiki/File:Le_rocher_Ortach.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um rochedo escuro no mar, sob nuvens.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 281,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.94,
+    0.76
+   ]
+  }
+ },
+ "sor-juana-ines-de-la-cruz/a-su-retrato": {
+  "topo": {
+   "alt": "Uma caveira na sombra.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A caveira"
+    ],
+    "obra": "Odilon Redon, Le Juré, 1887",
+    "link": "https://commons.wikimedia.org/wiki/File:Par_la_fente_du_mur%2C_une_t%C3%AAte_de_mort_fut_projet%C3%A9e_from_the_series_Le_jur%C3%A9_Odilon_Redon.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma caveira na sombra, sob um feixe de luz.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.45,
+    0.3,
+    0.4
+   ],
+   "w": 300,
+   "h": 362,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91
+   ]
+  }
+ },
+ "sor-juana-ines-de-la-cruz/hombres-necios-que-acusais": {
+  "topo": {
+   "alt": "Um homem mascarado se ajoelha diante de uma mulher.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Lucia e Trastullo"
+    ],
+    "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
+    "link": "https://commons.wikimedia.org/wiki/File:Balli_di_Sfessania%2C_Signora_Lucia_-_Trastullo._Vingt-et-uni%C3%A8me_num%C3%A9ro_d'une_suite_de_24_pi%C3%A8ces_(Lieure_399%2C_Meaume_661)%2C_GDUT1337.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem mascarado, de joelhos, beija a mão de uma mulher.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 246,
+   "alcance": [
+    0.37,
+    0.37,
+    0.39,
+    0.39,
+    0.38,
+    0.38,
+    0.9,
+    0.39,
+    0.41,
+    0.45,
+    0.51,
+    0.75,
+    0.77,
+    0.76,
+    0.82,
+    0.85,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
   }
  },
  "stephane-mallarme/brise-marine": {
@@ -5379,6 +14344,506 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "tomas-antonio-gonzaga/eu-marilia-nao-sou-algum-vaqueiro": {
+  "topo": {
+   "alt": "Gado atravessa a água, sob as árvores.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O vau"
+    ],
+    "obra": "Charles-François Daubigny, Le Gué, 1865",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Ford_(Le_Gue)%2C_1865%2C_NGA_41954.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma boiada atravessa a água, sob uma grande árvore.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 344,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "ugo-foscolo/a-zacinto": {
+  "topo": {
+   "alt": "Uma ponte antiga em ruína, sobre a água.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A ponte romana de Ambrussum"
+    ],
+    "obra": "Litografia francesa, 1841",
+    "link": "https://commons.wikimedia.org/wiki/File:Villetelle_pont_romain_d'Ambrussum_1841_-_Archives_d%C3%A9partementales_de_l%E2%80%99H%C3%A9rault_-_FRAD034-9FI-315-00009.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Os arcos de uma ponte antiga em ruína, sobre a água.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 285,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.76
+   ]
+  }
+ },
+ "vicente-de-carvalho/velho-tema-i": {
+  "topo": {
+   "alt": "Laranjas, folhas e flores.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Laranjeira"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_120)_(7851505600).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um galho de laranjeira, com o fruto e as flores.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 377,
+   "alcance": [
+    0.59,
+    0.62,
+    0.64,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.98,
+    0.95,
+    0.89,
+    0.85,
+    0.87,
+    0.87,
+    0.84,
+    0.79,
+    0.82,
+    0.83,
+    0.83,
+    0.84,
+    0.83,
+    0.82,
+    0.79,
+    0.74,
+    0.55,
+    0.82,
+    0.5,
+    0.49,
+    0.49,
+    0.47
+   ]
+  }
+ },
+ "victor-hugo/demain-des-l-aube": {
+  "topo": {
+   "alt": "Um rochedo com ruínas e uma vela ao longe.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Ruína junto ao mar"
+    ],
+    "obra": "Victor Hugo, En voyage",
+    "link": "https://commons.wikimedia.org/wiki/File:Hugo_-_%C5%92uvres_compl%C3%A8tes%2C_Impr._nat.%2C_En_voyage%2C_tome_II_p324.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Ruínas no alto de um rochedo, junto ao mar.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 223,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.9,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.93,
+    0.9,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.88,
+    0.73
+   ]
+  }
+ },
+ "victor-hugo/mes-deux-filles": {
+  "topo": {
+   "alt": "Duas mulheres num terraço, entre folhagens.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O terraço"
+    ],
+    "obra": "Félix Bracquemond, La Terrasse, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:La_terrasse_(B_215_IFF_377)%2C_PPG172.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher desenha num terraço, diante de outra de sombrinha.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 280,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.94,
+    0.76
+   ]
+  }
+ },
+ "virginia-woolf/a-luminous-halo": {
+  "topo": {
+   "alt": "Uma rua de cidade, com fachadas altas.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A rua da Cité"
+    ],
+    "obra": "Fédor Hoffbauer e Émile Deschamps, 1875–1882",
+    "link": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_la_Rue_de_la_cit%C3%A9%2C_1850_-_Ancienne_Rue_de_la_lanterne.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma rua de cidade, com fachadas altas, um carro e um lampião.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 362,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91
+   ]
+  }
+ },
+ "virginia-woolf/what-a-lark-what-a-plunge": {
+  "topo": {
+   "alt": "Flores de jacinto.",
+   "movimento": [
+    "petalas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Jacinto"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_11)_(7851406596).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um jacinto em flor.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 469,
+   "alcance": [
+    0.79,
+    0.81,
+    0.81,
+    0.77,
+    0.43,
+    0.49,
+    0.55,
+    0.76,
+    0.8,
+    0.81,
+    0.95,
+    0.96,
+    0.82,
+    0.82,
+    0.82,
+    0.82,
+    0.82,
+    0.81,
+    0.81,
+    0.81,
+    0.89,
+    0.93,
+    0.93,
+    0.91,
+    0.86,
+    0.84,
+    0.85,
+    0.86,
+    0.87
+   ]
+  }
+ },
+ "vladimir-maiakovski/e-voces-poderiam": {
+  "topo": {
+   "alt": "Peixes de escamas riscadas.",
+   "movimento": [
+    "agua"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Um peixe"
+    ],
+    "obra": "Gravura de história natural, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:Aplochiton_zebra.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um peixe de escamas riscadas.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 162,
+   "alcance": [
+    0.96,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.94,
+    0.92,
+    0.91,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.94,
+    0.95,
+    0.93,
+    0.81,
+    0.7
+   ]
+  }
+ },
+ "vladimir-maiakovski/escutem": {
+  "topo": {
+   "alt": "Uma cidade clara sob um céu escuro.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A cidade morta"
+    ],
+    "obra": "Victor Hugo, La Ville morte, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:La_Ville_morte.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma cidade clara sob um céu escuro.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 276,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.94,
+    0.76
    ]
   }
  },
@@ -5832,6 +15297,523 @@
   "ornamento": {
    "w": 53,
    "h": 56
+  }
+ },
+ "william-butler-yeats/he-wishes-for-the-cloths-of-heaven": {
+  "topo": {
+   "alt": "Raios de luz e nuvens sobre montanhas.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.25,
+    0.3,
+    1.2
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Pôr do sol no deserto"
+    ],
+    "obra": "George Elbert Burr, Desert Sunset, 1921",
+    "link": "https://commons.wikimedia.org/wiki/File:George_Elbert_Burr%2C_Desert_Sunset%2C_1921%2C_NGA_69344.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Nuvens altas e raios de luz sobre um vale.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.15,
+    0.5
+   ],
+   "w": 300,
+   "h": 345,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "william-butler-yeats/the-lake-isle-of-innisfree": {
+  "topo": {
+   "alt": "Um lago entre árvores, com dois cervos.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O lago dos cervos"
+    ],
+    "obra": "Charles-François Daubigny, La Mare aux cerfs, 1845",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Pool_with_Deer_(La_Mare_aux_cerfs)%2C_1845%2C_NGA_6092.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Dois cervos num lago cercado de árvores.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 238,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.75
+   ]
+  }
+ },
+ "william-butler-yeats/the-song-of-wandering-aengus": {
+  "topo": {
+   "alt": "Um bosque ralo à beira da água.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Pôr do sol"
+    ],
+    "obra": "Charles-François Daubigny, Soleil couchant, 1859",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Sunset_(Soleil_couchant)%2C_1859%2C_NGA_33793.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Alguém com um animal entre árvores finas, ao pôr do sol.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 337,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
+   ]
+  }
+ },
+ "william-butler-yeats/when-you-are-old": {
+  "topo": {
+   "alt": "Duas figuras diante de uma lareira.",
+   "movimento": [
+    "brasas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Diante do fogo"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Paul_Gustave_Dore_Raven3.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma figura sentada diante da lareira e outra de pé, na penumbra.",
+   "movimento": [
+    "brasas"
+   ],
+   "w": 300,
+   "h": 395,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
+   ]
+  }
+ },
+ "william-shakespeare/sonnet-116": {
+  "topo": {
+   "alt": "Faróis contra um céu de tempestade.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O farol de Eddystone"
+    ],
+    "obra": "Victor Hugo, Le Phare d’Eddystone, 1866",
+    "link": "https://commons.wikimedia.org/wiki/File:Hugo-painting1.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um farol alto contra um céu de tempestade.",
+   "movimento": [
+    "chuva"
+   ],
+   "w": 268,
+   "h": 470,
+   "alcance": [
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.92,
+    0.92,
+    0.92,
+    0.92,
+    0.94,
+    0.94,
+    0.89,
+    0.9,
+    0.9,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.89,
+    0.91,
+    0.94,
+    0.93
+   ]
+  }
+ },
+ "william-shakespeare/sonnet-18": {
+  "topo": {
+   "alt": "Copas de árvores cheias de folhas.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Árvores de verão"
+    ],
+    "obra": "Anthonie Waterloo, c. 1650",
+    "link": "https://commons.wikimedia.org/wiki/File:Print%2C_Death_of_Adonis%2C_ca._1650_(CH_18425835).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma árvore alta, cheia de folhas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 270,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.94,
+    0.76
+   ]
+  }
+ },
+ "william-shakespeare/sonnet-73": {
+  "topo": {
+   "alt": "Arcos de uma igreja em ruína.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A catedral de Holy Island"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Holy_Island_Cathedral_(Liber_Studiorum%2C_part_III%2C_plate_11)_MET_DP821354.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Os arcos vazios de uma igreja em ruína.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 347,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.95,
+    0.95,
+    0.81
+   ]
+  }
+ },
+ "william-shakespeare/to-be-or-not-to-be": {
+  "topo": {
+   "alt": "Hamlet e Horácio junto a uma cova.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Hamlet e Horácio no cemitério"
+    ],
+    "obra": "Eugène Delacroix, Hamlet et Horatio au cimetière, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:Hamlet_and_Horatio_at_the_Cemetery_(SM_2155).png"
+   }
+  ],
+  "lateral": {
+   "alt": "Hamlet, sentado sobre uma laje, segura uma caveira; Horácio está de pé ao lado.",
+   "movimento": [
+    "nevoa"
+   ],
+   "w": 300,
+   "h": 366,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.92
+   ]
+  }
+ },
+ "william-shakespeare/tomorrow-and-tomorrow": {
+  "topo": {
+   "alt": "Um homem curvado na cama e sua sombra na parede.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Charles Meryon no leito"
+    ],
+    "obra": "Léopold Flameng, 1858",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles_Meryon_1858%2C_G.12028(2).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um homem curvado na cama, com a sombra enorme na parede.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.4,
+    0.4
+   ],
+   "w": 300,
+   "h": 220,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.88,
+    0.73
+   ]
   }
  },
  "william-wordsworth/i-wandered-lonely-as-a-cloud": {
