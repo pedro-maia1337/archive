@@ -12,7 +12,7 @@ import Traducao from '../../../../components/leitor/Traducao.astro';
 import Versos from '../../../../components/leitor/Versos.astro';
 import { TEXTO_DO_DIA, abertura, autorDe, rota, textosPublicados, type Texto } from '../../../../lib/acervo';
 import { FICHA, gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
-import { arteDoTexto, pastaDaArte } from '../../../../lib/artes';
+import { arteDoTexto, pastaDaArte, vivaDe } from '../../../../lib/artes';
 import { creditoTraducao, ehProsa, forma, ladoDaCapitular, temCirilico, totalDe } from '../../../../lib/leitor';
 import { lerCorpo } from '../../../../lib/texto';
 import '../../../../styles/leitor.css';
@@ -58,7 +58,7 @@ const credito = creditoTraducao(data.tradutor);
         {cena?.ornamento && <img class="arte" src={cena.ornamento.src} width={cena.ornamento.w} height={cena.ornamento.h} alt="" />}
       </div>
       <p class="sub versal"><span>{forma(texto, corpo)},</span> <Assinatura texto={texto} /></p>
-      {cena && <canvas class="arte" data-mar={cena.nome} data-quieto={cena.agua ? undefined : ''} data-luz data-largo role="img" aria-label={cena.alt}></canvas>}
+      {cena && <canvas class="arte" data-mar={cena.nome} {...vivaDe(cena)} data-luz data-largo role="img" aria-label={cena.alt}></canvas>}
     </header>
     <div class="renda arte"></div>
 

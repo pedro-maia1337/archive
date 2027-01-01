@@ -15,6 +15,24 @@ As gravuras em pontos de cada texto nascem aqui. As regras estão em `DESIGN.md`
 - **segunda** e **terceira**: acompanham a continuação do original e a tradução. Opcionais.
 - **ornamento**: a figura pequena dos dois lados do título. Opcional.
 
+## Movimento
+
+`movimento` na receita, em qualquer peça, menos o ornamento. Vale o que se move na obra: a neve de Joyce, o vendaval de Dante, as pombas de Raimundo Correia.
+
+| Nome | O que faz |
+| --- | --- |
+| `agua` | A parte de baixo ondula. No topo, também se escreve `"agua": true` |
+| `estrelas` | Os pontos claros do céu piscam |
+| `nevoa` | Faixas claras passam devagar |
+| `balanco` | As hastes balançam, presas pelo pé. Para plantas isoladas |
+| `luz` | A claridade treme. Pede `"brilho": [x, y, raio]`, em frações da peça |
+| `chuva`, `neve`, `folhas`, `petalas` | Caem sobre a cena |
+| `brasas` | Sobem e se apagam |
+| `areia`, `vento` | Riscos que correm: perto do chão ou na cena toda |
+| `aves`, `morcegos` | Cruzam o céu |
+
+Dá para juntar dois: `["agua", "estrelas"]`. O desenho de cada um está em `site/src/lib/movimento.ts`. Todos param com `prefers-reduced-motion`.
+
 ## Gerar
 
 Na raiz do projeto, depois de `npm install` em `site/`:

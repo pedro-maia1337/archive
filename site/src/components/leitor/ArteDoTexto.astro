@@ -2,7 +2,7 @@
 // Corpo da leitura com as gravuras do texto: a lateral invade a página e o texto corre em degraus ao lado dela;
 // a segunda e a terceira acompanham o resto do original e a tradução.
 import type { Texto } from '../../lib/acervo';
-import { contornoDe, pastaDaArte, type ArteDoTexto, type Figura } from '../../lib/artes';
+import { contornoDe, pastaDaArte, vivaDe, type ArteDoTexto, type Figura } from '../../lib/artes';
 import { totalDe } from '../../lib/leitor';
 import type { Corpo } from '../../lib/texto';
 import Traducao from './Traducao.astro';
@@ -37,20 +37,20 @@ const forma = ({ w, h }: Figura) => `--forma:${w}/${h};--prop:${(h / w).toFixed(
 ---
 
 <section class:list={[prosa ? 'ao-lado' : 'com-proa']} id="original" aria-label={rotulo} style={forma(arte.lateral)}>
-  <figure class="fig proa arte" data-contorno={contornoDe(arte.lateral)} style={forma(arte.lateral)}><canvas data-mar={`${pasta}/lateral`} data-quieto role="img" aria-label={arte.lateral.alt}></canvas></figure>
+  <figure class="fig proa arte" data-contorno={contornoDe(arte.lateral)} style={forma(arte.lateral)}><canvas data-mar={`${pasta}/lateral`} {...vivaDe(arte.lateral)} role="img" aria-label={arte.lateral.alt}></canvas></figure>
   <Versos estrofes={inicio} prosa={prosa} lang={idioma} capitular />
   {juntos && <Traducao estrofes={traducao} prosa={prosa} tradutor={tradutor} />}
 </section>
 {resto.length > 0 && (
   <section class="dupla" aria-label={`${rotulo}, continuação`}>
     <Versos estrofes={resto} lang={idioma} />
-    {doResto && <figure class="fig segunda arte" style={forma(doResto)}><canvas data-mar={`${pasta}/${doResto.nome}`} data-quieto role="img" aria-label={doResto.alt}></canvas></figure>}
+    {doResto && <figure class="fig segunda arte" style={forma(doResto)}><canvas data-mar={`${pasta}/${doResto.nome}`} {...vivaDe(doResto)} role="img" aria-label={doResto.alt}></canvas></figure>}
   </section>
 )}
 {traducao.length > 0 && !juntos && (
   <div class="dupla">
     <Traducao estrofes={traducao} prosa={prosa} tradutor={tradutor} />
-    {daTraducao && <figure class="fig segunda arte" style={forma(daTraducao)}><canvas data-mar={`${pasta}/${daTraducao.nome}`} data-quieto role="img" aria-label={daTraducao.alt}></canvas></figure>}
+    {daTraducao && <figure class="fig segunda arte" style={forma(daTraducao)}><canvas data-mar={`${pasta}/${daTraducao.nome}`} {...vivaDe(daTraducao)} role="img" aria-label={daTraducao.alt}></canvas></figure>}
   </div>
 )}
 

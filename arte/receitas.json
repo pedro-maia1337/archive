@@ -51,10 +51,20 @@
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n488","corte":[0.1,0.12,0.44,0.78],"gira":90,"largura":600,"legenda":"Inverness","alt":"Campos abertos até o horizonte."},
    "lateral": {"fonte":"ia:picturesqueeurop01tayl/n206","corte":[0.07,0.085,0.79,0.8],"legenda":"The Vale of Avoca","alt":"Alguém parado entre árvores altas olha um rio e os campos."}
   },
+  "augusto-dos-anjos/o-morcego": {
+   "topo": {"fonte":"wc:Mausohr-painting.jpg","corte":[0,0.08,1,0.5],"largura":480,"sozinho":true,"ceu":0.05,"movimento":["morcegos"],"obra":"August Specht, em Brehms Tierleben, ed. de 1927","legenda":"Morcego em voo","alt":"Um morcego de asas abertas."},
+   "lateral": {"fonte":"wc:Ohrenfledermaus-drawing.jpg","corte":[0.02,0.02,0.96,0.97],"altura":320,"obra":"Oscar Schmidt, em Brehms Tierleben, ed. de 1927","legenda":"Morcego-orelhudo","alt":"Um morcego dorme pendurado numa viga e outro voa de asas abertas."},
+   "ornamento": {"fonte":"wc:Mausohr-painting.jpg","corte":[0,0.1,1,0.47],"largura":104,"sombra":0.42,"contorno":[[0,0.25],[0.3,0.05],[0.46,0.02],[0.6,0.05],[0.9,0.12],[1,0.45],[0.98,0.62],[0.6,0.8],[0.56,1],[0.44,1],[0.4,0.78],[0.2,0.75],[0,0.5]],"obra":"August Specht, em Brehms Tierleben, ed. de 1927","legenda":"Morcego em voo"}
+  },
   "augusto-dos-anjos/versos-intimos": {
    "topo": {"fonte":"ia:vegetableworldbe00figu/n82","corte":[0.06,0.7,0.735,0.2],"largura":360,"legenda":"O cipreste","alt":"Túmulos entre troncos de ciprestes."},
    "lateral": {"fonte":"ia:vegetableworldbe00figu/n82","corte":[0.05,0.15,0.755,0.755],"legenda":"O cipreste","alt":"Ciprestes altos sobre um cemitério, com alguém ajoelhado junto a um túmulo."},
    "ornamento": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.07,0.27,0.8,0.42],"isola":0.72,"largura":96,"contorno":[[0.02,0.5],[0.16,0.28],[0.36,0.06],[0.62,0.03],[0.84,0.2],[0.92,0.5],[0.72,0.5],[0.84,0.72],[0.78,0.92],[0.55,0.92],[0.5,0.66],[0.25,0.56],[0.26,0.72],[0.1,0.8]],"legenda":"Pantera-negra"}
+  },
+  "castro-alves/o-gondoleiro-do-amor": {
+   "topo": {"fonte":"wc:Veduta della Dogana and Santa Maria della Salute in Venice (Venice pre-1756 copperplate veduta engraving, Polona G.42372).jpg","corte":[0.11,0.42,0.7,0.41],"largura":410,"agua":true,"obra":"Gravura veneziana, antes de 1756","legenda":"A Dogana de Veneza","alt":"Gôndolas e navios diante da Dogana, em Veneza."},
+   "lateral": {"fonte":"wc:Veduta della Dogana and Santa Maria della Salute in Venice (Venice pre-1756 copperplate veduta engraving, Polona G.42372).jpg","corte":[0.42,0.12,0.39,0.71],"altura":350,"movimento":["agua"],"obra":"Gravura veneziana, antes de 1756","legenda":"A Dogana de Veneza","alt":"Gôndolas na água, sob as cúpulas da Salute."},
+   "segunda": {"fonte":"wc:The highly ornamented first gondola of Ambassador Giovanni Battista Colloreado entering Venice MET DP853775.jpg","corte":[0.02,0.28,0.96,0.6],"altura":165,"movimento":["agua"],"obra":"Luca Carlevarijs, 1720–1730","legenda":"Gôndola de um embaixador","alt":"Uma gôndola enfeitada entra em Veneza, com dois remadores."}
   },
   "cesario-verde/de-tarde": {
    "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n104","corte":[0.135,0.29,0.63,0.2],"largura":310,"legenda":"A terra dá ao homem os seus frutos","alt":"Árvores, rochas e um vale à tarde."},
@@ -73,6 +83,10 @@
    "segunda": {"fonte":"wc:Dore - the ice was all around.jpg","corte":[0.02,0.02,0.96,0.95],"obra":"Gustave Doré, The Rime of the Ancient Mariner, 1876","legenda":"The Ice Was All Around","alt":"Um navio entre paredões de gelo, com o albatroz a voar sob um arco de luz."},
    "ornamento": {"fonte":"wc:Rime of the Ancient Mariner-Albatross-Dore.jpg","corte":[0.63,0.39,0.24,0.23],"isola":0,"contorno":[[0,0.1],[0.1,0],[0.3,0.05],[0.38,0.24],[0.78,0.55],[1,0.9],[0.6,0.95],[0.3,0.84],[0.14,0.5],[0.16,0.2]],"obra":"Gustave Doré, The Rime of the Ancient Mariner, 1876","legenda":"The Albatross"}
   },
+  "dante-alighieri/francesca-da-rimini": {
+   "topo": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 16 (Canto V - Francesca di Rimini II).jpg","corte":[0.35,0.08,0.65,0.42],"largura":285,"movimento":["vento"],"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"O vendaval dos amantes","alt":"Almas arrastadas em bando pelo vento."},
+   "lateral": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 17 (Canto V - Francesca di Rimini and her brother in law).jpg","corte":[0.1,0.27,0.72,0.63],"altura":395,"movimento":["luz"],"brilho":[0.5,0.25,0.5],"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"Paolo e Francesca","alt":"Paolo se inclina sobre Francesca, que deixa cair o livro."}
+  },
   "dante-alighieri/inferno-canto-i": {
    "topo": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 2 (the panther).jpg","corte":[0.03,0.42,0.94,0.33],"largura":560,"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"A onça diante de Dante","alt":"Dante entre rochas, diante da onça."},
    "lateral": {"fonte":"wc:Gustave Doré - Dante Alighieri - Inferno - Plate 1 (I found myself within a forest dark...).jpg","corte":[0.03,0.02,0.94,0.89],"obra":"Gustave Doré, Inferno, 1857–1861","legenda":"A selva escura","alt":"Dante sozinho na selva escura, entre troncos e raízes."},
@@ -83,6 +97,11 @@
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n253","corte":[0.5,0.1,0.36,0.8],"gira":90,"largura":560,"agua":true,"legenda":"Costa da Cornualha","alt":"Ondas que chegam à praia, com rochedos ao longe."},
    "lateral": {"fonte":"ia:picturesqueeurop01tayl/n263","corte":[0.155,0.085,0.775,0.775],"legenda":"Eddystone Lighthouse","alt":"Ondas enormes quebram contra um farol."},
    "segunda": {"fonte":"ia:picturesqueeurop01tayl/n187","corte":[0.12,0.065,0.78,0.44],"gira":90,"legenda":"Off Tantallon","alt":"Um barco entre ondas altas e nuvens escuras."}
+  },
+  "edgar-allan-poe/annabel-lee": {
+   "topo": {"fonte":"wc:Maangezicht op de Noorse kust, met een gehucht en houten landingshoofd, RP-P-1904-1421.jpg","corte":[0.185,0.42,0.62,0.31],"largura":390,"agua":true,"movimento":["estrelas"],"obra":"Água-forte, 1875–1904, Rijksmuseum","legenda":"Luar na costa","alt":"O mar sob a lua, com barcos perto da costa."},
+   "lateral": {"fonte":"wc:Édouard Manet, Annabel Lee Kvinde liggende på stranden, , KKS10280, Statens Museum for Kunst.jpg","corte":[0.02,0.02,0.74,0.95],"altura":290,"obra":"Édouard Manet, desenho para o poema de Poe, Statens Museum for Kunst","legenda":"Annabel Lee","alt":"Uma mulher deitada na areia, diante do mar."},
+   "segunda": {"fonte":"wc:Maangezicht op de Noorse kust, met een gehucht en houten landingshoofd, RP-P-1904-1421.jpg","corte":[0.19,0.26,0.32,0.47],"altura":340,"movimento":["agua","estrelas"],"obra":"Água-forte, 1875–1904, Rijksmuseum","legenda":"Luar na costa","alt":"A lua entre nuvens, sobre a água e os barcos."}
   },
   "fernando-pessoa/autopsicografia": {
    "topo": {"fonte":"wc:Locomotive gravure (1899).jpg","corte":[0.02,0.3,0.95,0.53],"largura":350,"sozinho":true,"ceu":0.05,"niveis":[0.01,0.55],"inverte":true,"obra":"Revue générale des chemins de fer, Paris, 1899","legenda":"Locomotiva","alt":"Uma locomotiva a vapor sobre os trilhos."},
@@ -104,10 +123,18 @@
    "lateral": {"fonte":"wc:Lilium candidum in Les liliacees.jpg","corte":[0.06,0,0.9,0.91],"isola":0.85,"niveis":[0.01,0.62],"obra":"Pierre-Joseph Redouté, Les Liliacées, Paris, 1802–1816","legenda":"Açucena","alt":"Uma haste de açucenas abertas."},
    "ornamento": {"fonte":"wc:Lilium candidum in Les liliacees.jpg","corte":[0.3,0.1,0.64,0.33],"isola":0.9,"largura":82,"niveis":[0.01,0.7],"gama":1.6,"obra":"Pierre-Joseph Redouté, Les Liliacées, Paris, 1802–1816","legenda":"Açucena"}
   },
+  "francisca-julia/inverno": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.06,0.1,0.55,0.84],"gira":270,"largura":620,"movimento":["neve"],"legenda":"Paisagem de inverno","alt":"Árvores nuas num campo coberto de neve."},
+   "lateral": {"fonte":"wc:Winter scene with frozen waterwheel, a man with horse team and load of logs, and a church in the distance, under a full moon LCCN2015651616.jpg","corte":[0.43,0.03,0.54,0.92],"altura":300,"movimento":["neve"],"obra":"Cromolitografia americana, c. 1880, Library of Congress","legenda":"Inverno","alt":"Uma árvore sem folhas, de galhos levantados, junto de um moinho gelado."}
+  },
   "francisca-julia/musa-impassivel": {
    "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n293","corte":[0.1,0.34,0.66,0.195],"largura":420,"legenda":"O sol","alt":"Nuvens altas sob os raios do sol."},
    "lateral": {"fonte":"wc:Rondanini Medusa Denkm985.png","corte":[0,0,1,1],"altura":272,"isola":0,"contorno":[[0,0.18],[0.2,0.1],[0.35,0.02],[0.65,0.02],[0.8,0.1],[1,0.18],[0.98,0.4],[0.88,0.52],[0.88,0.72],[0.74,0.9],[0.5,0.96],[0.26,0.9],[0.16,0.72],[0.12,0.5],[0.02,0.38]],"obra":"A. Baumeister, Denkmäler des klassischen Altertums, v. 2, Munique, 1885","legenda":"Medusa Rondanini","alt":"Uma cabeça antiga de pedra, de olhos vazios e cabelos revoltos."},
    "ornamento": {"fonte":"wc:Rondanini Medusa Denkm985.png","corte":[0,0,1,1],"isola":0,"largura":68,"contorno":[[0,0.18],[0.2,0.1],[0.35,0.02],[0.65,0.02],[0.8,0.1],[1,0.18],[0.98,0.4],[0.88,0.52],[0.88,0.72],[0.74,0.9],[0.5,0.96],[0.26,0.9],[0.16,0.72],[0.12,0.5],[0.02,0.38]],"obra":"A. Baumeister, Denkmäler des klassischen Altertums, v. 2, Munique, 1885","legenda":"Medusa Rondanini"}
+  },
+  "francois-villon/ballade-des-pendus": {
+   "topo": {"fonte":"wc:Les misères et les malheurs de la guerre - 11 - La pendaison.png","corte":[0.035,0.08,0.93,0.72],"largura":420,"movimento":["chuva"],"obra":"Jacques Callot, Les Misères et les malheurs de la guerre, 1633","legenda":"La Pendaison","alt":"Enforcados numa árvore, entre soldados."},
+   "lateral": {"fonte":"wc:Les misères et les malheurs de la guerre - 11 - La pendaison.png","corte":[0.27,0.07,0.42,0.78],"altura":265,"movimento":["aves"],"obra":"Jacques Callot, Les Misères et les malheurs de la guerre, 1633","legenda":"La Pendaison","alt":"Muitos homens pendem dos galhos de uma árvore."}
   },
   "franz-kafka/die-verwandlung": {
    "topo": {"fonte":"ia:bnf-bpt6k10443224/n360","corte":[0.165,0.47,0.625,0.25],"largura":370,"legenda":"La vieille et les deux servantes","alt":"Uma cama desfeita num quarto escuro."},
@@ -120,10 +147,33 @@
    "lateral": {"fonte":"ia:bnf-bpt6k10443224/n262","corte":[0.16,0.195,0.625,0.54],"legenda":"Le chat et le vieux rat","alt":"Um gato pendurado pelas patas de trás sobre ratos que fogem."},
    "ornamento": {"fonte":"ia:brehmstierlebena002breh/n655","corte":[0.2,0.35,0.68,0.22],"isola":0.7,"largura":110,"contorno":[[0.04,0.42],[0.2,0.16],[0.5,0.02],[0.72,0.14],[0.8,0.5],[1,0.62],[1,0.78],[0.7,0.84],[0.4,0.94],[0.16,0.84],[0.02,0.6]],"legenda":"Rato"}
   },
+  "giacomo-leopardi/alla-luna": {
+   "topo": {"fonte":"wc:Landschap met meer bij maanlicht, RP-P-1949-76.jpg","corte":[0.07,0.28,0.86,0.57],"largura":330,"movimento":["nevoa"],"obra":"Água-forte, 1886, Rijksmuseum","legenda":"Paisagem com lago ao luar","alt":"Um lago entre árvores, à luz da lua."},
+   "lateral": {"fonte":"wc:Aegidius Sadeler II after Roelandt Savery, Landscape with Men Fishing by Moonlight, NGA 56857.jpg","corte":[0.05,0.05,0.52,0.88],"altura":420,"movimento":["luz"],"brilho":[0.4,0.2,0.5],"obra":"Aegidius Sadeler II, a partir de Roelandt Savery, National Gallery of Art","legenda":"Pescadores ao luar","alt":"O luar atravessa as nuvens sobre pescadores e árvores velhas."}
+  },
   "goncalves-dias/cancao-do-exilio": {
    "topo": {"fonte":"ia:deuxannesaubr00biaruoft/n380","corte":[0.09,0.31,0.66,0.28],"largura":330,"agua":true,"legenda":"À beira do rio","alt":"Palmeiras e mata à beira de um rio do Brasil."},
    "lateral": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n52","corte":[0.16,0.22,0.605,0.555],"legenda":"Paisagem dos trópicos","alt":"Palmeiras altas à beira da água, com montanhas ao fundo."},
    "ornamento": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n52","corte":[0.55,0.265,0.22,0.2],"sombra":0.42,"largura":80,"legenda":"Paisagem dos trópicos"}
+  },
+  "guillaume-apollinaire/les-colchiques": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n104","corte":[0.125,0.42,0.64,0.34],"largura":270,"sozinho":true,"ceu":0.15,"movimento":["folhas"],"legenda":"A terra dá ao homem os seus frutos","alt":"Vacas num prado, e uma camponesa de cesto na cabeça."},
+   "lateral": {"fonte":"wc:Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 25) BHL303612.jpg","corte":[0.08,0.02,0.86,0.85],"isola":0.72,"contorno":[[0,0],[0.72,0],[0.76,0.09],[1,0.09],[1,1],[0,1]],"movimento":["balanco"],"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Cólquico","alt":"O cólquico com flores, folhas e bulbo."},
+   "ornamento": {"fonte":"wc:Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 25) BHL303612.jpg","corte":[0.57,0.08,0.38,0.22],"isola":0.72,"largura":76,"contorno":[[0,0.2],[0.3,0],[0.75,0],[1,0.4],[0.95,0.62],[0.62,1],[0.4,1],[0,0.6]],"obra":"Köhler’s Medizinal-Pflanzen, Gera, 1887–1897","legenda":"Cólquico"}
+  },
+  "gustavo-adolfo-becquer/volveran-las-obscuras-golondrinas": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n236","corte":[0.08,0.1,0.5,0.84],"gira":90,"largura":620,"movimento":["aves"],"legenda":"Paisagem de verão","alt":"Árvores cheias de folhas no verão."},
+   "lateral": {"fonte":"wc:François-Nicolas Martinet - Histoire des oiseaux - IV - Hirondelles de cheminées et du Cap.jpg","corte":[0.05,0.17,0.87,0.8],"isola":0.84,"obra":"François-Nicolas Martinet, Histoire des oiseaux, Paris, c. 1790","legenda":"Andorinhas","alt":"Duas andorinhas pousadas num tronco."},
+   "ornamento": {"fonte":"wc:François-Nicolas Martinet - Histoire des oiseaux - IV - Hirondelles de cheminées et du Cap.jpg","corte":[0.17,0.18,0.67,0.25],"sombra":0.5,"largura":100,"obra":"François-Nicolas Martinet, Histoire des oiseaux, Paris, c. 1790","legenda":"Andorinhas"}
+  },
+  "heinrich-heine/die-lore-ley": {
+   "topo": {"fonte":"wc:Loreley Friedrich Foltz.jpg","corte":[0,0.5,1,0.48],"largura":540,"agua":true,"obra":"Friedrich Foltz, 1865","legenda":"A Loreley","alt":"O rochedo da Loreley e um barco no Reno, à noite."},
+   "lateral": {"fonte":"wc:Живописное обозрение 1892, № 01-12 Page 090.jpg","corte":[0.03,0.05,0.96,0.94],"movimento":["luz"],"brilho":[0.47,0.17,0.32],"obra":"Wolfram, em Jivopisnoe obozrenie, São Petersburgo, 1892","legenda":"Loreley","alt":"Loreley de cabelos soltos, com a lira e um diadema que brilha."},
+   "segunda": {"fonte":"wc:Loreley Friedrich Foltz.jpg","corte":[0.18,0.02,0.46,0.96],"altura":400,"movimento":["agua","luz"],"brilho":[0.47,0.09,0.25],"obra":"Friedrich Foltz, 1865","legenda":"A Loreley","alt":"A lua sobre o Reno e o rochedo."}
+  },
+  "james-joyce/snow-was-general-all-over-ireland": {
+   "topo": {"fonte":"wc:Winter scene with frozen waterwheel, a man with horse team and load of logs, and a church in the distance, under a full moon LCCN2015651616.jpg","corte":[0.02,0.36,0.96,0.59],"largura":430,"movimento":["neve"],"obra":"Cromolitografia americana, c. 1880, Library of Congress","legenda":"Inverno","alt":"Um campo nevado, com uma igreja ao longe e a lua baixa."},
+   "lateral": {"fonte":"wc:'s Winters buiten (titel op object), RP-P-1904-2678.jpg","corte":[0.285,0.263,0.455,0.452],"movimento":["neve"],"obra":"Gravura neerlandesa, 1869–1929, Rijksmuseum","legenda":"Inverno no campo","alt":"Árvores altas e um canal entre margens nevadas."}
   },
   "johann-wolfgang-von-goethe/ein-gleiches": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n317","corte":[0.12,0.5,0.82,0.37],"largura":520,"legenda":"In the Val d’Ossau","alt":"Abetos e rochas no fundo de um vale."},
@@ -135,6 +185,11 @@
    "lateral": {"fonte":"ia:picturesqueeurop01tayl/n399","corte":[0.15,0.105,0.775,0.77],"legenda":"Smailholm Tower","alt":"Cavaleiros num vale sob a lua coberta de nuvens."},
    "segunda": {"fonte":"ia:picturesqueeurop01tayl/n123","corte":[0.13,0.47,0.72,0.44],"gira":90,"legenda":"Burnham Beeches","alt":"Troncos velhos e retorcidos numa floresta."},
    "ornamento": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.55,0.44,0.37,0.29],"gira":270,"sombra":0.3,"largura":80,"legenda":"Paisagem de inverno"}
+  },
+  "john-keats/la-belle-dame-sans-merci": {
+   "topo": {"fonte":"wc:La Belle Dame sans Merci - Henry Meynell Rheam.jpg","corte":[0.01,0.25,0.98,0.73],"largura":450,"movimento":["nevoa"],"obra":"Henry Meynell Rheam, 1901","legenda":"La Belle Dame sans Merci","alt":"O cavaleiro adormecido na mata, com a dama ao lado."},
+   "lateral": {"fonte":"wc:John William Waterhouse - La Belle Dame sans Merci (1893).jpg","corte":[0.02,0.02,0.96,0.96],"movimento":["folhas"],"obra":"John William Waterhouse, 1893","legenda":"La Belle Dame sans Merci","alt":"A dama prende o cavaleiro com os cabelos, no meio da mata."},
+   "segunda": {"fonte":"wc:Walter T. Crane - La belle Dame Sans Merci (1865).jpg","corte":[0.24,0.2,0.62,0.78],"altura":300,"movimento":["folhas"],"obra":"Walter Crane, 1865","legenda":"La Belle Dame sans Merci","alt":"A dama a cavalo, e o cavaleiro a pé ao lado dela."}
   },
   "liev-tolstoi/o-ceu-de-austerlitz": {
    "topo": {"fonte":"wc:Bataille d'Austerlitz, 2 décembre 1805.jpg","corte":[0.03,0.34,0.94,0.32],"largura":560,"obra":"Gravura de livro francês, 1855, British Library","legenda":"Batalha de Austerlitz","alt":"Cavaleiros e soldados na batalha de Austerlitz."},
@@ -157,6 +212,10 @@
    "lateral": {"fonte":"ia:atmosphere00flamiala/n236","corte":[0.08,0.1,0.84,0.45],"gira":90,"legenda":"Paisagem de verão","alt":"Árvores cheias de folhas junto de um moinho de água."},
    "ornamento": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.55,0.44,0.37,0.29],"gira":270,"sombra":0.3,"largura":70,"legenda":"Paisagem de inverno"}
   },
+  "luis-de-camoes/o-adamastor": {
+   "topo": {"fonte":"wc:Storm op het IJ aan het Blauwhoofd van Amsterdam, 1776 Gezicht uit het Y op het Blaauw Hoofd te Amsterdam, in den storm, den 21.sten novemb. 1776 (titel op object), RP-P-OB-23.436.jpg","corte":[0.01,0.44,0.98,0.49],"largura":460,"agua":true,"movimento":["chuva"],"obra":"Gravura neerlandesa, 1776, Rijksmuseum","legenda":"Tempestade em Amsterdã, 1776","alt":"Navios de velas rasgadas numa tempestade."},
+   "lateral": {"fonte":"wc:Aparição do Adamastor.jpg","corte":[0.1,0.1,0.84,0.4],"altura":200,"obra":"Carlos Reis","legenda":"Aparição do Adamastor","alt":"O gigante de cabelos crespos sai dos rochedos, sobre o mar."}
+  },
   "machado-de-assis/olhos-de-ressaca": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n187","corte":[0.55,0.08,0.34,0.8],"gira":90,"largura":600,"agua":true,"legenda":"Off Tantallon","alt":"Ondas altas que arrastam um barco."},
    "lateral": {"fonte":"ia:atmosphere00flamiala/n371","corte":[0.06,0.26,0.88,0.42],"gira":90,"legenda":"Tromba no mar","alt":"Uma onda enorme que se ergue e puxa o mar em volta."},
@@ -173,17 +232,43 @@
    "lateral": {"fonte":"ia:picturesqueeurop01tayl/n281","corte":[0.125,0.145,0.765,0.735],"legenda":"Melrose Abbey","alt":"Ruínas de uma abadia, com ogivas abertas para o céu."},
    "ornamento": {"fonte":"ia:atmosphere00flamiala/n104","corte":[0.63,0.085,0.29,0.055],"sombra":0.4,"largura":96,"legenda":"As aves e a altura do voo"}
   },
+  "mary-shelley/a-dreary-night-of-november": {
+   "topo": {"fonte":"wc:Landschap bij maanlicht, RP-P-BI-6402X.jpg","corte":[0.05,0.38,0.88,0.49],"largura":330,"movimento":["chuva"],"obra":"Água-forte, 1825–1882, Rijksmuseum","legenda":"Paisagem ao luar","alt":"Uma casa velha sob nuvens escuras, à noite."},
+   "lateral": {"fonte":"wc:Frontispiece to Frankenstein 1831.jpg","corte":[0.03,0.03,0.94,0.95],"movimento":["luz"],"brilho":[0.34,0.25,0.42],"obra":"Theodor von Holst, para Frankenstein, Londres, 1831","legenda":"Frontispício de Frankenstein","alt":"A criatura desperta no chão do laboratório, e Frankenstein foge pela porta."}
+  },
+  "miguel-de-cervantes/los-molinos-de-viento": {
+   "topo": {"fonte":"wc:Adventure with the Windmills.jpg","corte":[0.01,0.4,0.98,0.27],"largura":440,"movimento":["areia"],"obra":"Gustave Doré, Don Quichotte, Paris, 1863","legenda":"A aventura dos moinhos","alt":"Moinhos no campo, e o cavaleiro atirado pelo vento."},
+   "lateral": {"fonte":"wc:Adventure with the Windmills.jpg","corte":[0.005,0.005,0.985,0.985],"movimento":["vento"],"obra":"Gustave Doré, Don Quichotte, Paris, 1863","legenda":"A aventura dos moinhos","alt":"A asa do moinho ergue Dom Quixote e Rocinante no ar."},
+   "segunda": {"fonte":"wc:Don Quixote and Sancho Panza by Gustave Dore (92687408).jpg","corte":[0,0,1,1],"altura":300,"obra":"Gustave Doré, Don Quichotte, Paris, 1863","legenda":"Depois da queda","alt":"Sancho diante de Dom Quixote e Rocinante caídos."}
+  },
+  "mikhail-lermontov/a-vela": {
+   "topo": {"fonte":"wc:Jacob Isaaksz. van Ruisdael 013.jpg","corte":[0,0.5,1,0.44],"largura":430,"agua":true,"movimento":["vento"],"obra":"Jacob van Ruisdael, c. 1668","legenda":"Mar agitado com barcos","alt":"Um barco de vela escura no mar agitado."},
+   "lateral": {"fonte":"wc:Jacob Isaaksz. van Ruisdael 013.jpg","corte":[0.12,0.02,0.56,0.96],"movimento":["agua"],"obra":"Jacob van Ruisdael, c. 1668","legenda":"Mar agitado com barcos","alt":"Um barco sozinho, de vela inclinada, sob nuvens enormes."}
+  },
   "paul-verlaine/chanson-d-automne": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n141","corte":[0.35,0.1,0.5,0.78],"gira":90,"largura":520,"legenda":"Hayes Common","alt":"Galhos tortos e folhas de uma árvore velha."},
    "lateral": {"fonte":"ia:violinitsfamousm84hart/n205","corte":[0.02,0.09,0.95,0.8],"isola":0.8,"niveis":[0.02,0.5],"legenda":"Dois violinos","alt":"Dois violinos, um de frente e outro de costas."},
    "segunda": {"fonte":"ia:atmosphere00flamiala/n249","corte":[0.05,0.1,0.9,0.42],"gira":270,"legenda":"Paisagem de inverno","alt":"Árvores sem folhas num campo de neve."},
    "ornamento": {"fonte":"ia:violinitsfamousm84hart/n205","corte":[0.05,0.1,0.43,0.78],"isola":0.8,"niveis":[0.02,0.5],"largura":30,"legenda":"Dois violinos"}
   },
+  "percy-bysshe-shelley/ozymandias": {
+   "topo": {"fonte":"wc:Statues of Memnon at Thebes, during the inundation - David Roberts, R.A. LCCN2002718696.jpg","corte":[0.15,0.34,0.73,0.36],"largura":380,"movimento":["areia"],"obra":"David Roberts e Louis Haghe, Egypt and Nubia, Londres, 1846–1849","legenda":"Os colossos de Mêmnon, em Tebas","alt":"Duas estátuas enormes e gastas numa planície do Egito."},
+   "lateral": {"fonte":"wc:Statues of Memnon at Thebes, during the inundation - David Roberts, R.A. LCCN2002718696.jpg","corte":[0.29,0.15,0.42,0.63],"altura":365,"movimento":["areia"],"obra":"David Roberts e Louis Haghe, Egypt and Nubia, Londres, 1846–1849","legenda":"Os colossos de Mêmnon, em Tebas","alt":"Duas estátuas sentadas, sem rosto, contra o céu."}
+  },
+  "raimundo-correia/as-pombas": {
+   "topo": {"fonte":"ia:atmosphere00flamiala/n122","corte":[0.06,0.1,0.6,0.84],"gira":90,"largura":325,"movimento":["aves"],"legenda":"Nascer do sol no Righi","alt":"O sol nasce sobre montanhas e árvores."},
+   "lateral": {"fonte":"wc:Rock Dove from Yarrell History of British Birds 1843.jpg","corte":[0.03,0.17,0.95,0.69],"altura":238,"isola":0.9,"obra":"William Yarrell, A History of British Birds, Londres, 1843","legenda":"Pomba-das-rochas","alt":"Uma pomba de asas abertas sobre a costa."},
+   "ornamento": {"fonte":"wc:Rock Dove from Yarrell History of British Birds 1843.jpg","corte":[0.03,0.17,0.95,0.52],"isola":0.8,"largura":96,"contorno":[[0,0.6],[0.08,0.45],[0.25,0.5],[0.5,0.12],[0.8,0],[1,0.15],[1,0.8],[0.5,1],[0.25,0.85],[0.12,0.68]],"obra":"William Yarrell, A History of British Birds, Londres, 1843","legenda":"Pomba-das-rochas"}
+  },
   "rainer-maria-rilke/der-panther": {
    "topo": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.045,0.265,0.84,0.37],"largura":225,"ceu":0.05,"grade":22,"teto":0.5,"legenda":"Pantera-negra","alt":"A pantera vai e volta atrás das barras."},
    "lateral": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.035,0.2,0.855,0.51],"altura":272,"legenda":"Pantera-negra","alt":"Uma pantera-negra encolhida sobre um tronco, de cabeça baixa."},
    "segunda": {"fonte":"ia:brehmstierlebena001breh/n484","corte":[0.045,0.21,0.83,0.5],"altura":270,"legenda":"Pantera-nebulosa","alt":"Uma pantera-nebulosa deitada num tronco, de olhar fixo."},
    "ornamento": {"fonte":"ia:brehmstierlebena001breh/n540","corte":[0.07,0.27,0.8,0.42],"isola":0.72,"largura":96,"contorno":[[0.02,0.5],[0.16,0.28],[0.36,0.06],[0.62,0.03],[0.84,0.2],[0.92,0.5],[0.72,0.5],[0.84,0.72],[0.78,0.92],[0.55,0.92],[0.5,0.66],[0.25,0.56],[0.26,0.72],[0.1,0.8]],"legenda":"Pantera-negra"}
+  },
+  "rainer-maria-rilke/herbst": {
+   "topo": {"fonte":"ia:picturesqueeurop02tayl/n226","corte":[0.5,0.1,0.35,0.8],"gira":90,"largura":620,"movimento":["folhas"],"legenda":"Carvalhos de Fontainebleau","alt":"Galhos e troncos de uma floresta."},
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n482","corte":[0.1,0.09,0.75,0.72],"movimento":["folhas"],"legenda":"A alameda de tílias","alt":"Uma alameda de árvores altas, com o chão coberto de folhas."}
   },
   "rainer-maria-rilke/herbsttag": {
    "topo": {"fonte":"ia:tableaudeparis01texi/n167","corte":[0.03,0.07,0.94,0.2],"largura":600,"legenda":"Vinhas de Thomery","alt":"Vinhas numa encosta à beira do rio."},
@@ -201,11 +286,30 @@
    "lateral": {"fonte":"ia:brehmstierlebena009breh/n775","corte":[0.1,0.275,0.43,0.345],"niveis":[0.01,0.6],"legenda":"Aranha-de-cruz","alt":"Uma aranha e a teia que ela estende entre os ramos."},
    "ornamento": {"fonte":"ia:brehmstierlebena009breh/n808","corte":[0.41,0.31,0.52,0.31],"sombra":0.72,"niveis":[0.01,0.6],"largura":78,"legenda":"Tarântula"}
   },
+  "walt-whitman/o-captain-my-captain": {
+   "topo": {"fonte":"wc:Aankomst van Koningin Victoria in Cherbourg, 1858 The grand salute of het majesty, by the entire French fleet, on het entrance to Cherbourg Harbour, August 4, 1858 (titel op object), RP-P-2018-653.jpg","corte":[0.06,0.37,0.88,0.54],"largura":410,"agua":true,"obra":"Illustrated Times, Londres, 1858, Rijksmuseum","legenda":"A frota em Cherbourg","alt":"Navios embandeirados saúdam na entrada do porto."},
+   "lateral": {"fonte":"wc:Aankomst van Koningin Victoria in Cherbourg, 1858 The grand salute of het majesty, by the entire French fleet, on het entrance to Cherbourg Harbour, August 4, 1858 (titel op object), RP-P-2018-653.jpg","corte":[0.57,0.13,0.38,0.78],"altura":360,"gama":2,"movimento":["agua"],"obra":"Illustrated Times, Londres, 1858, Rijksmuseum","legenda":"A frota em Cherbourg","alt":"Um navio de três mastros, com todas as bandeiras."},
+   "segunda": {"fonte":"wc:Gezicht op de haven van Bordeaux, RP-P-2018-2945.jpg","corte":[0.09,0.12,0.82,0.7],"altura":170,"movimento":["agua"],"obra":"Gravura francesa, 1844, Rijksmuseum","legenda":"O porto de Bordeaux","alt":"Barcos ancorados diante das casas do cais."}
+  },
+  "walt-whitman/when-i-heard-the-learn-d-astronomer": {
+   "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n703","corte":[0.115,0.24,0.64,0.31],"largura":330,"ceu":0.1,"niveis":[0.1,0.99],"gama":1.05,"movimento":["estrelas"],"legenda":"A contemplação dos céus","alt":"O céu estrelado sobre montanhas."},
+   "lateral": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n828","corte":[0.15,0.2,0.84,0.62],"altura":330,"niveis":[0.3,0.99],"gama":1.8,"movimento":["estrelas"],"legenda":"Mapa do céu","alt":"Um mapa redondo do céu, com as estrelas e as linhas das constelações."}
+  },
+  "william-blake/the-sick-rose": {
+   "topo": {"fonte":"ia:picturesqueeurop01tayl/n399","corte":[0.16,0.14,0.76,0.26],"largura":310,"movimento":["chuva"],"legenda":"Smailholm Tower","alt":"Nuvens de tempestade numa noite de lua."},
+   "lateral": {"fonte":"wc:Rosa centifolia Burgundiaca.jpg","corte":[0.12,0.1,0.8,0.76],"isola":0.84,"movimento":["petalas"],"obra":"Pierre-Joseph Redouté, Les Roses, Paris, 1817–1824","legenda":"Rosa de Bordeaux","alt":"Uma rosa aberta, com botões e folhas."},
+   "ornamento": {"fonte":"wc:Rosa centifolia Burgundiaca.jpg","corte":[0.29,0.17,0.33,0.21],"isola":0.86,"largura":72,"obra":"Pierre-Joseph Redouté, Les Roses, Paris, 1817–1824","legenda":"Rosa de Bordeaux"}
+  },
   "william-blake/the-tyger": {
    "topo": {"fonte":"ia:bnf-bpt6k1044324z/n184","corte":[0.175,0.38,0.64,0.2],"largura":400,"legenda":"Le loup et le chasseur","alt":"Troncos de uma floresta à noite."},
    "lateral": {"fonte":"ia:brehmstierlebena001breh/n459","corte":[0.08,0.07,0.86,0.83],"legenda":"Tigre","alt":"Um tigre de frente, com filhotes, na mata."},
    "segunda": {"fonte":"wc:SFR b+w - tiger.jpg","corte":[0.03,0.03,0.94,0.94],"altura":240,"obra":"J. D. Wyss, The Swiss Family Robinson, Londres, 1891","legenda":"Um tigre salta","alt":"Um tigre salta sobre a presa, no meio do mato."},
    "ornamento": {"fonte":"ia:brehmstierlebena001breh/n459","corte":[0.5,0.445,0.225,0.155],"isola":0,"niveis":[0.2,0.62],"contorno":[[0.96,0.5],[0.944,0.619],[0.898,0.73],[0.825,0.825],[0.73,0.898],[0.619,0.944],[0.5,0.96],[0.381,0.944],[0.27,0.898],[0.175,0.825],[0.102,0.73],[0.056,0.619],[0.04,0.5],[0.056,0.381],[0.102,0.27],[0.175,0.175],[0.27,0.102],[0.381,0.056],[0.5,0.04],[0.619,0.056],[0.73,0.102],[0.825,0.175],[0.898,0.27],[0.944,0.381]],"legenda":"Tigre"}
+  },
+  "william-wordsworth/i-wandered-lonely-as-a-cloud": {
+   "topo": {"fonte":"wc:Holtzbecker, Hans Simon - Gottorfer Codex I - KKSgb2947 13 - Narcissus pseudonarcissus; Narcissus poeticus; Narcissus ×incomparabilis.jpg","corte":[0.07,0.02,0.9,0.42],"isola":0.84,"largura":235,"ceu":0.1,"movimento":["balanco"],"obra":"Hans Simon Holtzbecker, Gottorfer Codex, 1649–1659","legenda":"Narcisos","alt":"Narcisos abertos, em fila."},
+   "lateral": {"fonte":"wc:Holtzbecker, Hans Simon - Gottorfer Codex I - KKSgb2947 17 - Narcissus pseudonarcissus.jpg","corte":[0.07,0.05,0.88,0.72],"isola":0.84,"altura":330,"movimento":["balanco"],"obra":"Hans Simon Holtzbecker, Gottorfer Codex, 1649–1659","legenda":"Narcisos","alt":"Narcisos de haste longa, uns mais altos que os outros."},
+   "ornamento": {"fonte":"wc:Holtzbecker, Hans Simon - Gottorfer Codex I - KKSgb2947 17 - Narcissus pseudonarcissus.jpg","corte":[0.42,0.08,0.23,0.18],"isola":0.84,"largura":66,"obra":"Hans Simon Holtzbecker, Gottorfer Codex, 1649–1659","legenda":"Narcisos"}
   }
  }
 }

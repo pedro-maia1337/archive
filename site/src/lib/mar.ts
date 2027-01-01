@@ -3,15 +3,17 @@
  * <canvas data-mar="barco afogado navio">: a rolagem dissolve uma gravura na seguinte.
  * data-trilho: seletor do bloco cuja leitura comanda a dissolução. data-quieto: sem ondulação.
  * data-luz: sempre claro sobre escuro. data-largo: preenche a largura, com o centro da gravura no centro.
+ * data-movimento="chuva neve": o que se move na cena (movimento.ts). data-brilho="0.5 0.3 0.4": centro e raio da luz.
  * Imagens em /arte/bateau-ivre/, ou no caminho dado ("/arte/textos/autor/texto/topo"): R = tom, G = recorte.
  */
+import { balanco, claridade, nevoa, particulas, SOLTOS, type Brilho } from './movimento';
 import { BAYER } from './pontos';
 
 const P = 2;
 const DIA = 0xff1d2423, LUZ = 0xffacbec9; // ABGR de #23241D e #C9BEAC
 
 interface Quadro { tom: Float32Array; corte: Float32Array }
-interface Arte { cv: HTMLCanvasElement; nomes: string[]; trilho: Element | null; quadros: Quadro[]; W: number; H: number; chave: string }
+interface Arte { cv: HTMLCanvasElement; nomes: string[]; trilho: Element | null; quadros: Quadro[]; W: number; H: number; chave: string; quais: Set<string>; brilho?: Brilho; base?: Uint32Array }
 
 export function iniciarMar() {
   const raiz = document.documentElement;
@@ -19,10 +21,12 @@ export function iniciarMar() {
   const imagens = new Map<string, HTMLImageElement>();
   const artes: Arte[] = [...document.querySelectorAll<HTMLCanvasElement>('canvas[data-mar]')].map((cv) => ({
     cv, nomes: cv.dataset.mar!.split(' '), trilho: cv.dataset.trilho ? document.querySelector(cv.dataset.trilho) : null,
-    quadros: [], W: 0, H: 0, chave: '',
+    quadros: [], W: 0, H: 0, chave: '', quais: new Set(cv.dataset.movimento?.split(' ')),
+    brilho: cv.dataset.brilho ? (([x, y, r]) => ({ x, y, r }))(cv.dataset.brilho.split(' ').map(Number)) : undefined,
   }));
   if (!artes.length) return;
-  let t = 0;
+  // q: passo das partículas, 130 ms; t: passo da água, o dobro
+  let q = 0, t = 0;
 
   for (const nome of new Set(artes.flatMap((a) => a.nomes))) {
     const img = new Image();
@@ -62,24 +66,42 @@ export function iniciarMar() {
     const f = lido * (quadros.length - 1), k = Math.min(Math.max(0, quadros.length - 2), Math.floor(f));
     const mistura = quadros.length > 1 ? Math.min(1, Math.max(0, (f - k - 0.3) / 0.4)) : 0;
     const luz = raiz.dataset.modo === 'noite' || cv.dataset.luz !== undefined;
-    const onda = !parado.matches && cv.dataset.quieto === undefined;
-    const chave = [lido.toFixed(3), onda ? t : 0, luz].join();
-    if (chave === a.chave) return;
+    const vivo = !parado.matches, tem = (m: string) => vivo && a.quais.has(m);
+    const onda = tem('agua') || (vivo && !a.quais.size && cv.dataset.quieto === undefined);
+    const estrelas = tem('estrelas'), nevoeiro = tem('nevoa'), hastes = tem('balanco'), brilho = tem('luz') ? a.brilho : undefined;
+    const soltas = SOLTOS.some(tem);
+    const chave = [lido.toFixed(3), onda || estrelas || nevoeiro || hastes || brilho ? t : 0, luz].join();
+    if (chave === a.chave && !soltas) return;
+    const c = cv.getContext('2d')!, im = c.createImageData(W, H), d = new Uint32Array(im.data.buffer), cor = luz ? LUZ : DIA;
+    const placa = cv.dataset.largo !== undefined;
+    const mostrar = () => {
+      if (soltas) particulas(a.quais, d, W, H, q, cor, luz, placa ? undefined : quadros[k].corte);
+      c.putImageData(im, 0, 0);
+    };
+    // a gravura só é refeita quando ela mesma muda; as partículas passam por cima
+    if (chave === a.chave && a.base) { d.set(a.base); mostrar(); return; }
     a.chave = chave;
 
-    const A = quadros[k], B = quadros[k + 1] ?? A, c = cv.getContext('2d')!;
-    const im = c.createImageData(W, H), d = new Uint32Array(im.data.buffer), cor = luz ? LUZ : DIA, denso = 0.1 - 0.14 * lido;
+    const A = quadros[k], B = quadros[k + 1] ?? A, denso = 0.1 - 0.14 * lido;
     for (let y = 0; y < H; y++) {
-      const fundo = Math.max(0, y / H - 0.45), dx = onda ? Math.round(Math.sin(y / 11 + t * 0.5) * fundo * 3.2) : 0;
+      const fundo = Math.max(0, y / H - 0.45), dx = (onda ? Math.round(Math.sin(y / 11 + t * 0.5) * fundo * 3.2) : 0) + (hastes ? balanco(y, H, t) : 0);
       for (let x = 0; x < W; x++) {
         const i = y * W + x, j = y * W + Math.min(W - 1, Math.max(0, x + dx));
-        const q = BAYER[((y + 3) & 7) * 8 + ((x + 5) & 7)] < mistura ? B : A, lim = BAYER[(y & 7) * 8 + (x & 7)];
-        const g = Math.min(1, Math.max(0, (q.tom[j] - 0.5) * 1.25 + 0.5 + denso)), m = q.corte[i];
+        const f0 = BAYER[((y + 3) & 7) * 8 + ((x + 5) & 7)] < mistura ? B : A, lim = BAYER[(y & 7) * 8 + (x & 7)];
+        // `onda` lê o recorte no lugar e as hastes o levam junto
+        let g = (f0.tom[j] - 0.5) * 1.25 + 0.5 + denso;
+        const m = f0.corte[hastes ? j : i];
+        if (nevoeiro) g += nevoa(x, y, H, t);
+        if (brilho) g += claridade(brilho, x, y, W, H, t);
+        // cada ponto claro do céu apaga na sua vez
+        if (estrelas && y < H * 0.62 && g > 0.55 && (x * 31 + y * 17 + t) % 29 < 5) g = 0.08;
+        g = Math.min(1, Math.max(0, g));
         // dia: só a tinta é desenhada, o papel aparece; noite: só a luz
         if (luz ? g * 0.9 * m > lim : (1 - g) * m > lim) d[i] = cor;
       }
     }
-    c.putImageData(im, 0, 0);
+    if (soltas) a.base = d.slice();
+    mostrar();
   };
 
   const todas = () => artes.forEach(pintar);
@@ -90,5 +112,5 @@ export function iniciarMar() {
   let pedido = 0;
   addEventListener('scroll', () => { pedido ||= requestAnimationFrame(() => { pedido = 0; todas(); }); }, { passive: true });
   addEventListener('modo', () => requestAnimationFrame(todas));
-  setInterval(() => { if (!parado.matches && !document.hidden) { t++; todas(); } }, 260);
+  setInterval(() => { if (!parado.matches && !document.hidden) { q++; t = q >> 1; todas(); } }, 130);
 }

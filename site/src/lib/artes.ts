@@ -1,9 +1,12 @@
 /** Artes próprias de cada texto: medidas e origens escritas por arte/gerar.mjs a partir de arte/receitas.json. */
 import dados from './artes.json';
+import type { Movimento } from './movimento';
 
-export interface Figura { alt: string; w: number; h: number; alcance: number[] }
+/** O que se move na gravura e, para a luz, o centro e o raio dela. */
+interface Viva { movimento?: Movimento[]; brilho?: number[] }
+export interface Figura extends Viva { alt: string; w: number; h: number; alcance: number[] }
 export interface ArteDoTexto {
-  topo: { alt: string; agua?: boolean };
+  topo: { alt: string; agua?: boolean } & Viva;
   lateral: Figura;
   segunda?: Figura;
   terceira?: Figura;
@@ -17,3 +20,9 @@ export const pastaDaArte = (id: string) => `/arte/textos/${id}`;
 /** Alcance do desenho, faixa a faixa, no formato que os degraus leem. */
 export const contornoDe = ({ alcance }: Figura) =>
   alcance.map((l, i) => `${((i + 1) / alcance.length).toFixed(3)}:${l}`).join(' ');
+
+/** Atributos que o canvas lê em mar.ts. Sem movimento na receita, a gravura fica parada. */
+export const vivaDe = ({ movimento, brilho, agua }: Viva & { agua?: boolean }) => {
+  const quais = [...(agua ? ['agua'] : []), ...(movimento ?? [])];
+  return { 'data-quieto': quais.length ? undefined : '', 'data-movimento': quais.join(' ') || undefined, 'data-brilho': brilho?.join(' ') };
+};

@@ -437,6 +437,70 @@
    ]
   }
  },
+ "augusto-dos-anjos/o-morcego": {
+  "topo": {
+   "alt": "Um morcego de asas abertas.",
+   "movimento": [
+    "morcegos"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Morcego em voo"
+    ],
+    "obra": "August Specht, em Brehms Tierleben, ed. de 1927",
+    "link": "https://commons.wikimedia.org/wiki/File:Mausohr-painting.jpg"
+   },
+   {
+    "legendas": [
+     "Morcego-orelhudo"
+    ],
+    "obra": "Oscar Schmidt, em Brehms Tierleben, ed. de 1927",
+    "link": "https://commons.wikimedia.org/wiki/File:Ohrenfledermaus-drawing.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um morcego dorme pendurado numa viga e outro voa de asas abertas.",
+   "w": 300,
+   "h": 320,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.81
+   ]
+  },
+  "ornamento": {
+   "w": 98,
+   "h": 28
+  }
+ },
  "augusto-dos-anjos/versos-intimos": {
   "topo": {
    "alt": "Túmulos entre troncos de ciprestes."
@@ -496,6 +560,106 @@
   "ornamento": {
    "w": 60,
    "h": 47
+  }
+ },
+ "castro-alves/o-gondoleiro-do-amor": {
+  "topo": {
+   "alt": "Gôndolas e navios diante da Dogana, em Veneza.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A Dogana de Veneza"
+    ],
+    "obra": "Gravura veneziana, antes de 1756",
+    "link": "https://commons.wikimedia.org/wiki/File:Veduta_della_Dogana_and_Santa_Maria_della_Salute_in_Venice_(Venice_pre-1756_copperplate_veduta_engraving%2C_Polona_G.42372).jpg"
+   },
+   {
+    "legendas": [
+     "Gôndola de um embaixador"
+    ],
+    "obra": "Luca Carlevarijs, 1720–1730",
+    "link": "https://commons.wikimedia.org/wiki/File:The_highly_ornamented_first_gondola_of_Ambassador_Giovanni_Battista_Colloreado_entering_Venice_MET_DP853775.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Gôndolas na água, sob as cúpulas da Salute.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 350,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.9
+   ]
+  },
+  "segunda": {
+   "alt": "Uma gôndola enfeitada entra em Veneza, com dois remadores.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 165,
+   "alcance": [
+    0.96,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.94,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.81,
+    0.7
+   ]
   }
  },
  "cesario-verde/de-tarde": {
@@ -762,6 +926,68 @@
    "h": 55
   }
  },
+ "dante-alighieri/francesca-da-rimini": {
+  "topo": {
+   "alt": "Almas arrastadas em bando pelo vento.",
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "O vendaval dos amantes",
+     "Paolo e Francesca"
+    ],
+    "obra": "Gustave Doré, Inferno, 1857–1861",
+    "link": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Dante_Alighieri_-_Inferno_-_Plate_16_(Canto_V_-_Francesca_di_Rimini_II).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Paolo se inclina sobre Francesca, que deixa cair o livro.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "w": 300,
+   "h": 395,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
+   ]
+  }
+ },
  "dante-alighieri/inferno-canto-i": {
   "topo": {
    "alt": "Dante entre rochas, diante da onça."
@@ -940,6 +1166,107 @@
     0.9,
     0.9,
     0.87
+   ]
+  }
+ },
+ "edgar-allan-poe/annabel-lee": {
+  "topo": {
+   "alt": "O mar sob a lua, com barcos perto da costa.",
+   "agua": true,
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Luar na costa"
+    ],
+    "obra": "Água-forte, 1875–1904, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Maangezicht_op_de_Noorse_kust%2C_met_een_gehucht_en_houten_landingshoofd%2C_RP-P-1904-1421.jpg"
+   },
+   {
+    "legendas": [
+     "Annabel Lee"
+    ],
+    "obra": "Édouard Manet, desenho para o poema de Poe, Statens Museum for Kunst",
+    "link": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet%2C_Annabel_Lee_Kvinde_liggende_p%C3%A5_stranden%2C_%2C_KKS10280%2C_Statens_Museum_for_Kunst.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma mulher deitada na areia, diante do mar.",
+   "w": 300,
+   "h": 290,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
+   ]
+  },
+  "segunda": {
+   "alt": "A lua entre nuvens, sobre a água e os barcos.",
+   "movimento": [
+    "agua",
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 340,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.95,
+    0.81
    ]
   }
  },
@@ -1208,6 +1535,69 @@
    "h": 62
   }
  },
+ "francisca-julia/inverno": {
+  "topo": {
+   "alt": "Árvores nuas num campo coberto de neve.",
+   "movimento": [
+    "neve"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Paisagem de inverno"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n249"
+   },
+   {
+    "legendas": [
+     "Inverno"
+    ],
+    "obra": "Cromolitografia americana, c. 1880, Library of Congress",
+    "link": "https://commons.wikimedia.org/wiki/File:Winter_scene_with_frozen_waterwheel%2C_a_man_with_horse_team_and_load_of_logs%2C_and_a_church_in_the_distance%2C_under_a_full_moon_LCCN2015651616.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma árvore sem folhas, de galhos levantados, junto de um moinho gelado.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 300,
+   "h": 300,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  }
+ },
  "francisca-julia/musa-impassivel": {
   "topo": {
    "alt": "Nuvens altas sob os raios do sol."
@@ -1267,6 +1657,62 @@
   "ornamento": {
    "w": 68,
    "h": 56
+  }
+ },
+ "francois-villon/ballade-des-pendus": {
+  "topo": {
+   "alt": "Enforcados numa árvore, entre soldados.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "La Pendaison"
+    ],
+    "obra": "Jacques Callot, Les Misères et les malheurs de la guerre, 1633",
+    "link": "https://commons.wikimedia.org/wiki/File:Les_mis%C3%A8res_et_les_malheurs_de_la_guerre_-_11_-_La_pendaison.png"
+   }
+  ],
+  "lateral": {
+   "alt": "Muitos homens pendem dos galhos de uma árvore.",
+   "movimento": [
+    "aves"
+   ],
+   "w": 300,
+   "h": 265,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.76
+   ]
   }
  },
  "franz-kafka/die-verwandlung": {
@@ -1429,6 +1875,74 @@
    "h": 39
   }
  },
+ "giacomo-leopardi/alla-luna": {
+  "topo": {
+   "alt": "Um lago entre árvores, à luz da lua.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Paisagem com lago ao luar"
+    ],
+    "obra": "Água-forte, 1886, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Landschap_met_meer_bij_maanlicht%2C_RP-P-1949-76.jpg"
+   },
+   {
+    "legendas": [
+     "Pescadores ao luar"
+    ],
+    "obra": "Aegidius Sadeler II, a partir de Roelandt Savery, National Gallery of Art",
+    "link": "https://commons.wikimedia.org/wiki/File:Aegidius_Sadeler_II_after_Roelandt_Savery%2C_Landscape_with_Men_Fishing_by_Moonlight%2C_NGA_56857.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O luar atravessa as nuvens sobre pescadores e árvores velhas.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.4,
+    0.2,
+    0.5
+   ],
+   "w": 300,
+   "h": 420,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.89,
+    0.87
+   ]
+  }
+ },
  "goncalves-dias/cancao-do-exilio": {
   "topo": {
    "alt": "Palmeiras e mata à beira de um rio do Brasil.",
@@ -1489,6 +2003,311 @@
   "ornamento": {
    "w": 45,
    "h": 56
+  }
+ },
+ "guillaume-apollinaire/les-colchiques": {
+  "topo": {
+   "alt": "Vacas num prado, e uma camponesa de cesto na cabeça.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A terra dá ao homem os seus frutos"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n104"
+   },
+   {
+    "legendas": [
+     "Cólquico"
+    ],
+    "obra": "Köhler’s Medizinal-Pflanzen, Gera, 1887–1897",
+    "link": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler's_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_25)_BHL303612.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O cólquico com flores, folhas e bulbo.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.6,
+    0.61,
+    0.8,
+    0.96,
+    0.99,
+    1,
+    0.98,
+    0.88,
+    0.92,
+    0.91,
+    0.9,
+    0.9,
+    0.88,
+    0.9,
+    0.9,
+    0.89,
+    0.89,
+    0.94,
+    0.94,
+    0.94,
+    0.92,
+    0.91,
+    0.87,
+    0.89,
+    0.89,
+    0.88,
+    0.85,
+    0.79,
+    0.99
+   ]
+  },
+  "ornamento": {
+   "w": 72,
+   "h": 59
+  }
+ },
+ "gustavo-adolfo-becquer/volveran-las-obscuras-golondrinas": {
+  "topo": {
+   "alt": "Árvores cheias de folhas no verão.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Paisagem de verão"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n236"
+   },
+   {
+    "legendas": [
+     "Andorinhas"
+    ],
+    "obra": "François-Nicolas Martinet, Histoire des oiseaux, Paris, c. 1790",
+    "link": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois-Nicolas_Martinet_-_Histoire_des_oiseaux_-_IV_-_Hirondelles_de_chemin%C3%A9es_et_du_Cap.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Duas andorinhas pousadas num tronco.",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.85,
+    0.89,
+    0.86,
+    0.84,
+    0.84,
+    0.81,
+    0.75,
+    0.71,
+    0.89,
+    0.68,
+    0.68,
+    0.9,
+    0.9,
+    0.88,
+    0.85,
+    0.82,
+    0.8,
+    0.8,
+    0.86,
+    0.86,
+    0.86,
+    0.86,
+    0.85,
+    0.85,
+    0.84,
+    0.84,
+    0.83,
+    0.83,
+    0.83
+   ]
+  },
+  "ornamento": {
+   "w": 93,
+   "h": 56
+  }
+ },
+ "heinrich-heine/die-lore-ley": {
+  "topo": {
+   "alt": "O rochedo da Loreley e um barco no Reno, à noite.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A Loreley"
+    ],
+    "obra": "Friedrich Foltz, 1865",
+    "link": "https://commons.wikimedia.org/wiki/File:Loreley_Friedrich_Foltz.jpg"
+   },
+   {
+    "legendas": [
+     "Loreley"
+    ],
+    "obra": "Wolfram, em Jivopisnoe obozrenie, São Petersburgo, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_1892%2C_%E2%84%96_01-12_Page_090.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Loreley de cabelos soltos, com a lira e um diadema que brilha.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.47,
+    0.17,
+    0.32
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A lua sobre o Reno e o rochedo.",
+   "movimento": [
+    "agua",
+    "luz"
+   ],
+   "brilho": [
+    0.47,
+    0.09,
+    0.25
+   ],
+   "w": 300,
+   "h": 400,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.84
+   ]
+  }
+ },
+ "james-joyce/snow-was-general-all-over-ireland": {
+  "topo": {
+   "alt": "Um campo nevado, com uma igreja ao longe e a lua baixa.",
+   "movimento": [
+    "neve"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Inverno"
+    ],
+    "obra": "Cromolitografia americana, c. 1880, Library of Congress",
+    "link": "https://commons.wikimedia.org/wiki/File:Winter_scene_with_frozen_waterwheel%2C_a_man_with_horse_team_and_load_of_logs%2C_and_a_church_in_the_distance%2C_under_a_full_moon_LCCN2015651616.jpg"
+   },
+   {
+    "legendas": [
+     "Inverno no campo"
+    ],
+    "obra": "Gravura neerlandesa, 1869–1929, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:'s_Winters_buiten_(titel_op_object)%2C_RP-P-1904-2678.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Árvores altas e um canal entre margens nevadas.",
+   "movimento": [
+    "neve"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "johann-wolfgang-von-goethe/ein-gleiches": {
@@ -1655,6 +2474,115 @@
   "ornamento": {
    "w": 30,
    "h": 45
+  }
+ },
+ "john-keats/la-belle-dame-sans-merci": {
+  "topo": {
+   "alt": "O cavaleiro adormecido na mata, com a dama ao lado.",
+   "movimento": [
+    "nevoa"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "La Belle Dame sans Merci"
+    ],
+    "obra": "Henry Meynell Rheam, 1901",
+    "link": "https://commons.wikimedia.org/wiki/File:La_Belle_Dame_sans_Merci_-_Henry_Meynell_Rheam.jpg"
+   },
+   {
+    "legendas": [
+     "La Belle Dame sans Merci"
+    ],
+    "obra": "John William Waterhouse, 1893",
+    "link": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_La_Belle_Dame_sans_Merci_(1893).jpg"
+   },
+   {
+    "legendas": [
+     "La Belle Dame sans Merci"
+    ],
+    "obra": "Walter Crane, 1865",
+    "link": "https://commons.wikimedia.org/wiki/File:Walter_T._Crane_-_La_belle_Dame_Sans_Merci_(1865).jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A dama prende o cavaleiro com os cabelos, no meio da mata.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A dama a cavalo, e o cavaleiro a pé ao lado dela.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 300,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
   }
  },
  "liev-tolstoi/o-ceu-de-austerlitz": {
@@ -1939,6 +2867,67 @@
    "h": 42
   }
  },
+ "luis-de-camoes/o-adamastor": {
+  "topo": {
+   "alt": "Navios de velas rasgadas numa tempestade.",
+   "agua": true,
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Tempestade em Amsterdã, 1776"
+    ],
+    "obra": "Gravura neerlandesa, 1776, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Storm_op_het_IJ_aan_het_Blauwhoofd_van_Amsterdam%2C_1776_Gezicht_uit_het_Y_op_het_Blaauw_Hoofd_te_Amsterdam%2C_in_den_storm%2C_den_21.sten_novemb._1776_(titel_op_object)%2C_RP-P-OB-23.436.jpg"
+   },
+   {
+    "legendas": [
+     "Aparição do Adamastor"
+    ],
+    "obra": "Carlos Reis",
+    "link": "https://commons.wikimedia.org/wiki/File:Apari%C3%A7%C3%A3o_do_Adamastor.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "O gigante de cabelos crespos sai dos rochedos, sobre o mar.",
+   "w": 300,
+   "h": 200,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.94,
+    0.92,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.89,
+    0.89,
+    0.89,
+    0.87,
+    0.71
+   ]
+  }
+ },
  "machado-de-assis/olhos-de-ressaca": {
   "topo": {
    "alt": "Ondas altas que arrastam um barco.",
@@ -2166,6 +3155,224 @@
    "h": 20
   }
  },
+ "mary-shelley/a-dreary-night-of-november": {
+  "topo": {
+   "alt": "Uma casa velha sob nuvens escuras, à noite.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Paisagem ao luar"
+    ],
+    "obra": "Água-forte, 1825–1882, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Landschap_bij_maanlicht%2C_RP-P-BI-6402X.jpg"
+   },
+   {
+    "legendas": [
+     "Frontispício de Frankenstein"
+    ],
+    "obra": "Theodor von Holst, para Frankenstein, Londres, 1831",
+    "link": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A criatura desperta no chão do laboratório, e Frankenstein foge pela porta.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.34,
+    0.25,
+    0.42
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
+ "miguel-de-cervantes/los-molinos-de-viento": {
+  "topo": {
+   "alt": "Moinhos no campo, e o cavaleiro atirado pelo vento.",
+   "movimento": [
+    "areia"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A aventura dos moinhos",
+     "Depois da queda"
+    ],
+    "obra": "Gustave Doré, Don Quichotte, Paris, 1863",
+    "link": "https://commons.wikimedia.org/wiki/File:Adventure_with_the_Windmills.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "A asa do moinho ergue Dom Quixote e Rocinante no ar.",
+   "movimento": [
+    "vento"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Sancho diante de Dom Quixote e Rocinante caídos.",
+   "w": 300,
+   "h": 300,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  }
+ },
+ "mikhail-lermontov/a-vela": {
+  "topo": {
+   "alt": "Um barco de vela escura no mar agitado.",
+   "agua": true,
+   "movimento": [
+    "vento"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Mar agitado com barcos"
+    ],
+    "obra": "Jacob van Ruisdael, c. 1668",
+    "link": "https://commons.wikimedia.org/wiki/File:Jacob_Isaaksz._van_Ruisdael_013.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um barco sozinho, de vela inclinada, sob nuvens enormes.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  }
+ },
  "paul-verlaine/chanson-d-automne": {
   "topo": {
    "alt": "Galhos tortos e folhas de uma árvore velha."
@@ -2270,6 +3477,126 @@
    "h": 59
   }
  },
+ "percy-bysshe-shelley/ozymandias": {
+  "topo": {
+   "alt": "Duas estátuas enormes e gastas numa planície do Egito.",
+   "movimento": [
+    "areia"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Os colossos de Mêmnon, em Tebas"
+    ],
+    "obra": "David Roberts e Louis Haghe, Egypt and Nubia, Londres, 1846–1849",
+    "link": "https://commons.wikimedia.org/wiki/File:Statues_of_Memnon_at_Thebes%2C_during_the_inundation_-_David_Roberts%2C_R.A._LCCN2002718696.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Duas estátuas sentadas, sem rosto, contra o céu.",
+   "movimento": [
+    "areia"
+   ],
+   "w": 300,
+   "h": 365,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.92
+   ]
+  }
+ },
+ "raimundo-correia/as-pombas": {
+  "topo": {
+   "alt": "O sol nasce sobre montanhas e árvores.",
+   "movimento": [
+    "aves"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Nascer do sol no Righi"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n122"
+   },
+   {
+    "legendas": [
+     "Pomba-das-rochas"
+    ],
+    "obra": "William Yarrell, A History of British Birds, Londres, 1843",
+    "link": "https://commons.wikimedia.org/wiki/File:Rock_Dove_from_Yarrell_History_of_British_Birds_1843.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma pomba de asas abertas sobre a costa.",
+   "w": 300,
+   "h": 238,
+   "alcance": [
+    0.79,
+    0.79,
+    0.93,
+    0.84,
+    0.88,
+    0.91,
+    0.92,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.82,
+    0.86,
+    0.98,
+    0.99,
+    0.95,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.95,
+    0.96,
+    0.96,
+    0.95,
+    0.98,
+    0.89,
+    0.8,
+    0.71
+   ]
+  },
+  "ornamento": {
+   "w": 87,
+   "h": 55
+  }
+ },
  "rainer-maria-rilke/der-panther": {
   "topo": {
    "alt": "A pantera vai e volta atrás das barras."
@@ -2359,6 +3686,69 @@
   "ornamento": {
    "w": 60,
    "h": 47
+  }
+ },
+ "rainer-maria-rilke/herbst": {
+  "topo": {
+   "alt": "Galhos e troncos de uma floresta.",
+   "movimento": [
+    "folhas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Carvalhos de Fontainebleau"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop02tayl/page/n226"
+   },
+   {
+    "legendas": [
+     "A alameda de tílias"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop01tayl/page/n482"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma alameda de árvores altas, com o chão coberto de folhas.",
+   "movimento": [
+    "folhas"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "rainer-maria-rilke/herbsttag": {
@@ -2588,6 +3978,230 @@
    "h": 51
   }
  },
+ "walt-whitman/o-captain-my-captain": {
+  "topo": {
+   "alt": "Navios embandeirados saúdam na entrada do porto.",
+   "agua": true
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A frota em Cherbourg"
+    ],
+    "obra": "Illustrated Times, Londres, 1858, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Aankomst_van_Koningin_Victoria_in_Cherbourg%2C_1858_The_grand_salute_of_het_majesty%2C_by_the_entire_French_fleet%2C_on_het_entrance_to_Cherbourg_Harbour%2C_August_4%2C_1858_(titel_op_object)%2C_RP-P-2018-653.jpg"
+   },
+   {
+    "legendas": [
+     "O porto de Bordeaux"
+    ],
+    "obra": "Gravura francesa, 1844, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_haven_van_Bordeaux%2C_RP-P-2018-2945.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Um navio de três mastros, com todas as bandeiras.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 360,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.9
+   ]
+  },
+  "segunda": {
+   "alt": "Barcos ancorados diante das casas do cais.",
+   "movimento": [
+    "agua"
+   ],
+   "w": 300,
+   "h": 170,
+   "alcance": [
+    0.96,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.93,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.81,
+    0.7
+   ]
+  }
+ },
+ "walt-whitman/when-i-heard-the-learn-d-astronomer": {
+  "topo": {
+   "alt": "O céu estrelado sobre montanhas.",
+   "movimento": [
+    "estrelas"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "A contemplação dos céus",
+     "Mapa do céu"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n703"
+   }
+  ],
+  "lateral": {
+   "alt": "Um mapa redondo do céu, com as estrelas e as linhas das constelações.",
+   "movimento": [
+    "estrelas"
+   ],
+   "w": 300,
+   "h": 330,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.93,
+    0.81
+   ]
+  }
+ },
+ "william-blake/the-sick-rose": {
+  "topo": {
+   "alt": "Nuvens de tempestade numa noite de lua.",
+   "movimento": [
+    "chuva"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Smailholm Tower"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop01tayl/page/n399"
+   },
+   {
+    "legendas": [
+     "Rosa de Bordeaux"
+    ],
+    "obra": "Pierre-Joseph Redouté, Les Roses, Paris, 1817–1824",
+    "link": "https://commons.wikimedia.org/wiki/File:Rosa_centifolia_Burgundiaca.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Uma rosa aberta, com botões e folhas.",
+   "movimento": [
+    "petalas"
+   ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0,
+    0.59,
+    0.64,
+    0.63,
+    0.61,
+    0.58,
+    0.67,
+    0.69,
+    0.7,
+    0.62,
+    0.89,
+    0.75,
+    0.75,
+    0.68,
+    0.77,
+    0.81,
+    0.86,
+    0.88,
+    0.88,
+    0.59,
+    0.54,
+    0.56,
+    0.54,
+    0.48,
+    0.48,
+    0.5,
+    0.5,
+    0.51,
+    0
+   ]
+  },
+  "ornamento": {
+   "w": 69,
+   "h": 62
+  }
+ },
  "william-blake/the-tyger": {
   "topo": {
    "alt": "Troncos de uma floresta à noite."
@@ -2690,6 +4304,66 @@
   "ornamento": {
    "w": 53,
    "h": 56
+  }
+ },
+ "william-wordsworth/i-wandered-lonely-as-a-cloud": {
+  "topo": {
+   "alt": "Narcisos abertos, em fila.",
+   "movimento": [
+    "balanco"
+   ]
+  },
+  "origens": [
+   {
+    "legendas": [
+     "Narcisos"
+    ],
+    "obra": "Hans Simon Holtzbecker, Gottorfer Codex, 1649–1659",
+    "link": "https://commons.wikimedia.org/wiki/File:Holtzbecker%2C_Hans_Simon_-_Gottorfer_Codex_I_-_KKSgb2947_13_-_Narcissus_pseudonarcissus%3B_Narcissus_poeticus%3B_Narcissus_%C3%97incomparabilis.jpg"
+   }
+  ],
+  "lateral": {
+   "alt": "Narcisos de haste longa, uns mais altos que os outros.",
+   "movimento": [
+    "balanco"
+   ],
+   "w": 300,
+   "h": 330,
+   "alcance": [
+    0.85,
+    0.87,
+    0.88,
+    0.94,
+    0.94,
+    0.87,
+    0.87,
+    0.93,
+    0.93,
+    1,
+    1,
+    0.98,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.94,
+    0.93,
+    0.93,
+    0.92,
+    0.92,
+    0.91,
+    0.91,
+    0.9,
+    0.89
+   ]
+  },
+  "ornamento": {
+   "w": 53,
+   "h": 57
   }
  }
 }

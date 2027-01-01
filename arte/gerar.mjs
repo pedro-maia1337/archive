@@ -24,10 +24,10 @@ const AGENTE = { 'User-Agent': 'acervo-art-fetch/1.0' };
 fs.mkdirSync(ORIGINAIS, { recursive: true });
 
 /** "ia:livro/n123" é uma página do Internet Archive; "wc:Nome do arquivo.jpg", um arquivo do Wikimedia Commons. */
-const endereco = (fonte) => {
+const endereco = (fonte, largura) => {
   const [, tipo, resto] = fonte.match(/^(ia|wc):(.+)$/);
   if (tipo === 'ia') { const [livro, pagina] = resto.split('/'); return `https://archive.org/download/${livro}/page/${pagina}_w1600.jpg`; }
-  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(resto)}?width=1600`;
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(resto)}?width=${largura}`;
 };
 /** Origem de cada peça: a legenda e a obra de onde saiu, com o endereço da página ou do arquivo. */
 function origens(r) {
@@ -48,7 +48,8 @@ function original(fonte) {
   if (fs.existsSync(arquivo)) return arquivo;
   if (!baixando.has(fonte)) baixando.set(fonte, (async () => {
     for (let i = 0; i < 6; i++) {
-      const r = await fetch(endereco(fonte), { headers: AGENTE, signal: AbortSignal.timeout(45000) }).catch(() => null);
+      // o Commons recusa tamanho maior que o do arquivo: tenta os menores, que ele já tem prontos
+      const r = await fetch(endereco(fonte, [1600, 1280, 960][i % 3]), { headers: AGENTE, signal: AbortSignal.timeout(45000) }).catch(() => null);
       if (r?.ok) { fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); return arquivo; }
       await new Promise((ok) => setTimeout(ok, 1000 * (+(r?.headers.get('retry-after') ?? 0) || 3 * (i + 1))));
     }
@@ -125,7 +126,7 @@ const gravar = (arquivo, t, m, W, H) => {
 
 /** Cena da placa: ocupa a largura toda por espelhamento e se desfaz para cima. `largura` = pontos da cena antes de repetir. */
 async function topo(r, arquivo) {
-  const W = 1100, H = 150, L = r.largura ?? 550, a = await tons(r, L, H, 'cover', !r.sozinho);
+  const W = 1100, H = 150, L = r.largura ?? 550, a = await tons(r, L, H, 'cover', !r.sozinho && !r.isola);
   const t = new Float32Array(W * H), m = new Float32Array(W * H), solto = r.isola ? semPapel(a, r.isola) : null;
   const inicio = Math.floor((W - L) / 2), ceu = r.ceu ?? 0.45;
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
@@ -190,10 +191,11 @@ await Promise.all(ids.map(async (id) => {
   const r = receitas[id], pasta = path.join(SAIDA, id);
   fs.mkdirSync(pasta, { recursive: true });
   try {
-    const um = { topo: { alt: r.topo.alt, agua: r.topo.agua }, origens: origens(r) };
+    const viva = ({ movimento, brilho }) => ({ movimento, brilho });
+    const um = { topo: { alt: r.topo.alt, agua: r.topo.agua, ...viva(r.topo) }, origens: origens(r) };
     await topo(r.topo, path.join(pasta, 'topo.png'));
-    um.lateral = { alt: r.lateral.alt, ...(await lateral(r.lateral, path.join(pasta, 'lateral.png'))) };
-    for (const p of ['segunda', 'terceira']) if (r[p]) um[p] = { alt: r[p].alt, ...(await lateral({ livre: true, ...r[p] }, path.join(pasta, `${p}.png`))) };
+    um.lateral = { alt: r.lateral.alt, ...viva(r.lateral), ...(await lateral(r.lateral, path.join(pasta, 'lateral.png'))) };
+    for (const p of ['segunda', 'terceira']) if (r[p]) um[p] = { alt: r[p].alt, ...viva(r[p]), ...(await lateral({ livre: true, ...r[p] }, path.join(pasta, `${p}.png`))) };
     if (r.ornamento) um.ornamento = await ornamento(r.ornamento, path.join(pasta, 'ornamento.png'));
     saida[id] = um;
   } catch (e) { falhas++; console.error(id, e.message); }

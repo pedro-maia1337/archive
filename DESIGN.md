@@ -90,10 +90,10 @@ Nos títulos góticos, cada letra fica um pouco fora da linha e flutua devagar (
 2. Recortar e gravar em tons de cinza: canal vermelho para o tom, verde para o recorte.
 3. Desenhar no navegador com trama Bayer 8×8; **cada ponto mede 2px**. Não ampliar a imagem pronta, para os pontos ficarem nítidos.
 4. De dia, desenhar só a tinta, e o papel aparece. De noite e nas placas, desenhar só a luz.
-5. Movimento opcional e discreto: ondulação da água, estrelas que piscam, uma gravura que se dissolve na seguinte conforme a rolagem.
+5. Movimento opcional e discreto, tirado do que acontece na obra: água, estrelas, chuva, neve, folhas, vento, aves, luz que treme, ou uma gravura que se dissolve na seguinte conforme a rolagem.
 6. Registrar obra, autor, ano, página e link na ficha de arte, e escrever o texto alternativo.
 
-O código de referência está em `prototipos/telas/comum/pontos.js` e `prototipos/leitor/comum/mar.js`.
+O código de referência está em `prototipos/telas/comum/pontos.js` e `prototipos/leitor/comum/mar.js`. Os movimentos do leitor estão em `site/src/lib/movimento.ts` e a lista deles, em `arte/README.md`.
 
 ## Telas
 

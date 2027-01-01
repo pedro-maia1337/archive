@@ -28,7 +28,7 @@ Aquellas que aprendieron nuestros nombres...
     Esas... ¡no volverán!
 
   Volverán las tupidas madreselvas
-De tu jardí­n las tapias á escalar,
+De tu jardín las tapias á escalar,
 Y otra vez á la tarde, aun más hermosas,
     Sus flores se abrirán;
 
