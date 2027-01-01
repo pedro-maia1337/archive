@@ -2,7 +2,7 @@
 
 Acervo online de poemas, trechos e citações. Cada texto é lido em uma página própria, com arte inspirada no que ele diz.
 
-**Fase atual:** design aprovado e estrutura inicial do site. As telas ainda não foram desenvolvidas.
+**Fase atual:** as sete telas estão desenvolvidas em `site/`. Falta ampliar o acervo e publicar.
 
 | Caminho | Conteúdo |
 |---|---|
