@@ -1,0 +1,164 @@
+/* Modo livro: mesa preta gasta, livro aberto e luz de velas. Igual de dia, de noite e em Só texto.
+   Portado de prototipos/leitor/comum/livro.css. As medidas do livro vêm de --em, calculado por lib/livro.ts. */
+html:has(.modo-livro) { background: #0b0b0a; color-scheme: dark; }
+.com-livro:has(.modo-livro), .com-livro body:has(.modo-livro) { height: 100%; overflow: hidden; }
+body:has(.modo-livro) { background: #0b0b0a; }
+
+.modo-livro { color: #23241d; font-family: var(--font-leitura); line-height: normal; }
+.com-livro .modo-livro { position: fixed; inset: 0; overflow: hidden; touch-action: pan-y; }
+.modo-livro :focus-visible { outline: 2px solid #f2c879; outline-offset: 2px; }
+.modo-livro :is(.pagina, .pe) :focus-visible { outline-color: #4a1c2a; }
+
+/* a mesma barra do leitor, em negativo */
+.modo-livro .topo { position: absolute; inset: 0 0 auto; z-index: 6; display: grid; grid-template-columns: 1fr minmax(0, auto) 1fr; align-items: center; gap: 0 16px; height: 48px; padding: 0 15px; background: #0b0b0a; border-bottom: 1px solid #8a7f68; color: #ead9b8; font-size: 17px; }
+.modo-livro .topo h1 { overflow: hidden; font: 800 17px/1.5 var(--font-marca); text-overflow: ellipsis; white-space: nowrap; }
+.modo-livro .topo :is(a, button) { justify-self: start; padding: 3px 9px; color: inherit; text-decoration: none; white-space: nowrap; }
+.modo-livro .topo button { justify-self: end; }
+.modo-livro .topo :is(a, button):hover { background: #ead9b8; color: #0b0b0a; }
+
+/* livro antigo: capa de pano, folhas desiguais e o papel real das guardas do volume de 1871 */
+.com-livro .livro { position: absolute; left: 50%; top: var(--ly); width: var(--lw); height: var(--lh); transform: translateX(-50%); z-index: 1; font-size: var(--em); perspective: 2600px; }
+/* antes de o script medir a tela, nada do livro aparece */
+.com-livro:not(.livro-pronto) .livro, .com-livro .manuscrito { display: none; }
+
+/* miolo: folhas soltas, tortas e de tons diferentes; cada lado recua sob as páginas conforme a leitura */
+.livro .miolo { position: absolute; top: -11px; bottom: -13px; width: calc(50% + var(--bl)); z-index: 0; }
+.livro .miolo.e { left: calc(var(--bl) * -1); transform: translateX(var(--pe)); background: url(/arte/livro/folhas-e.webp) center / 100% 100%; }
+.livro .miolo.d { right: calc(var(--bl) * -1); transform: translateX(calc(var(--pd) * -1)); background: url(/arte/livro/folhas-d.webp) center / 100% 100%; }
+.livro .miolo.d::before { content: ""; position: absolute; left: -12px; width: 24px; top: 8px; bottom: 10px; background: linear-gradient(90deg, #1a100900, #150c07 40% 60%, #1a100900); }
+
+/* página: contorno gasto, costura e sombra da lombada já vêm na imagem; nada passa sobre o texto */
+.livro .pagina { position: absolute; top: 0; bottom: 0; width: 50%; color: #17110d; overflow: hidden; }
+.livro .pagina.e { left: 0; background: url(/arte/livro/pagina-e.webp) center / 100% 100%; }
+.livro .pagina.d { right: 0; background: url(/arte/livro/pagina-d.webp) center / 100% 100%; }
+.livro .miolo-texto { position: absolute; inset: 3.1em 2.2em 2.8em 3em; }
+.livro .pagina.d .miolo-texto { left: 3.1em; right: 1.9em; }
+.livro .cabeco { position: absolute; top: 1.15em; left: 2.6em; right: 2.6em; display: flex; justify-content: space-between; gap: 1.5em; font: 400 max(.7em, 12px)/1 var(--font-leitura); letter-spacing: .1em; text-transform: uppercase; color: #2f1f14; }
+.livro .cabeco b { font-weight: 400; }
+.livro .cabeco span { overflow: hidden; margin-block: -.3em; padding-block: .3em; text-overflow: ellipsis; white-space: nowrap; }
+
+/* texto: o tamanho acompanha o A−/A+ escolhido no leitor */
+.livro .estrofe { margin: 0 0 1.35em; font-size: calc(1em * var(--escala)); line-height: 1.48; }
+.livro .miolo-texto > .estrofe:last-child { margin-bottom: 0; }
+.livro .verso { display: block; padding-left: calc(1.6em + var(--recuo, 0) * .5em); text-indent: -1.6em; overflow-wrap: anywhere; }
+/* os versos ao lado da capitular não podem recuar por baixo dela */
+.livro .estrofe.cap { display: flow-root; }
+.livro .estrofe.cap .verso:first-child, .livro .estrofe.cap:not(.cap-so) .verso:nth-child(2) { padding-left: 0; text-indent: 0; }
+.livro .estrofe.cap .verso:first-child::first-letter { float: left; margin-bottom: -.06em; padding: .08em .1em 0 0; font: 400 4.5em/.6 var(--font-titulo); color: #2f1f14; }
+.livro .estrofe.cap:lang(ru) .verso:first-child::first-letter { margin-bottom: 0; padding: .04em .08em 0 0; font-size: 3.5em; line-height: .76; }
+.livro .prosa { margin-bottom: 0; }
+.livro .prosa .verso { padding-left: 0; text-indent: 1.6em; }
+.livro :is(.prosa.cap, .prosa.segue) .verso { text-indent: 0; }
+
+/* filete duplo de tipografia em volta das pranchas e da folha de rosto */
+.livro .prancha { position: absolute; inset: -.55em -.5em .1em; margin: 0; display: flex; flex-direction: column; gap: .6em; }
+.livro .pagina.e .prancha { left: -1em; right: -.2em; }
+.livro .pagina.d .prancha { left: -.3em; right: -.8em; }
+.livro .prancha > div { flex: 1; min-height: 0; border: 1.5px solid #3a281a; padding: 4px; }
+.livro .prancha img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; border: 1px solid #3a281a; }
+.livro .em-pontos > div { display: grid; place-items: center; }
+.livro .em-pontos img { box-sizing: content-box; width: auto; height: auto; image-rendering: pixelated; }
+.livro figcaption { font: italic .8em/1.35 var(--font-leitura); }
+
+/* folha de rosto */
+.livro .rosto { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 1.6em 1.5em 6.4em 1.4em; }
+.livro .rosto::before, .livro .rosto::after { content: ""; position: absolute; inset: -.4em -.6em -.1em -.2em; border: 1.5px solid #3a281a; pointer-events: none; }
+.livro .rosto::after { margin: 5px; border-width: 1px; }
+.livro .rosto h2 { position: relative; margin: 0; font: 400 5.5em/.74 var(--font-titulo); letter-spacing: -.01em; text-align: right; color: #2f1f14; }
+.livro .rosto.simples h2 { line-height: .82; text-wrap: balance; }
+.livro .rosto h2.sem-gotica { font-size: 3.4em; line-height: 1.06; letter-spacing: 0; }
+.livro .aut { margin: 1.2em 0 2.2em; font-size: 1.02em; letter-spacing: .14em; text-align: right; text-transform: uppercase; }
+.livro .aut i { display: block; margin-top: .55em; font-style: normal; }
+.livro .dados { font-size: .9em; line-height: 1.4; }
+.livro .dados div { display: grid; grid-template-columns: 5em 1fr; gap: 1em; padding: .35em 0; border-top: 1px solid #3a281a; }
+.livro .dados div:last-child { border-bottom: 1px solid #3a281a; }
+.livro .polvo { position: absolute; left: -1.7em; bottom: -1.5em; width: 13em; z-index: 1; }
+.livro .cols { display: grid; grid-template-columns: 1fr 5.4em; gap: 1.3em; }
+.livro .nota { columns: 2; column-gap: 1.3em; font-size: .9em; line-height: 1.4; hyphens: manual; }
+.livro .nota p { text-indent: 1.2em; }
+.livro .nota p:first-child { text-indent: 0; }
+.livro .minis { display: flex; flex-direction: column; gap: .5em; }
+.livro .minis img { display: block; width: 5.4em; aspect-ratio: 3/2; image-rendering: pixelated; }
+.livro .pe-minis { display: flex; justify-content: flex-end; padding-top: 2.2em; }
+.livro .pe-minis .minis { flex-direction: row; }
+
+/* última página: origem do texto e da gravura */
+.livro .fonte-texto { margin-top: 2.4em; padding-top: .9em; border-top: 3px double #3a281a; font-size: .86em; line-height: 1.42; overflow-wrap: break-word; }
+.livro .fonte-texto h2 { margin-bottom: .5em; font-size: .9em; letter-spacing: .1em; text-transform: uppercase; color: #2f1f14; }
+.livro .fonte-texto p + p { margin-top: .6em; }
+.livro .fonte-texto a { color: #4a1c2a; white-space: nowrap; }
+.livro .miolo-texto > .fonte-texto:is(.ao-pe, :first-child) { position: absolute; inset: auto 0 .6em; margin: 0; }
+
+/* virar a página: impresso no pé da folha, como o cabeçalho */
+.livro .pe { position: absolute; left: 2.1em; right: 2.1em; bottom: .35em; height: 2.3em; z-index: 2; display: flex; justify-content: space-between; align-items: stretch; color: #2f1f14; transition: opacity .25s; }
+.livro .pe button { display: flex; align-items: center; gap: .7em; padding: 0 .5em; color: inherit; font: 400 max(.78em, 13px)/1 var(--font-leitura); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.livro .pe button:hover:not(:disabled) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .35em; }
+.livro .pe button:disabled { visibility: hidden; }
+.livro #prox svg { transform: scaleX(-1); }
+.livro .pe output { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.livro.virando .pe { opacity: 0; transition: none; }
+
+/* folha que vira: tiras projetadas em 3D */
+.livro .malha { position: absolute; top: 0; bottom: 0; left: 50%; width: 50%; z-index: 4; perspective: 2600px; perspective-origin: 0 50%; pointer-events: none; }
+.livro .face { position: absolute; top: 0; bottom: 0; left: 0; overflow: hidden; transform-origin: 0 50%; will-change: transform; }
+.livro .face > i { position: absolute; inset: 0 -3px; background: linear-gradient(90deg, #1f0d05, #1f0d0500); opacity: 0; }
+.livro .face > i.fim { transform: scaleX(-1); }
+.livro .sombra { position: absolute; top: 0; bottom: 0; left: 0; width: 130px; z-index: 3; transform-origin: 0 50%; pointer-events: none; opacity: 0; background: linear-gradient(90deg, #1a0a04aa, #1a0a0444 35%, #1a0a0400); }
+
+/* cenário em bits e luz sobre o papel */
+#fundo { position: absolute; left: 0; top: 0; width: 100%; height: 100%; image-rendering: pixelated; z-index: 0; }
+#luz { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+.modo-livro .vela { position: absolute; padding: 0; transform: translateX(-50%); -webkit-tap-highlight-color: transparent; }
+
+/* uma página por vez */
+.livro.so-uma .pagina { width: 100%; }
+.livro.so-uma .malha { left: 0; width: 100%; perspective-origin: 50% 50%; }
+.livro.so-uma .miolo.e, .livro.so-uma .miolo.d::before { display: none; }
+.livro.so-uma .miolo.d { width: calc(100% + var(--bl) - 8px); top: -7px; bottom: -8px; }
+.livro.so-uma .miolo-texto, .livro.so-uma .pagina.d .miolo-texto { inset: 2.7em 1.25em 3em 1.45em; }
+.livro.so-uma .cabeco { left: 1.45em; right: 1.25em; top: .95em; }
+.livro.so-uma .pe { left: .9em; right: .7em; bottom: .1em; height: 46px; }
+.livro.so-uma .pagina .prancha { inset: -.2em -.5em 0; }
+.livro.so-uma .rosto { padding: 1.7em 1.3em 2em; }
+.livro.so-uma .rosto::before, .livro.so-uma .rosto::after { inset: -.2em -.5em 0; }
+.livro.so-uma .polvo { display: none; }
+.livro.so-uma .rosto h2 { font-size: min(4.1em, 17vw); }
+.livro.so-uma .rosto h2.sem-gotica { font-size: 2.5em; }
+.livro.so-uma .rosto .aut { margin: .9em 0 1.4em; }
+.livro.so-uma .nota { columns: 1; font-size: 1em; }
+
+/* sem JavaScript: uma folha corrida, com o texto inteiro */
+html:not(.com-livro) .modo-livro :is(canvas, .vela, #todas, .pe, .miolo, .em-pontos) { display: none; }
+html:not(.com-livro) .topo { position: sticky; }
+html:not(.com-livro) .livro { max-width: 620px; margin: 24px auto; padding: 1.6em; background: #dfcf9f; color: #17110d; font-size: 18px; }
+html:not(.com-livro) :is(.prancha, .rosto) { position: relative; inset: auto; margin-bottom: 2em; }
+html:not(.com-livro) .rosto { padding-block: 3em 2em; }
+
+@media (max-width: 760px) {
+  .modo-livro .topo { grid-template-columns: 1fr 1fr; padding: 0 6px; }
+  /* some da vista, mas continua sendo o título da página */
+  .modo-livro .topo h1 { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+  .modo-livro .topo :is(a, button) { display: flex; align-items: center; min-height: 44px; }
+}
+/* telas baixas: a folha de rosto perde ornamentos antes de apertar o texto */
+@media (max-height: 800px) {
+  .livro .rosto { padding-bottom: 2em; }
+  .livro .polvo { display: none; }
+  .livro .rosto h2 { font-size: 5em; }
+}
+@media (max-height: 740px) {
+  .livro.so-uma .rosto h2 { font-size: 3.3em; }
+  .livro.so-uma .rosto .aut { margin: .6em 0 .9em; }
+  .livro.so-uma .nota { font-size: .88em; line-height: 1.32; }
+  .livro.so-uma .rosto .minis { display: none; }
+  .livro.so-uma .cols { grid-template-columns: 1fr; }
+}
+/* celular deitado: sobram umas oito linhas; a folha de rosto fica só com título, autor e ano */
+@media (max-height: 480px) {
+  .livro.so-uma .rosto { padding: 1em 1.2em; }
+  .livro.so-uma .rosto h2, .livro.so-uma .rosto h2.sem-gotica { font-size: 2.6em; }
+  .livro.so-uma .rosto .aut { margin: .7em 0 0; }
+  .livro.so-uma :is(.dados, .cols) { display: none; }
+  .livro.so-uma .fonte-texto { padding-top: .4em; font-size: .8em; line-height: 1.3; }
+  .livro.so-uma .fonte-texto h2 { margin-bottom: .2em; }
+}
