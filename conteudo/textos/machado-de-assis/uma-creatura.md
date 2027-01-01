@@ -9,7 +9,7 @@ extensao: integral
 temas: ["morte", "natureza", "tempo"]
 motivos: ["criatura que se devora", "montanhas", "mar", "chacal", "flor"]
 tom: "solene"
-fonte: "Poesias completas (Project Gutenberg, 61653)"
+fonte: "Poesias completas (Project Gutenberg, 61653); verso final separado, conforme a terza rima"
 link: "https://www.gutenberg.org/ebooks/61653.txt.utf-8"
 tradutor: ""
 conferido: true

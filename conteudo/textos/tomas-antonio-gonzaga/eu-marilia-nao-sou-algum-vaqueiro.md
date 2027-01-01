@@ -59,5 +59,6 @@ Teu lindo corpo balsamos vapora.
 Ah! não, não fez o Ceo, gentil Pastora,
 Para gloria de Amor igual Thesouro.
     Graças, Marilia bella,
+    Graças á minha Estrella!
 
 ## Tradução

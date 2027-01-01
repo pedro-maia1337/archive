@@ -21,7 +21,7 @@ Der Mensch ist ein Seil, geknüpft zwischen Thier und Übermensch,—ein Seil ü
 
 Ein gefährliches Hinüber, ein gefährliches Auf-dem-Wege, ein gefährliches Zurückblicken, ein gefährliches Schaudern und Stehenbleiben.
 
-Was gross ist am Menschen, das ist, dass er eine Brücke und kein Zweck ist: was geliebt werden kann am Menschen, das ist, dass er ein
+Was gross ist am Menschen, das ist, dass er eine Brücke und kein Zweck ist: was geliebt werden kann am Menschen, das ist, dass er ein *Übergang* und ein *Untergang* ist.
 
 ## Tradução
 

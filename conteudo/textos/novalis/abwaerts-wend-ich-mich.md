@@ -7,7 +7,7 @@ idioma: "de"
 tipo: trecho
 extensao: trecho
 temas: ["noite", "memória", "solidão"]
-motivos: ["gruta", "gotas de orvalho", "cinza", "vestes cinzentas", "névoa"]
+motivos: ["cripta", "gotas de orvalho", "cinza", "vestes cinzentas", "névoa"]
 tom: "melancólico"
 fonte: "Hymnen an die Nacht, hino 1 (Project Gutenberg, 43821)"
 link: "https://www.gutenberg.org/ebooks/43821.txt.utf-8"
@@ -21,4 +21,4 @@ Abwärts wend' ich mich zu der heiligen, unaussprechlichen, geheimnisvollen Nach
 
 ## Tradução
 
-Para baixo me volto, para a santa, inefável, misteriosa Noite. Longe jaz o mundo — afundado numa gruta profunda — deserto e solitário é seu lugar. Nas cordas do peito sopra funda melancolia. Em gotas de orvalho quero descer e misturar-me à cinza. — Distâncias da lembrança, desejos da juventude, sonhos da infância, breves alegrias e vãs esperanças de toda a longa vida vêm em vestes cinzentas, como névoas da tarde depois do pôr do sol. Em outros espaços a luz armou suas tendas alegres. Não voltaria ela nunca a seus filhos, que a esperam com a fé da inocência?
+Para baixo me volto, para a santa, inefável, misteriosa Noite. Longe jaz o mundo — afundado numa cripta profunda — deserto e solitário é seu lugar. Nas cordas do peito sopra funda melancolia. Em gotas de orvalho quero descer e misturar-me à cinza. — Distâncias da lembrança, desejos da juventude, sonhos da infância, breves alegrias e vãs esperanças de toda a longa vida vêm em vestes cinzentas, como névoas da tarde depois do pôr do sol. Em outros espaços a luz armou suas tendas alegres. Não voltaria ela nunca a seus filhos, que a esperam com a fé da inocência?

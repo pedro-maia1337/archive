@@ -9,7 +9,7 @@ extensao: trecho
 temas: ["liberdade", "mar", "dor"]
 motivos: ["tombadilho", "açoite", "correntes", "orquestra", "serpente"]
 tom: "indignado"
-fonte: "Os Escravos, \"O Navio Negreiro\", parte IV (Wikisource)"
+fonte: "Os Escravos, \"O Navio Negreiro\", parte IV (Wikisource); omitida a linha pontilhada após \"E chora e dança ali!\""
 link: "https://pt.wikisource.org/w/index.php?title=O_Navio_Negreiro&oldid=322199"
 tradutor: ""
 conferido: true

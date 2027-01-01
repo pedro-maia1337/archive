@@ -26,7 +26,7 @@ Memoria desta vida se consente,
 Não te esqueças de aquelle amor ardente,
 Que ja nos olhos meus tão puro viste.
   E se vires que póde merecer-te
-Alg[~u]a cousa a dor que me ficou
+Algũa cousa a dor que me ficou
 Da mágoa, sem remedio, de perder-te;
   Roga a Deos que teus annos encurtou,
 Que tão cedo de cá me leve a ver-te,

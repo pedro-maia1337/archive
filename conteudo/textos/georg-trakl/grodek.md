@@ -40,7 +40,7 @@ Die ungebornen Enkel.
 À tarde ressoam os bosques de outono
 De armas mortais, as planícies douradas
 E os lagos azuis, sobre os quais o sol
-Mais sombrio rola; a noite envolve
+Sombrio rola; a noite envolve
 Guerreiros moribundos, a queixa selvagem
 De suas bocas despedaçadas.
 Mas quietas se juntam no fundo do salgueiral

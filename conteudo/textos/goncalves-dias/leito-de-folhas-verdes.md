@@ -9,7 +9,7 @@ extensao: integral
 temas: ["amor", "natureza", "noite", "espera"]
 motivos: ["mangueira", "folhas", "lua", "flor do tamarindo", "brisa"]
 tom: "sensual"
-fonte: "Ultimos cantos, 1851 (Wikisource, pt); corrigido \"respira-sc\", erro de digitalização"
+fonte: "Ultimos cantos, 1851 (Wikisource, pt); corrigidos \"respira-sc\" e o ponto após \"zeloza\", erros de digitalização"
 link: "https://pt.wikisource.org/w/index.php?title=Leito_de_Folhas_Verdes&oldid=526131"
 tradutor: ""
 conferido: true
@@ -23,7 +23,7 @@ Da noite a viração movendo as folhas,
 Já nos cimos do bosque rumoreja.
 
 Eu sob a copa da mangueira altiva
-Nosso leito gentil cobri zeloza.
+Nosso leito gentil cobri zeloza
 Com mimoso tapiz de folhas brandas,
 Onde o frouxo luar brinca entre flôres.
 

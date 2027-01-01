@@ -33,7 +33,7 @@ Olas de plata y azul;
   Y ve el capitán pirata,
 Cantando alegre en la popa,
 Asia a un lado, al otro Europa,
-Y allá a su frente Stambul
+Y allá a su frente Stambul.
 
 ## Tradução
 

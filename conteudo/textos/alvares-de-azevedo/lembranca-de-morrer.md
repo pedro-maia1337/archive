@@ -1,15 +1,15 @@
 ---
 titulo: "Lembrança de morrer"
 autor: "Álvares de Azevedo"
-obra: "Obras de Manoel Antonio Alvares de Azevedo"
-ano: 1862
+obra: "Lira dos vinte anos"
+ano: 1853
 idioma: "pt"
 tipo: poema
 extensao: integral
 temas: ["morte", "amor", "saudade"]
 motivos: ["lágrima", "flor do vale", "deserto", "cruz", "floresta"]
 tom: "melancólico"
-fonte: "Obras de Manoel Antonio Alvares de Azevedo, tomo I, 1862, grafia atualizada pelo Wikisource (pt); sem a epígrafe de Shelley"
+fonte: "Lira dos vinte anos (Wikisource, pt), edição não indicada, grafia atualizada; sem a epígrafe de Shelley"
 link: "https://pt.wikisource.org/w/index.php?title=Lembran%C3%A7a_de_morrer&oldid=564565"
 tradutor: ""
 conferido: true

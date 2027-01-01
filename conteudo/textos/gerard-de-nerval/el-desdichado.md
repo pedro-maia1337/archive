@@ -19,12 +19,12 @@ conferido: true
 
 Je suis le ténébreux, — le veuf, — l’inconsolé,
 Le prince d’Aquitaine à la tour abolie :
-Ma seule étoile est morte, — et mon luth constellé
-Porte le Soleil noir de la Mélancolie.
+Ma seule *étoile* est morte, — et mon luth constellé
+Porte le *Soleil noir* de la *Mélancolie*.
 
 Dans la nuit du tombeau, toi qui m’as consolé,
 Rends-moi le Pausilippe et la mer d’Italie,
-La fleur qui plaisait tant à mon cœur désolé,
+La *fleur* qui plaisait tant à mon cœur désolé,
 Et la treille où le pampre à la rose s’allie.
 
 Suis-je Amour ou Phébus ?… Lusignan ou Biron ?

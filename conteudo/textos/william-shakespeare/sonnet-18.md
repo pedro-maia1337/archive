@@ -47,4 +47,4 @@ Nem perder a posse da beleza que é tua;
 Nem a Morte se gabará de que vagas em sua sombra,
 Quando em versos eternos cresceres com o tempo;
 Enquanto homens respirarem, ou olhos puderem ver,
-Enquanto isto viver, e isto te dá vida.
+Tanto tempo isto vive, e isto te dá vida.

@@ -17,7 +17,7 @@ conferido: true
 
 ## Original
 
-Vieil océan, aux vagues de cristal, tu ressembles proportionnellement à ces marques azurées que l'on voit sur le dos meurtri des mousses; tu es un immense bleu, appliqué sur le corps de la terre: j'aime cette comparaison. Ainsi, à ton premier aspect, un souffle prolongé de tristesse, qu'on croirait être le murmure de ta brise suave, passe, en laissant des ineffaçables traces, sur l'âme profondément ébranlée, et tu rappelles au souvenir de tes amants, sans qu'on s'en rende toujours compte, les rudes commencements de l'homme, où il fait connaissance avec
+Vieil océan, aux vagues de cristal, tu ressembles proportionnellement à ces marques azurées que l'on voit sur le dos meurtri des mousses; tu es un immense bleu, appliqué sur le corps de la terre: j'aime cette comparaison. Ainsi, à ton premier aspect, un souffle prolongé de tristesse, qu'on croirait être le murmure de ta brise suave, passe, en laissant des ineffaçables traces, sur l'âme profondément ébranlée, et tu rappelles au souvenir de tes amants, sans qu'on s'en rende toujours compte, les rudes commencements de l'homme, où il fait connaissance avec la douleur, qui ne le quitte plus. Je te salue, vieil océan!
 
 ## Tradução
 

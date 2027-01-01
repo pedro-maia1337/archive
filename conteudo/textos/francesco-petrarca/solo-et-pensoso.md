@@ -47,7 +47,7 @@ do claro perceber das gentes,
 porque nos atos de alegria apagados
 por fora se lê como por dentro eu ardo:
 
-tanto que creio já que montes e praias
+tanto que creio já que montes e encostas
 e rios e selvas saibam de que têmpera
 é a minha vida, que está oculta aos outros.
 

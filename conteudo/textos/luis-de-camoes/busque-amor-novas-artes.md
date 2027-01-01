@@ -28,7 +28,7 @@ Andando em bravo mar, perdido o lenho.
   Mas com quanto não póde haver desgôsto
 Onde esperança falta, lá me esconde
 Amor hum mal, que mata e não se vê.
-  Que dias ha que na alma me t[~e]e posto
+  Que dias ha que na alma me tẽe posto
 Hum não sei que, que nasce não sei onde;
 Vem não sei como; e doe não sei porque.
 

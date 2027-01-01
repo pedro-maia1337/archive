@@ -1,15 +1,15 @@
 ---
 titulo: "Pálida, à luz da lâmpada sombria"
 autor: "Álvares de Azevedo"
-obra: "Obras de Manoel Antonio Alvares de Azevedo"
-ano: 1862
+obra: "Lira dos vinte anos"
+ano: 1853
 idioma: "pt"
 tipo: poema
 extensao: integral
 temas: ["amor", "sonho", "noite"]
 motivos: ["lâmpada", "leito de flores", "lua", "espuma", "olhos negros"]
 tom: "enlevado"
-fonte: "Obras de Manoel Antonio Alvares de Azevedo, tomo I, 1862, grafia atualizada pelo Wikisource (pt); corrigido \"das água\", erro evidente da transcrição"
+fonte: "Lira dos vinte anos (Wikisource, pt), edição não indicada, grafia atualizada; corrigidos \"das água\" e \"Pálida, a luz\", erros evidentes da transcrição"
 link: "https://pt.wikisource.org/w/index.php?title=P%C3%A1lida,_a_luz_da_l%C3%A2mpada_sombria&oldid=309449"
 tradutor: ""
 conferido: true
@@ -17,7 +17,7 @@ conferido: true
 
 ## Original
 
-Pálida, a luz da lâmpada sombria,
+Pálida, à luz da lâmpada sombria,
 Sobre o leito de flores reclinada,
 Como a lua por noite embalsamada,
 Entre as nuvens do amor ela dormia!
