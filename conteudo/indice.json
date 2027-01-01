@@ -1,0 +1,745 @@
+[
+  {
+    "arquivo": "textos/alberto-caeiro/o-tejo-e-mais-belo.md",
+    "titulo": "O Tejo é mais bello que o rio que corre pela minha aldeia",
+    "autor": "Alberto Caeiro",
+    "ano": null,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "natureza",
+      "viagem",
+      "infância"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/aleksandr-puchkin/eu-amei-a-senhora.md",
+    "titulo": "Я вас любил: любовь ещё, быть может…",
+    "autor": "Aleksandr Púchkin",
+    "ano": 1829,
+    "idioma": "ru",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "saudade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/alphonsus-de-guimaraens/ismalia.md",
+    "titulo": "Ysmalia",
+    "autor": "Alphonsus de Guimaraens",
+    "ano": 1923,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "morte",
+      "sonho",
+      "mar",
+      "noite"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/alvares-de-azevedo/se-eu-morresse-amanha.md",
+    "titulo": "Se eu morresse amanhã",
+    "autor": "Álvares de Azevedo",
+    "ano": 1862,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "morte",
+      "saudade"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/alvaro-de-campos/tabacaria.md",
+    "titulo": "Tabacaria",
+    "autor": "Álvaro de Campos",
+    "ano": 1928,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "solidão",
+      "cidade",
+      "sonho",
+      "tempo"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/anton-tchekhov/o-mar-em-oreanda.md",
+    "titulo": "O mar em Oreanda",
+    "autor": "Anton Tchekhov",
+    "ano": 1899,
+    "idioma": "ru",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "mar",
+      "tempo",
+      "morte",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/arthur-rimbaud/le-bateau-ivre.md",
+    "titulo": "Le Bateau ivre",
+    "autor": "Arthur Rimbaud",
+    "ano": 1871,
+    "idioma": "fr",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "mar",
+      "viagem",
+      "liberdade",
+      "delírio",
+      "infância"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/arthur-rimbaud/sensation.md",
+    "titulo": "Sensation",
+    "autor": "Arthur Rimbaud",
+    "ano": 1870,
+    "idioma": "fr",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "natureza",
+      "liberdade",
+      "viagem"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/augusto-dos-anjos/o-morcego.md",
+    "titulo": "O Morcêgo",
+    "autor": "Augusto dos Anjos",
+    "ano": 1912,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "noite",
+      "solidão"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/augusto-dos-anjos/versos-intimos.md",
+    "titulo": "Versos íntimos",
+    "autor": "Augusto dos Anjos",
+    "ano": 1901,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "solidão",
+      "ingratidão",
+      "desilusão"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/carlos-drummond-de-andrade/poema-de-sete-faces.md",
+    "titulo": "Poema de sete faces",
+    "autor": "Carlos Drummond de Andrade",
+    "ano": 1930,
+    "idioma": "pt",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "identidade",
+      "solidão"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/castro-alves/o-gondoleiro-do-amor.md",
+    "titulo": "O Gondoleiro do Amor",
+    "autor": "Castro Alves",
+    "ano": 1867,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "mar",
+      "noite"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/cesario-verde/de-tarde.md",
+    "titulo": "De tarde",
+    "autor": "Cesário Verde",
+    "ano": null,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/charles-baudelaire/a-une-passante.md",
+    "titulo": "À une passante",
+    "autor": "Charles Baudelaire",
+    "ano": 1861,
+    "idioma": "fr",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "cidade",
+      "tempo"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/charles-baudelaire/l-albatros.md",
+    "titulo": "L’Albatros",
+    "autor": "Charles Baudelaire",
+    "ano": 1861,
+    "idioma": "fr",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "arte",
+      "mar",
+      "solidão"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/cruz-e-sousa/sinfonias-do-ocaso.md",
+    "titulo": "Symphonias do occaso",
+    "autor": "Cruz e Sousa",
+    "ano": 1893,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "natureza",
+      "noite",
+      "música"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/dante-alighieri/inferno-canto-i.md",
+    "titulo": "Inferno, canto I (versos 1-27)",
+    "autor": "Dante Alighieri",
+    "ano": null,
+    "idioma": "it",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "noite",
+      "viagem",
+      "morte"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/edgar-allan-poe/a-dream-within-a-dream.md",
+    "titulo": "A Dream Within a Dream",
+    "autor": "Edgar Allan Poe",
+    "ano": 1849,
+    "idioma": "en",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "sonho",
+      "tempo",
+      "mar"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/fernando-pessoa/autopsicografia.md",
+    "titulo": "Autopsicografia",
+    "autor": "Fernando Pessoa",
+    "ano": 1932,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "arte",
+      "identidade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/fiodor-dostoievski/noites-brancas.md",
+    "titulo": "Белые ночи (abertura)",
+    "autor": "Fiódor Dostoiévski",
+    "ano": 1848,
+    "idioma": "ru",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "noite",
+      "solidão",
+      "cidade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/florbela-espanca/fanatismo.md",
+    "titulo": "Fanatismo",
+    "autor": "Florbela Espanca",
+    "ano": 1923,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "fé"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/florbela-espanca/languidez.md",
+    "titulo": "Languidez",
+    "autor": "Florbela Espanca",
+    "ano": 1919,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "saudade",
+      "tempo",
+      "sonho"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/francisca-julia/musa-impassivel.md",
+    "titulo": "Musa impassivel",
+    "autor": "Francisca Júlia",
+    "ano": 1895,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "arte",
+      "beleza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/franz-kafka/die-verwandlung.md",
+    "titulo": "Die Verwandlung (abertura)",
+    "autor": "Franz Kafka",
+    "ano": 1915,
+    "idioma": "de",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "identidade",
+      "sonho",
+      "solidão"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/franz-kafka/kleine-fabel.md",
+    "titulo": "Kleine Fabel",
+    "autor": "Franz Kafka",
+    "ano": 1920,
+    "idioma": "de",
+    "tipo": "trecho",
+    "extensao": "integral",
+    "temas": [
+      "morte",
+      "liberdade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/goncalves-dias/cancao-do-exilio.md",
+    "titulo": "Canção do exilio",
+    "autor": "Gonçalves Dias",
+    "ano": 1843,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "saudade",
+      "natureza",
+      "noite"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/hilda-hilst/pressagio-viii.md",
+    "titulo": "Presságio, VIII",
+    "autor": "Hilda Hilst",
+    "ano": 1950,
+    "idioma": "pt",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "amor",
+      "saudade",
+      "música"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/johann-wolfgang-von-goethe/ein-gleiches.md",
+    "titulo": "Ein gleiches (Wandrers Nachtlied)",
+    "autor": "Johann Wolfgang von Goethe",
+    "ano": 1780,
+    "idioma": "de",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "noite",
+      "natureza",
+      "morte"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/johann-wolfgang-von-goethe/erlkonig.md",
+    "titulo": "Erlkönig",
+    "autor": "Johann Wolfgang von Goethe",
+    "ano": 1782,
+    "idioma": "de",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "morte",
+      "noite",
+      "infância"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/john-keats/la-belle-dame-sans-merci.md",
+    "titulo": "La Belle Dame sans Merci",
+    "autor": "John Keats",
+    "ano": 1819,
+    "idioma": "en",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "sonho",
+      "morte"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/liev-tolstoi/o-ceu-de-austerlitz.md",
+    "titulo": "O céu de Austerlitz",
+    "autor": "Liev Tolstói",
+    "ano": 1869,
+    "idioma": "ru",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "morte",
+      "natureza",
+      "fé"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/lima-barreto/a-patria-que-quisera-ter.md",
+    "titulo": "A patria que quizera ter",
+    "autor": "Lima Barreto",
+    "ano": 1915,
+    "idioma": "pt",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "desilusão",
+      "identidade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/luis-de-camoes/amor-e-fogo-que-arde-sem-se-ver.md",
+    "titulo": "Amor he hum fogo que arde sem se ver",
+    "autor": "Luís de Camões",
+    "ano": null,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/luis-de-camoes/mudam-se-os-tempos-mudam-se-as-vontades.md",
+    "titulo": "Mudão-se os tempos, mudão-se as vontades",
+    "autor": "Luís de Camões",
+    "ano": null,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "tempo",
+      "saudade",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/machado-de-assis/circulo-vicioso.md",
+    "titulo": "Circulo vicioso",
+    "autor": "Machado de Assis",
+    "ano": 1901,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "desilusão",
+      "natureza",
+      "noite"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/machado-de-assis/olhos-de-ressaca.md",
+    "titulo": "Olhos de ressaca",
+    "autor": "Machado de Assis",
+    "ano": 1899,
+    "idioma": "pt",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "amor",
+      "ciúme",
+      "tempo",
+      "memória"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/manoel-de-barros/o-livro-das-ignoracas-xix.md",
+    "titulo": "O livro das ignorãças, XIX",
+    "autor": "Manoel de Barros",
+    "ano": 1993,
+    "idioma": "pt",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "natureza",
+      "infância",
+      "arte"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/marcel-proust/la-petite-madeleine.md",
+    "titulo": "La petite madeleine",
+    "autor": "Marcel Proust",
+    "ano": 1913,
+    "idioma": "fr",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "memória",
+      "tempo",
+      "infância",
+      "morte"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/mario-de-andrade/paisagem-n-3.md",
+    "titulo": "Paisagem n. 3",
+    "autor": "Mário de Andrade",
+    "ano": 1922,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "cidade",
+      "natureza",
+      "solidão"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/mario-de-sa-carneiro/quasi.md",
+    "titulo": "Quasi",
+    "autor": "Mário de Sá-Carneiro",
+    "ano": 1913,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "desilusão",
+      "sonho",
+      "solidão"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/olavo-bilac/via-lactea-xiii.md",
+    "titulo": "Via Láctea, XIII",
+    "autor": "Olavo Bilac",
+    "ano": 1888,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "noite",
+      "solidão"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/paul-verlaine/chanson-d-automne.md",
+    "titulo": "Chanson d’automne",
+    "autor": "Paul Verlaine",
+    "ano": 1866,
+    "idioma": "fr",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "saudade",
+      "tempo",
+      "música",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/rainer-maria-rilke/der-panther.md",
+    "titulo": "Der Panther",
+    "autor": "Rainer Maria Rilke",
+    "ano": 1907,
+    "idioma": "de",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "solidão",
+      "liberdade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/rainer-maria-rilke/herbsttag.md",
+    "titulo": "Herbsttag",
+    "autor": "Rainer Maria Rilke",
+    "ano": 1906,
+    "idioma": "de",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "tempo",
+      "solidão",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/ricardo-reis/as-rosas-amo-dos-jardins-de-adonis.md",
+    "titulo": "As rosas amo dos jardins de Adonis",
+    "autor": "Ricardo Reis",
+    "ano": 1924,
+    "idioma": "pt",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "tempo",
+      "morte",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/vinicius-de-moraes/soneto-de-separacao.md",
+    "titulo": "Soneto de separação",
+    "autor": "Vinicius de Moraes",
+    "ano": 1938,
+    "idioma": "pt",
+    "tipo": "trecho",
+    "extensao": "trecho",
+    "temas": [
+      "amor",
+      "saudade"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/walt-whitman/a-noiseless-patient-spider.md",
+    "titulo": "A Noiseless Patient Spider",
+    "autor": "Walt Whitman",
+    "ano": 1868,
+    "idioma": "en",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "solidão",
+      "natureza"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/william-blake/the-tyger.md",
+    "titulo": "The Tyger",
+    "autor": "William Blake",
+    "ano": 1794,
+    "idioma": "en",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "natureza",
+      "noite",
+      "fé"
+    ],
+    "conferido": true
+  },
+  {
+    "arquivo": "textos/william-shakespeare/sonnet-18.md",
+    "titulo": "Sonnet 18",
+    "autor": "William Shakespeare",
+    "ano": 1609,
+    "idioma": "en",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "amor",
+      "tempo",
+      "beleza"
+    ],
+    "conferido": false
+  },
+  {
+    "arquivo": "textos/william-shakespeare/sonnet-73.md",
+    "titulo": "Sonnet 73",
+    "autor": "William Shakespeare",
+    "ano": 1609,
+    "idioma": "en",
+    "tipo": "poema",
+    "extensao": "integral",
+    "temas": [
+      "tempo",
+      "morte",
+      "amor"
+    ],
+    "conferido": false
+  }
+]

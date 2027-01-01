@@ -1,0 +1,19 @@
+# dependências e saídas
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# imagens de referência: material de terceiros, só para consulta local
+references/
+
+# trechos de autores protegidos: fora do repositório até haver autorização
+/conteudo/textos/carlos-drummond-de-andrade/poema-de-sete-faces.md
+/conteudo/textos/vinicius-de-moraes/soneto-de-separacao.md
+/conteudo/textos/manoel-de-barros/o-livro-das-ignoracas-xix.md
+/conteudo/textos/hilda-hilst/pressagio-viii.md

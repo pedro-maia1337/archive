@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Temas · Acervo literário</title>
+<link rel="stylesheet" href="../leitor/comum/base.css"><link rel="stylesheet" href="comum/telas.css">
+</head><body data-tela="temas">
+<header class="barra"></header>
+<main>
+<section class="placa janelas"><h1 data-deriva>Temas</h1><ul class="frestas" id="frestas"></ul></section>
+<div class="renda arte"></div>
+<div class="concord"><div id="conc"></div><section class="sem"><h2>Temas sem imagem</h2><ul id="sem"></ul></section></div>
+</main>
+<footer class="colofao"><p><b>Arte.</b> Mar, janela, horas e barco: <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Noite: Flammarion, <i>Les Étoiles</i>, Paris, 1882.</p><p>Flor: <i>Vick’s Flower and Vegetable Garden</i>, Rochester, 1878. Olhos: Pinet, <i>Nouveau cours de dessin</i>, Namur, ano XII. Domínio público.</p></footer>
+<script src="comum/arte/t-mar.js"></script><script src="comum/arte/t-noite.js"></script><script src="comum/arte/t-janela.js"></script><script src="comum/arte/t-flor.js"></script><script src="comum/arte/t-olhos.js"></script><script src="comum/arte/t-horas.js"></script><script src="comum/arte/t-barco.js"></script><script src="comum/dados.js"></script><script src="comum/telas.js"></script>
+<script>
+{
+  const id=s=>document.getElementById(s);
+  const I=[['mar','Mar','Barco de remos arrastado por ondas altas'],['noite','Noite','Homem de manto observa as estrelas com um instrumento'],['janela','Janela','Duas pessoas diante de um vidro, com um nadador do outro lado'],['flor','Flor','Cravo aberto, com botão e folhas'],['olhos','Olhos','Estudos de olhos de um curso de desenho'],['horas','Horas','Dois homens diante de uma parede de relógios'],['barco','Barco','Proa de veleiro sobre um polvo gigante']];
+  for(const[k,n,alt]of I){
+    id('frestas').append($('li',{},$('a',{href:'#'+k},$('span',{class:'vao'},$('canvas',{'data-gravura':'t-'+k,'data-luz':true,'data-estrelas':k==='noite','data-onda':k==='mar'?'.25':null,role:'img','aria-label':alt})),$('b',{},n))));
+    const L=ACERVO.concordancia[k];
+    id('conc').append($('section',{class:'palavra',id:k},$('h2',{},n),L.length?$('ul',{class:'kwic'},L.map(([e,p,d,t,v])=>{const T=TEXTO[t];
+      return $('li',{},$('span',{class:'e',lang:T.idioma},e),$('span',{class:'d',lang:T.idioma},$('b',{},p),d),$('span',{class:'ref'},$('a',{href:T.leitor&&v?T.leitor+'#v'+v:'indice.html#'+t},T.titulo+(v?', v. '+v:''))))})):$('p',{},'Nenhum verso ainda.')));
+  }
+  const c={};for(const t of ACERVO.textos)for(const x of t.temas)if(!I.some(i=>i[0]===x))c[x]=(c[x]||0)+1;
+  id('sem').append(...Object.entries(c).sort((a,b)=>a[0].localeCompare(b[0],'pt')).map(([x,n])=>$('li',{class:'pont'},pont($('a',{href:'indice.html?tema='+encodeURIComponent(x)},x),$('span',{},plural(n,'texto'))))));
+  const caber=()=>{const c=id('conc');c.classList.remove('corrido');c.classList.toggle('corrido',innerWidth<900||[...c.querySelectorAll('.e,.d')].some(e=>e.scrollWidth>e.clientWidth+1))};
+  addEventListener('resize',caber);addEventListener('modo',caber);document.fonts.ready.then(caber);caber();
+  if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+</script><script src="comum/pontos.js"></script></body></html>

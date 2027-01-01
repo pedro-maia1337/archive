@@ -1,0 +1,17 @@
+texto: le-bateau-ivre
+edicao: "Rimbaud, Œuvres, Mercure de France, Paris, 1958, p. 110-114"
+motivos: [barco, redemoinho, afogado, polvo, hipocampo]
+# Gravador: Hildibrand. Desenhos de Alphonse de Neuville e Édouard Riou.
+origem_da_arte: "Jules Verne, Vingt mille lieues sous les mers, J. Hetzel, Paris, 1871. Domínio público."
+digitalizacao: "https://archive.org/details/vingtmillelieue00vern"
+pranchas:            # número da página no visualizador do Internet Archive (n...)
+  papel do modo livro (pagina-e, pagina-d, folhas-e, folhas-d; anotação a lápis removida, contorno gasto e folhas soltas compostos por código): n3, n4
+  barco, redemoinho, pr-barco, mini-1, mini-2: n441
+  biblioteca do modo livro (biblioteca.js, espelhada): n82
+  afogado, castelo, ondas, pr-afogado, mini-3: n225
+  topo: n410           # só as ondas, estendidas por espelhamento; o navio é original
+  navio, pr-navio: n434
+  proa, polvo, pr-proa: n394
+  espada, hipocampo: n274
+originais: [velas do modo livro (moldes.js + cena.js), renda das pranchas pr-*.webp, navio da abertura (topo.js), renda-pixel.svg]
+fontes: "Old Standard TT, Jacquard 24, Pixelify Sans, Inknut Antiqua. Todas sob SIL Open Font License."

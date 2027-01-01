@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arthur Rimbaud · Acervo literário</title>
+<link rel="stylesheet" href="../leitor/comum/base.css"><link rel="stylesheet" href="comum/telas.css">
+</head><body data-tela="autor">
+<header class="barra"></header>
+<main>
+<section class="retrato">
+ <canvas class="arte" data-gravura="rimbaud" role="img" aria-label="Retrato de Arthur Rimbaud, rosto inclinado e cabelo escuro"></canvas>
+ <div><h1 data-deriva>Arthur Rimbaud</h1><p class="versal" id="datas"></p><p class="bio" id="bio"></p></div>
+</section>
+<section class="vida" aria-label="A vida em anos"><p class="versal">Trinta e sete anos, cerca de cinco de poesia</p><div class="regua" id="regua" aria-hidden="true"></div><ul class="marcos" id="marcos"></ul></section>
+<section class="quadras" id="textos"></section>
+</main>
+<footer class="colofao"><p><b>Retrato.</b> Félix Vallotton, para <i>Le Livre des masques</i>, de Remy de Gourmont, Mercure de France, Paris, 1896. Domínio público.</p><p><b>Texto.</b> <i>Œuvres</i>, Mercure de France, Paris, 1958. Poema em domínio público.</p></footer>
+<script src="comum/arte/rimbaud.js"></script><script src="comum/dados.js"></script><script src="comum/telas.js"></script>
+<script>
+{
+  const id=s=>document.getElementById(s),A=AUTOR['arthur-rimbaud'],n0=+A.nascimento.slice(0,4),n1=+A.morte.slice(0,4);
+  id('datas').textContent=`${A.pais}, ${n0}–${n1}. ${A.movimento}`;id('bio').textContent=A.bio.replace(/"([^"]+)"/g,'“$1”');
+  for(let a=n0;a<=n1;a++)id('regua').append($('i',{class:a>=n0+15&&a<=n0+20?'p'+(a===1871?' x':''):null}));
+  const m=(a,l,t,fim)=>$('li',{style:`grid-column:${fim?'span '+l+'/-1':(a-n0+1)+'/span '+l};${fim?'text-align:right':''};grid-row:1`},$('b',{},a),' '+t);
+  id('marcos').append(m(n0,9,'Nasce em Charleville'),m(1871,11,'Escreve Le Bateau ivre'),m(n1,9,'Morre em Marselha',true));
+  const rom=n=>['','X','XX'][n/10|0]+['','I','II','III','IV','V','VI','VII','VIII','IX'][n%10];
+  for(const t of ACERVO.textos.filter(t=>t.autor===A.id)){
+    id('textos').append($('h2',{class:'obra pont'},pont($('a',{href:rota(t),lang:t.idioma},t.titulo),$('span',{},t.ano||''))),
+      $('p',{class:'meta'},$('i',{lang:t.idioma},t.obra),'. '+(t.estrofes?plural(t.estrofes.length,'quadra')+', '+plural(t.versos,'verso')+'. ':''),t.livro?$('a',{href:t.livro},'Abrir o livro'):null));
+    if(t.estrofes)id('textos').append($('ol',{lang:t.idioma},t.estrofes.map((v,i)=>$('li',{},$('a',{class:'pont',href:t.leitor+'#v'+(i*4+1)},pont($('span',{},v),$('span',{},rom(i+1))))))));
+  }
+}
+</script><script src="comum/pontos.js"></script></body></html>

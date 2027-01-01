@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Índice · Acervo literário</title>
+<link rel="stylesheet" href="../leitor/comum/base.css"><link rel="stylesheet" href="comum/telas.css">
+</head><body data-tela="indice">
+<header class="barra"></header>
+<main class="rol">
+ <div class="estante arte"><canvas data-gravura="estante" data-densidade="1" data-pe role="img" aria-label="Estantes de livros até o teto"></canvas></div>
+ <div class="miolo">
+  <h1 data-deriva>Índice</h1>
+  <form id="f" role="search">
+   <label class="procura"><input type="search" id="q" name="q" autocomplete="off" aria-label="Buscar" placeholder="Título, autor, tema ou ano"></label>
+   <div class="ajustes"><fieldset id="ordem"><legend>Por</legend></fieldset><label>Autor <select id="autor"></select></label><label>Tema <select id="tema"></select></label></div>
+  </form>
+  <div class="conta"><output id="conta" for="q autor tema"></output><button id="limpar" type="button" hidden>Limpar</button></div>
+  <div id="saida"></div>
+ </div>
+</main>
+<footer class="colofao"><p><b>Arte.</b> A biblioteca do Nautilus, em <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Domínio público.</p></footer>
+<script src="comum/arte/estante.js"></script><script src="comum/dados.js"></script><script src="comum/telas.js"></script><script src="comum/indice.js"></script><script src="comum/pontos.js"></script></body></html>

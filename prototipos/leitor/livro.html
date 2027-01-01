@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Le Bateau ivre · Livro à luz de velas</title>
+<link rel="stylesheet" href="comum/base.css"><link rel="stylesheet" href="comum/livro.css">
+</head><body>
+<div class="cena">
+ <canvas id="fundo" aria-hidden="true"></canvas>
+ <header class="topo"><a id="voltar" href="leitor.html">Fechar livro</a><b lang="fr">Le Bateau ivre.</b><button id="todas" type="button">Apagar velas</button></header>
+ <main class="livro" aria-label="Le Bateau ivre, livro aberto"><div class="miolo e"></div><div class="miolo d"></div><nav class="pe" aria-label="Páginas"><button id="ant" type="button"><svg viewBox="0 0 17 9" width="17" height="9" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 4h17v1H0zM1 3h2v3H1zM2 2h2v1H2zM2 6h2v1H2zM3 1h2v1H3zM3 7h2v1H3z" fill="currentColor"/></svg>Anterior</button><output id="onde" aria-live="polite"></output><button id="prox" type="button">Próxima<svg viewBox="0 0 17 9" width="17" height="9" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 4h17v1H0zM1 3h2v3H1zM2 2h2v1H2zM2 6h2v1H2zM3 1h2v1H3zM3 7h2v1H3z" fill="currentColor"/></svg></button></nav></main>
+ <canvas id="luz" aria-hidden="true"></canvas>
+ <button class="vela" type="button"></button><button class="vela" type="button"></button><button class="vela" type="button"></button>
+</div>
+<script src="comum/poema.js"></script><script src="comum/arte/biblioteca.js"></script><script src="comum/arte/moldes.js"></script><script src="comum/cena.js"></script><script src="comum/livro.js"></script>
+</body></html>

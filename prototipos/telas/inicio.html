@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acervo literário</title>
+<link rel="stylesheet" href="../leitor/comum/base.css"><link rel="stylesheet" href="comum/telas.css">
+</head><body data-tela="inicio">
+<header class="barra"></header>
+<main>
+<section class="placa hoje" aria-label="Texto do dia">
+ <div class="acima"><p class="data" id="data">Texto do dia</p><h1 lang="fr"><a href="../leitor/leitor.html" data-deriva>Le Bateau ivre</a></h1><p class="assina versal">Arthur Rimbaud, 1871</p></div>
+ <canvas class="arte" data-gravura="navio" data-luz data-onda=".36" role="img" aria-label="Navio de três mastros que afunda, metade já sob a linha da água"></canvas>
+ <div class="abaixo"><blockquote lang="fr" id="epigrafe"></blockquote><p class="entrar"><a href="../leitor/leitor.html">Ler na página</a><a href="../leitor/livro.html">Abrir o livro</a></p></div>
+</section>
+<div class="renda arte"></div>
+<section class="comeco"><h2>Começam assim</h2><ul id="comeco"></ul></section>
+<section class="sumario">
+ <div class="lista">
+  <section><h3 class="gotica pont"><a href="autores.html">Autores</a></h3><p id="s-autores"></p></section>
+  <section><h3 class="gotica pont"><a href="temas.html">Temas</a></h3><p id="s-temas"></p></section>
+  <section><h3 class="gotica pont"><a href="indice.html">Índice</a></h3><form class="busca-curta" action="indice.html" role="search"><input type="search" name="q" aria-label="Buscar no índice" placeholder="Título, autor, tema ou ano"><button>Buscar</button></form></section>
+ </div>
+ <canvas class="arte" data-gravura="aristo" role="img" aria-label="Aristolóquia em flor, com folhas e gavinhas"></canvas>
+</section>
+</main>
+<footer class="colofao"><p><b>Texto.</b> Rimbaud, <i>Œuvres</i>, Mercure de France, Paris, 1958.</p><p><b>Arte.</b> Navio: <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Flor: Kerner von Marilaun, <i>The Natural History of Plants</i>, Londres, 1895–1896.</p></footer>
+<script src="comum/arte/navio.js"></script><script src="comum/arte/aristo.js"></script><script src="comum/dados.js"></script><script src="comum/telas.js"></script>
+<script>
+{
+  const T=TEXTO['le-bateau-ivre'],id=s=>document.getElementById(s);
+  id('data').textContent='Texto do dia, '+new Date().toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'}).replace(/^1 /,'1º ');
+  id('epigrafe').append(...T.epigrafe.map(v=>$('span',{},v)));
+  // um texto por autor, para variar as vozes
+  const vistos=new Set([T.autor]),L=ACERVO.textos.filter(t=>!vistos.has(t.autor)&&vistos.add(t.autor)).slice(0,4);
+  id('comeco').append(...L.map(t=>$('li',{},$('a',{href:rota(t)},$('span',{class:'linha',lang:t.idioma},abertura(t,96)),$('span',{class:'pont'},pont($('span',{},$('i',{lang:t.idioma},t.titulo),', '+nomeAutor(t)),$('span',{},t.ano||'')))))));
+  const junta=(as)=>as.flatMap((a,i)=>i?[' / ',a]:[a]),num=(i,n)=>document.querySelectorAll('.sumario .gotica')[i].append($('span',{class:'fio','aria-hidden':'true'}),$('span',{},n));
+  id('s-autores').append(...junta(ACERVO.autores.map(a=>$('a',{href:a.id==='arthur-rimbaud'?'autor.html':'indice.html?autor='+a.id},a.nome))));
+  id('s-temas').append(...junta([['mar','Mar'],['noite','Noite'],['janela','Janela'],['flor','Flor'],['olhos','Olhos'],['horas','Horas'],['barco','Barco']].map(([k,n])=>$('a',{href:'temas.html#'+k},n))));
+  num(0,ACERVO.autores.length);num(1,7);num(2,ACERVO.textos.length);
+}
+</script><script src="comum/pontos.js"></script></body></html>

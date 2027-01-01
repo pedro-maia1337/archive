@@ -1,0 +1,30 @@
+/* Cores e fontes de DESIGN.md. Cada texto pode trocar --fundo e --link pela ficha de arte. */
+@font-face { font-family: "Old Standard TT"; src: url(/fontes/OldStandardTT-400-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Old Standard TT"; font-style: italic; src: url(/fontes/OldStandardTT-400i-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Old Standard TT"; font-weight: 700; src: url(/fontes/OldStandardTT-700-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Jacquard 24"; src: url(/fontes/Jacquard24-400-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Inknut Antiqua"; font-weight: 800; src: url(/fontes/InknutAntiqua-800-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Pixelify Sans"; font-weight: 400 700; src: url(/fontes/PixelifySans-400-700-latin.woff2) format("woff2"); font-display: swap; }
+
+:root {
+  --fundo: #fbebcb;
+  --texto: #23241d;
+  --faixa: #cdc5a4;
+  --link: #4a1c2a;
+  --fio: #8d877e; /* só linhas */
+  --placa: #14110f;
+  --placa-texto: #ede5d9;
+  --placa-filete: #cdc5a4;
+  --placa-ponto: #c9beac;
+  --escala: 1;
+  color-scheme: light;
+}
+
+:root[data-modo="noite"] {
+  --fundo: #100d0c;
+  --texto: #e2d9ca;
+  --faixa: #332c25;
+  --link: #dda0ac;
+  --fio: #6b645b;
+  color-scheme: dark;
+}

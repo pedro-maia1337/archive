@@ -1,0 +1,37 @@
+# Origem das gravuras das telas. Todas em domínio público, passadas a 1 bit com dithering.
+# Página = número no visualizador do Internet Archive (n...).
+hetzel:
+  obra: "Jules Verne, Vingt mille lieues sous les mers, J. Hetzel, Paris, 1871"
+  autoria: "Desenhos de Alphonse de Neuville e Édouard Riou; gravador Hildibrand"
+  digitalizacao: "https://archive.org/details/vingtmillelieue00vern"
+  usos:
+    navio.js (início): n434      # céu e água estendidos com trechos da própria prancha; o submarino foi coberto
+    t-mar.js (temas): n441
+    t-janela.js (temas): n266
+    t-horas.js (temas): n90
+    t-barco.js (temas): n394
+    estante.js (índice): n82
+kerner:
+  obra: "Anton Kerner von Marilaun, The Natural History of Plants, vol. II, Blackie & Son, Londres, 1895-1896"
+  digitalizacao: "https://archive.org/details/naturalhistoryof02kernrich"
+  usos:
+    bulbos.js (autores): "n746, fig. 412, Liliiflorae; as figuras da direita foram retiradas"
+    aristo.js (início): "n183, fig. 242, Aristolochia ringens, segundo Baillon"
+vallotton:
+  obra: "Remy de Gourmont, Le Livre des masques, Mercure de France, Paris, 1896"
+  autoria: "Félix Vallotton (1865-1925), retrato de Arthur Rimbaud, com monograma FV"
+  digitalizacao: "https://archive.org/details/lelivredesmasque00gouruoft"   # exemplar da reedição de 1921
+  usos: {rimbaud.js (autor): n169}
+flammarion:
+  obra: "Camille Flammarion, Les Étoiles et les curiosités du ciel, Marpon et Flammarion, Paris, 1882"
+  digitalizacao: "https://archive.org/details/lestoilesetles00flam"
+  usos: {t-noite.js (temas): "n18, observatório de Alexandria; gravador não identificado"}
+vick:
+  obra: "James Vick, Vick's Flower and Vegetable Garden, Rochester, 1878"
+  digitalizacao: "https://archive.org/details/vicksflowerveget00vick"
+  usos: {t-flor.js (temas): "n90, cravo; gravador não identificado"}
+pinet:
+  obra: "Nicolas Pinet, Nouveau cours de dessin, J. J. Martin, Namur, ano XII (1803)"
+  digitalizacao: "https://archive.org/details/nouveaucoursdede00pine"
+  usos: {t-olhos.js (temas): "n168, prancha 2"}
+original: "renda-pixel.svg, copiada do leitor"

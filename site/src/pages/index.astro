@@ -1,0 +1,14 @@
+---
+// Página provisória: só confirma que o conteúdo é lido. As telas seguem DESIGN.md.
+import Base from '../layouts/Base.astro';
+import { SITE, autoresPublicados, textosPublicados } from '../lib/acervo';
+
+const [textos, autores] = await Promise.all([textosPublicados(), autoresPublicados()]);
+---
+
+<Base>
+  <main class="p-6">
+    <h1>{SITE}</h1>
+    <p>Em construção: {textos.length} textos de {autores.length} autores.</p>
+  </main>
+</Base>

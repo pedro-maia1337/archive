@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autores · Acervo literário</title>
+<link rel="stylesheet" href="../leitor/comum/base.css"><link rel="stylesheet" href="comum/telas.css">
+</head><body data-tela="autores">
+<header class="barra"></header>
+<div class="renda arte"></div>
+<main class="catalogo">
+ <figure class="planta arte"><canvas data-gravura="bulbos" role="img" aria-label="Plantas de bulbo com folhas longas e flores"></canvas></figure>
+ <header><h1 data-deriva>Autores</h1></header>
+ <div id="lista"></div>
+</main>
+<footer class="colofao"><p><b>Arte.</b> <i>Liliiflorae</i>, em Kerner von Marilaun, <i>The Natural History of Plants</i>, Blackie &amp; Son, Londres, 1895–1896. Domínio público.</p></footer>
+<script src="comum/arte/bulbos.js"></script><script src="comum/dados.js"></script><script src="comum/telas.js"></script>
+<script>
+{
+  const alvo=document.getElementById('lista'),n=id=>ACERVO.textos.filter(t=>t.autor===id).length,ano=s=>(s.match(/^(c\. )?\d{4}/)||[''])[0];
+  const bloco=(h,ls)=>alvo.append($('h2',{},h),$('ul',{},ls));
+  // mesmo autor nas duas listas: "Rimbaud" casa com "Arthur Rimbaud"
+  const tem=p=>ACERVO.autores.some(a=>a.nome===p||a.nome.endsWith(' '+p)||a.nome.startsWith(p+' '));
+  bloco('Com textos no acervo',ACERVO.autores.map(a=>$('li',{class:'cheio pont'},pont(
+    $('span',{},$('a',{href:a.id==='arthur-rimbaud'?'autor.html':'indice.html?autor='+a.id},a.nome),$('small',{},', '+(a.heteronimo?'heterônimo de '+a.heteronimo:`${a.pais}, ${ano(a.nascimento)}–${ano(a.morte)}`))),$('small',{},plural(n(a.id),'texto'))))));
+  for(const[k,h]of[['Brasil','Brasil'],['Portugal','Portugal'],['Outros','Outras línguas'],['Trecho','Em trecho curto, com link para a obra']]){
+    const L=ACERVO.previstos[k].filter(p=>!tem(p));if(L.length)bloco(h,L.map(p=>$('li',{class:'pont'},pont($('span',{class:'nome'},p),$('i',{},'em preparo')))))}
+  // texto em degraus: cada linha começa depois do contorno da planta
+  const fig=document.querySelector('.planta'),itens=document.querySelectorAll('.catalogo header,.catalogo h2,.catalogo li'),C=GRAVURAS.bulbos.contorno;
+  const degraus=()=>{itens.forEach(e=>e.style.marginLeft='');if(getComputedStyle(fig).position!=='absolute'||getComputedStyle(fig).display==='none')return;
+    const f=fig.getBoundingClientRect(),x0=alvo.getBoundingClientRect().left,cs=[...itens],PASSO=36;let ul,ant=0;
+    for(const e of cs){const r=e.getBoundingClientRect(),a=Math.floor((r.top-f.top-14)/f.height*C.length),b=Math.ceil((r.bottom-f.top+14)/f.height*C.length);
+      const m=Math.max(0,...C.slice(Math.max(0,a),Math.max(0,b)));let v=m?Math.ceil((f.left+m*f.width+20-x0)/PASSO)*PASSO:0;if(e.tagName==='LI'){if(ul===e.parentNode&&a>C.length-12)v=ant;ul=e.parentNode;ant=v}e.style.marginLeft=v>0?v+'px':''}};
+  addEventListener('resize',degraus);addEventListener('modo',degraus);document.fonts.ready.then(degraus);degraus();
+}
+</script><script src="comum/pontos.js"></script></body></html>

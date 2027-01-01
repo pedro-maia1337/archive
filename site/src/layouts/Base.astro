@@ -1,0 +1,21 @@
+---
+import '../styles/global.css';
+import { SITE } from '../lib/acervo';
+
+interface Props {
+  titulo?: string;
+}
+const { titulo } = Astro.props;
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo ? `${titulo} · ${SITE}` : SITE}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
