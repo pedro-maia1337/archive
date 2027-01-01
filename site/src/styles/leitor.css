@@ -25,7 +25,7 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .leitor .placa-mar::before { inset: 10px 10px 90px; border-bottom: 0; -webkit-mask: linear-gradient(#000 55%, #0000); mask: linear-gradient(#000 55%, #0000); }
 .leitor .placa-mar canvas { position: relative; height: 300px; width: calc(100% + 48px); max-width: none; margin: -52px -24px 0; }
 /* só o barco do Bateau ivre sobe entre as metades do subtítulo; as outras cenas começam abaixo dele */
-.leitor .placa-mar.cena-propria canvas { height: 270px; margin-top: -4px; }
+.leitor .placa-mar.cena-propria canvas { height: 300px; margin-top: 8px; }
 .leitor .placa-letra { padding: 54px 34px 50px; }
 
 .leitor .titulo { position: relative; display: flex; justify-content: center; align-items: center; gap: clamp(20px, 4vw, 64px); }
@@ -105,7 +105,7 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .leitor .fig { margin: 0; }
 .leitor .fig canvas { aspect-ratio: var(--forma, 480 / 695); }
 .leitor .com-proa { position: relative; min-height: 850px; }
-.leitor .proa { position: absolute; top: 0; left: calc(var(--m) * -1); width: var(--fig); }
+.leitor .proa { position: absolute; top: 0; left: calc(var(--m) * -1); width: var(--fig); pointer-events: none; } /* os versos encostam no desenho e precisam ser selecionáveis */
 .leitor .dupla { display: grid; grid-template-columns: minmax(0, 1fr) min(42%, 460px); gap: 30px; margin: 0 0 54px; }
 .leitor :is(.espada, .segunda) { position: sticky; top: 90px; align-self: start; margin: 40px 0 0; }
 .leitor .espada canvas { aspect-ratio: 1260 / 1320; }
@@ -221,7 +221,8 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   .leitor .letra.menor { font-size: 104px; line-height: 70px; }
   .leitor .letra.serifa { font-size: 106px; line-height: 78px; }
   .leitor .letra .sinal { font-size: 36px; line-height: 1; }
-  .leitor .colofao a { padding-block: 14px; }
+  .leitor .colofao p { line-height: 2.5; }
+  .leitor .colofao a { padding-block: .55em; }
   .leitor .traducao h2 { font-size: 54px; }
   .leitor :is(.atalho, .traducao header p, .lado .faixa) a { display: inline-flex; align-items: center; min-height: 44px; }
   /* nome curto ("Mar"): a área de toque passa da palavra */

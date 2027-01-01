@@ -9,7 +9,8 @@
   margin: auto;
   padding: 0 var(--margem) 50px;
 
-  .planta { position: absolute; left: 0; top: 0; width: var(--planta); }
+  /* os nomes encostam no desenho, dentro da caixa do canvas: o clique tem de atravessar */
+  .planta { position: absolute; left: 0; top: 0; width: var(--planta); pointer-events: none; }
   .planta canvas { aspect-ratio: 290 / 619; }
 
   > header { padding: 26px 0 4px; }
