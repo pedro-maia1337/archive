@@ -1,0 +1,58 @@
+---
+// Uma linha do índice, que abre a ficha do texto. Funciona sem JavaScript.
+import { LINGUA, abertura, autorDe, rota, type Texto } from '../../lib/acervo';
+import { lerCorpo } from '../../lib/texto';
+import { linguaDoTitulo, semAcento } from './ordem';
+
+interface Props {
+  texto: Texto;
+  /** Nome do autor na ficha de autor, igual ao do filtro. */
+  autor: string;
+}
+const { texto, autor } = Astro.props;
+const { id, data, body } = texto;
+
+// estrofe de uma linha só com o numeral ("I") é cabeço, não abertura
+const { original } = lerCorpo(body);
+const estrofe = original.find((e) => e.length > 1 || e[0].trechos[0].t.length > 5) ?? original[0];
+const prosa = original.every((e) => e.length === 1);
+
+// o nome do arquivo entra na busca porque traz o título em grafia atual e em português
+const busca = semAcento(
+  [data.titulo, autor, data.obra, data.ano ?? '', ...data.temas, ...data.motivos, LINGUA[data.idioma], id.split('/')[1].replaceAll('-', ' ')].join(' '),
+);
+---
+
+<details
+  id={id}
+  data-autor={autorDe(texto)}
+  data-ano={data.ano ?? undefined}
+  data-temas={data.temas.join('|')}
+  data-busca={busca}
+  data-leitor={rota.texto(id)}
+>
+  <summary class="pont">
+    <b lang={linguaDoTitulo(data.titulo, data.idioma)}>{data.titulo}</b>
+    <span class="fio" aria-hidden="true"></span>
+    <span class="quem"><span class="nome">{autor}</span>{data.ano && <><span class="virgula">, </span><span class="data">{data.ano}</span></>}</span>
+  </summary>
+  <div class="ficha">
+    <blockquote lang={data.idioma}>
+      {prosa
+        ? <span>{abertura(texto, 220)}</span>
+        : estrofe.map((l) => (
+            <span style={l.recuo ? `--recuo:${l.recuo}` : undefined}>{l.trechos.map((p) => (p.italico ? <i>{p.t}</i> : p.t))}</span>
+          ))}
+    </blockquote>
+    <div class="dados">
+      <p class="ler"><a href={rota.texto(id)}>Ler na página</a> / <a href={rota.livro(id)}>Abrir o livro</a></p>
+      <p>
+        {data.obra && <><i lang={data.idioma}>{data.obra}</i>{'. '}</>}{data.extensao === 'integral' ? 'Texto integral' : 'Trecho'}, em {LINGUA[data.idioma]}.
+      </p>
+      {data.temas.length > 0 && (
+        <p class="temas">{data.temas.map((t, i) => <>{i > 0 && ', '}<a href={rota.busca({ tema: t })} data-tema={t}>{t}</a></>)}</p>
+      )}
+      <p>{data.link ? <a href={data.link} rel="noopener">Ver a fonte</a> : data.fonte}</p>
+    </div>
+  </div>
+</details>

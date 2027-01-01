@@ -1,0 +1,57 @@
+---
+// Painel lateral: sobre o texto, versões, progresso, ver também e palavras. Só dados do arquivo ou notas aprovadas.
+import { LINGUA, autorDe, rota, NOME_TEMA, type Texto } from '../../lib/acervo';
+import { NOTAS, linguaDe, maiuscula, temasDe } from '../../lib/leitor';
+
+interface Props {
+  texto: Texto;
+  prosa: boolean;
+  total: number;
+  temTraducao: boolean;
+  heteronimoDe?: string;
+}
+const { texto, prosa, total, temTraducao, heteronimoDe } = Astro.props;
+const { data } = texto;
+const nota = NOTAS[texto.id];
+const { janelas, outros } = temasDe(texto);
+const verTambem = [
+  { nome: data.autor, href: rota.autor(autorDe(texto)) },
+  ...janelas.map((t) => ({ nome: NOME_TEMA[t], href: rota.tema(t) })),
+  ...outros.map((t) => ({ nome: maiuscula(t), href: rota.busca({ tema: t }) })),
+];
+---
+
+<aside class="lado" aria-label="Sobre esta leitura" data-pagefind-ignore>
+  <h2 class="rotulo px">Sobre o {data.tipo === 'poema' ? 'poema' : data.extensao === 'integral' ? 'texto' : 'trecho'}</h2>
+  <div class="bloco">
+    {nota?.sobre.map((p) => <p>{p}</p>)}
+    {!nota && (
+      <dl>
+        {data.obra && <><dt>Obra</dt><dd lang={linguaDe(data.obra, data.idioma)}>{data.obra}</dd></>}
+        {data.ano && <><dt>Ano</dt><dd>{data.ano}</dd></>}
+        {heteronimoDe && <><dt>Autor</dt><dd>{data.autor}, heterônimo de {heteronimoDe}</dd></>}
+        <dt>Língua</dt><dd>{LINGUA[data.idioma]}</dd>
+        <dt>Extensão</dt><dd>{data.extensao === 'integral' ? 'texto integral' : 'trecho'}</dd>
+        {data.motivos.length > 0 && <><dt>Motivos</dt><dd>{data.motivos.join(', ')}</dd></>}
+      </dl>
+    )}
+  </div>
+  {temTraducao && (
+    <>
+      <h2 class="rotulo px">Versões</h2>
+      <nav class="faixa versoes" aria-label="Versões do texto">
+        <a href="#original" aria-current="true">Original em {LINGUA[data.idioma]}</a>&nbsp;/ <a href="#traducao">Tradução</a>
+      </nav>
+    </>
+  )}
+  <h2 class="rotulo px progresso">Nesta leitura</h2>
+  <div class="bloco px progresso"><span id="onde">{prosa ? '0% lido' : `Verso 1 de ${total}`}</span><div class="medidor" aria-hidden="true"><i id="medida"></i></div></div>
+  <h2 class="rotulo px">Ver também</h2>
+  <div class="faixa ver">{verTambem.map((v, i) => <>{i > 0 && ' '}<a href={v.href}>{v.nome}</a>{i < verTambem.length - 1 && '\u00a0/'}</>)}</div>
+  {nota && (
+    <>
+      <h2 class="rotulo px">Palavras</h2>
+      <div class="bloco"><dl>{nota.palavras.map(([termo, sentido]) => <><dt lang={data.idioma}>{termo}</dt><dd>{sentido}</dd></>)}</dl></div>
+    </>
+  )}
+</aside>

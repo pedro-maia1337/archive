@@ -1,0 +1,22 @@
+---
+// "Leitura" sem texto escolhido: vai para o texto do dia.
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { TEXTO_DO_DIA, rota } from '../../lib/acervo';
+import '../../styles/leitor.css';
+
+const texto = await getEntry('textos', TEXTO_DO_DIA);
+if (!texto) throw new Error(`Texto do dia sem arquivo: ${TEXTO_DO_DIA}`);
+const destino = rota.texto(TEXTO_DO_DIA);
+---
+
+<Base titulo="Leitura" tela="leitura">
+  <main id="conteudo" class="leitor ida" data-destino={destino}>
+    <h1>Leitura</h1>
+    <p>O texto do dia é <a href={destino}><cite lang={texto.data.idioma}>{texto.data.titulo}</cite>, de {texto.data.autor}</a>.</p>
+  </main>
+</Base>
+
+<script>
+  location.replace(document.querySelector<HTMLElement>('.ida')!.dataset.destino!);
+</script>

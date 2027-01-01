@@ -1,0 +1,20 @@
+---
+// Gravura de página inteira, com filete duplo.
+// imagem: arquivo pronto, só em Le Bateau ivre. gravura: desenhada em pontos sépia pelo script, no tamanho da página.
+import { FICHA, GRAVURAS, type Gravura } from '../../lib/arte';
+
+interface Props {
+  /** Identifica a prancha ao guardar a posição de leitura. */
+  marca?: string;
+  imagem?: string;
+  alt?: string;
+  gravura?: Gravura;
+}
+const { marca, imagem, alt, gravura } = Astro.props;
+const legenda = Astro.slots.has('default');
+---
+
+<figure class:list={['prancha', { 'em-pontos': gravura }]} data-marca={marca} data-gravura={gravura} data-foco={gravura && GRAVURAS[gravura].foco}>
+  {gravura ? <div role="img" aria-label={FICHA[gravura].alt}></div> : <div><img src={imagem} alt={alt} /></div>}
+  {legenda && <figcaption><slot /></figcaption>}
+</figure>

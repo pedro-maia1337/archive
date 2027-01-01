@@ -1,0 +1,63 @@
+---
+// Arte exclusiva de Le Bateau ivre: proa, peixe-espada e o mar que se transforma com a leitura.
+import type { Corpo } from '../../lib/texto';
+import Traducao from './Traducao.astro';
+import Versos from './Versos.astro';
+
+interface Props {
+  corpo: Corpo;
+  tradutor: string;
+}
+const { corpo, tradutor } = Astro.props;
+const quadras = (de: number, ate: number) => corpo.original.slice(de - 1, ate);
+---
+
+<section class="com-proa" id="original">
+  <figure class="fig proa arte"><canvas data-mar="proa" data-quieto role="img" aria-label="Proa de um veleiro sobre um polvo gigante entre as ondas"></canvas></figure>
+  <Versos estrofes={quadras(1, 6)} lang="fr" capitular />
+</section>
+<section class="dupla">
+  <Versos estrofes={quadras(7, 13)} lang="fr" />
+  <figure class="fig espada arte"><canvas data-mar="espada" data-quieto role="img" aria-label="Peixe-espada curvado"></canvas></figure>
+</section>
+<section class="viagem">
+  <div class="mar arte"><canvas data-mar="barco afogado navio" data-trilho=".trilho" role="img" aria-label="Um barco no redemoinho, que se desfaz em corpos na água e depois em um navio que afunda"></canvas></div>
+  <div>
+    <div class="trilho">
+      <figure class="fig respiro arte"><canvas data-mar="barco" role="img" aria-label="Barco pequeno arrastado por um redemoinho"></canvas></figure>
+      <Versos estrofes={quadras(14, 17)} lang="fr" />
+      <figure class="fig respiro arte"><canvas data-mar="afogado" role="img" aria-label="Corpos à deriva sob nuvens e gaivotas"></canvas></figure>
+      <Versos estrofes={quadras(18, 21)} lang="fr" />
+      <figure class="fig respiro arte"><canvas data-mar="navio" role="img" aria-label="Navio que afunda, metade já sob a água"></canvas></figure>
+      <Versos estrofes={quadras(22, corpo.original.length)} lang="fr" />
+    </div>
+    {corpo.traducao.length > 0 && <Traducao estrofes={corpo.traducao} prosa={false} tradutor={tradutor} />}
+  </div>
+</section>
+
+<script>
+  import { iniciarMar } from '../../lib/mar';
+  iniciarMar();
+
+  // Texto em degraus: cada estrofe recua conforme o contorno da proa. [até esta fração da altura, largura ocupada]
+  const CONTORNO = [[0.24, 0.91], [0.42, 0.88], [0.6, 0.74], [1, 1]];
+  const PROPORCAO = 0.995 * 1.449; // altura útil do desenho em relação à largura
+  const secao = document.querySelector<HTMLElement>('.com-proa')!, proa = secao.querySelector<HTMLElement>('.proa')!;
+  const estrofes = [...secao.querySelectorAll<HTMLElement>('.estrofe')];
+  const degraus = () => {
+    for (const e of estrofes) e.style.marginLeft = '';
+    const estilo = getComputedStyle(proa);
+    if (estilo.position !== 'absolute' || estilo.display === 'none') return;
+    const r = proa.getBoundingClientRect(), altura = r.width * PROPORCAO, x0 = secao.getBoundingClientRect().left;
+    for (const e of estrofes) {
+      const b = e.getBoundingClientRect(), de = (b.top - r.top) / altura, ate = (b.bottom - r.top) / altura;
+      let largura = 0, topo = 0;
+      for (const [y, l] of CONTORNO) { if (ate > topo && de < y) largura = Math.max(largura, l); topo = y; }
+      if (largura) e.style.marginLeft = `${Math.max(0, r.left + r.width * largura + 16 - x0)}px`;
+    }
+  };
+  degraus();
+  addEventListener('resize', degraus);
+  addEventListener('modo', degraus);
+  document.fonts.ready.then(degraus);
+</script>

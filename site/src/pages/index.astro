@@ -1,14 +1,126 @@
 ---
-// Página provisória: só confirma que o conteúdo é lido. As telas seguem DESIGN.md.
+import '../styles/inicio.css';
 import Base from '../layouts/Base.astro';
-import { SITE, autoresPublicados, textosPublicados } from '../lib/acervo';
+import Gravura from '../components/Gravura.astro';
+import Letras from '../components/Letras.astro';
+import {
+  NOME_TEMA, TEMAS, TEXTO_DO_DIA, abertura, autorDe, autoresPublicados, rota, textosPublicados, type Texto,
+} from '../lib/acervo';
+import { FICHA } from '../lib/arte';
+import { lerCorpo } from '../lib/texto';
 
-const [textos, autores] = await Promise.all([textosPublicados(), autoresPublicados()]);
+const ESTROFE_DA_EPIGRAFE = 6;
+
+const textos = await textosPublicados();
+const autores = (await autoresPublicados()).sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt'));
+const nomeDe = new Map(autores.map((a) => [a.id, a.data.nome]));
+
+const hoje = textos.find((t) => t.id === TEXTO_DO_DIA);
+if (!hoje) throw new Error(`Texto do dia não publicado: ${TEXTO_DO_DIA}`);
+const { original } = lerCorpo(hoje.body);
+const epigrafe = original[ESTROFE_DA_EPIGRAFE - 1] ?? original[0];
+
+/* "Começam assim": quatro autores, sem o do dia. A ordem vem de um resumo do id: é sempre a mesma,
+   não favorece o começo do alfabeto e um texto novo troca no máximo um dos quatro. */
+const resumo = (s: string) => {
+  let h = 2166136261;
+  for (const c of s) h = Math.imul(h ^ c.codePointAt(0)!, 16777619);
+  return h >>> 0;
+};
+const letras = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+/** Fora os que se chamam pelo primeiro verso (a linha sairia repetida) e os que abrem com número de parte. */
+const serve = (t: Texto) => {
+  const inicio = abertura(t);
+  return !letras(inicio).startsWith(letras(t.data.titulo)) && !/^[IVXLC\d.]+$/.test(inicio);
+};
+const vistos = new Set([autorDe(hoje)]);
+const comecos = textos
+  .filter(serve)
+  .sort((a, b) => resumo(a.id) - resumo(b.id))
+  .filter((t) => !vistos.has(autorDe(t)) && vistos.add(autorDe(t)))
+  .slice(0, 4);
+
+/** Alguns trechos russos têm título em português. */
+const linguaDoTitulo = ({ data }: Texto) =>
+  data.idioma === 'ru' && !/\p{Script=Cyrillic}/u.test(data.titulo) ? undefined : data.idioma;
+/** Fontes do rodapé, com os títulos de livro em itálico. */
+const LIVROS = /(Œuvres|Vingt mille lieues sous les mers|The Natural History of Plants)/;
+const fonte = (s: string) => s.replace(/\.?$/, '.').split(LIVROS).map((t, i) => ({ t, livro: i % 2 === 1 }));
+const fontes = { texto: fonte(hoje.data.fonte), navio: fonte(FICHA.navio.origem), flor: fonte(FICHA.aristo.origem) };
 ---
 
 <Base tela="inicio">
-  <main id="conteudo" class="p-6">
-    <h1>{SITE}</h1>
-    <p>Em construção: {textos.length} textos de {autores.length} autores.</p>
+  <main id="conteudo" class="inicio">
+    <section class="placa hoje" aria-label="Texto do dia">
+      <div class="acima">
+        <p class="data">Texto do dia<span id="data-de-hoje"></span></p>
+        <h1 class="gotica" lang={linguaDoTitulo(hoje)}><a href={rota.texto(hoje.id)}><Letras texto={hoje.data.titulo} /></a></h1>
+        <p class="assina versal">{[nomeDe.get(autorDe(hoje)), hoje.data.ano].filter(Boolean).join(', ')}</p>
+      </div>
+      <Gravura nome="navio" luz onda={0.36} />
+      <div class="abaixo">
+        <blockquote lang={hoje.data.idioma}>
+          {epigrafe.map((v) => (
+            <span class="verso" style={v.recuo ? `margin-left:${v.recuo}ch` : undefined}>
+              {v.trechos.map((p) => (p.italico ? <i>{p.t}</i> : p.t))}
+            </span>
+          ))}
+        </blockquote>
+        <p class="entrar">
+          <a href={rota.texto(hoje.id)}>Ler na página</a>
+          <a href={rota.livro(hoje.id)}>Abrir o livro</a>
+        </p>
+      </div>
+    </section>
+    <div class="renda arte"></div>
+
+    <section class="comeco" aria-labelledby="comeco">
+      <h2 id="comeco" class="versal">Começam assim</h2>
+      <ul role="list">
+        {comecos.map((t) => (
+          <li>
+            <a href={rota.texto(t.id)}>
+              <span class="linha" lang={t.data.idioma}>{abertura(t, 96)}</span>
+              <span class="pont">
+                <span class="obra"><i lang={linguaDoTitulo(t)}>{t.data.titulo}</i>, {nomeDe.get(autorDe(t))}</span>
+                {t.data.ano && <><span class="fio" aria-hidden="true"></span><span>{t.data.ano}</span></>}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <div class="sumario">
+      <div class="lista">
+        <section>
+          <h2 class="gotica pont"><a href={rota.autores}>Autores</a><span class="fio" aria-hidden="true"></span><span>{autores.length}</span></h2>
+          <ul role="list" class="nomes">{autores.map((a) => <li><a href={rota.autor(a.id)}>{a.data.nome}</a></li>)}</ul>
+        </section>
+        <section>
+          <h2 class="gotica pont"><a href={rota.temas}>Temas</a><span class="fio" aria-hidden="true"></span><span>{TEMAS.length}</span></h2>
+          <ul role="list" class="nomes">{TEMAS.map((t) => <li><a href={rota.tema(t)}>{NOME_TEMA[t]}</a></li>)}</ul>
+        </section>
+        <section>
+          <h2 class="gotica pont"><a href={rota.indice}>Índice</a><span class="fio" aria-hidden="true"></span><span>{textos.length}</span></h2>
+          <form class="busca-curta" action={rota.indice} method="get" role="search">
+            <input type="search" name="q" aria-label="Buscar no índice" placeholder="Título, autor, tema ou ano" autocomplete="off" enterkeyhint="search" />
+            <button>Buscar</button>
+          </form>
+        </section>
+      </div>
+      <Gravura nome="aristo" />
+    </div>
   </main>
+
+  <footer class="colofao">
+    <p><b>Texto.</b> {nomeDe.get(autorDe(hoje))}, {fontes.texto.map(({ t, livro }) => (livro ? <i>{t}</i> : t))}</p>
+    <p><b>Arte.</b> Navio: {fontes.navio.map(({ t, livro }) => (livro ? <i>{t}</i> : t))} Flor: {fontes.flor.map(({ t, livro }) => (livro ? <i>{t}</i> : t))}</p>
+  </footer>
 </Base>
+
+<script>
+  // a página é estática: o dia é o de quem visita, não o da construção
+  const dia = new Date().toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+  document.getElementById('data-de-hoje')!.textContent = ', ' + dia.replace(/^1 /, '1º ');
+</script>

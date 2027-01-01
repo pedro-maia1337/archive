@@ -1,0 +1,125 @@
+---
+import '../../styles/autor.css';
+import Base from '../../layouts/Base.astro';
+import Gravura from '../../components/Gravura.astro';
+import Letras from '../../components/Letras.astro';
+import Obra from '../../components/autor/Obra.astro';
+import Regua from '../../components/autor/Regua.astro';
+import { ano, autorDe, autoresPublicados, plural, rota, textosPublicados } from '../../lib/acervo';
+import { FICHA, type Gravura as NomeGravura } from '../../lib/arte';
+import { idiomaDe, vidaDe } from '../../lib/vida';
+
+export async function getStaticPaths() {
+  return (await autoresPublicados()).map((autor) => ({ params: { autor: autor.id }, props: { autor } }));
+}
+
+/** Autores com retrato em pontos. Sem retrato, a abertura é só o nome e o texto. */
+const RETRATO: Record<string, NomeGravura> = { 'arthur-rimbaud': 'rimbaud' };
+
+const LIVRO_DO_RETRATO = 'Le Livre des masques';
+
+const { autor } = Astro.props;
+const { nome, nascimento, morte, pais, movimento, heteronimo_de, link } = autor.data;
+
+const publicados = await autoresPublicados();
+const acervo = await textosPublicados();
+const textosDe = (id: string) => acervo.filter((t) => autorDe(t) === id);
+const textos = textosDe(autor.id);
+
+const retrato = RETRATO[autor.id];
+const origem = retrato ? FICHA[retrato].origem.split(LIVRO_DO_RETRATO) : [];
+const vida = vidaDe(autor, textos);
+const criador = publicados.find((a) => a.data.nome === heteronimo_de);
+const heteronimos = publicados
+  .filter((a) => a.data.heteronimo_de === nome)
+  .sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt'));
+
+const n0 = ano(nascimento), n1 = ano(morte);
+const traco = /c\./.test(n0 + n1) ? ' – ' : '–';
+const datas = n0 && n1 ? n0 + traco + n1 : n0 ? `nascimento em ${n0}` : n1 && `morte em ${n1}`;
+const dados = [[pais, datas].filter(Boolean).join(', '), movimento].filter(Boolean).join('. ');
+const bio = (autor.body ?? '').trim().replace(/"([^"]+)"/g, '“$1”').split(/\n\s*\n/).filter(Boolean);
+
+/* Título em degraus: a partícula desce com o sobrenome ("von Goethe"). O espaço fixo mantém as duas em um degrau só. */
+const degraus = nome.replace(/(^|\s)(d[aeo]s?|e|von|van|de la|du|del|di)\s/gi, '$1$2\u00a0').split(' ');
+/* Largura do degrau mais longo, em em, pelos avanços da Jacquard 24: o CSS reduz o título até ele caber. */
+const larguraDe = (c: string) =>
+  /[ijlftrí\s]/.test(c) ? 0.28 : /[mw]/.test(c) || c !== c.toLowerCase() ? 0.64 : 0.43;
+const largura = Math.max(...degraus.map((d, i) => [...d].reduce((s, c) => s + larguraDe(c), i * 0.32)));
+
+/* As biografias dos heterônimos já abrem com o nome do criador: o link vai ali, sem repetir a informação em outra linha. */
+const abreHeteronimo = `Heterônimo de ${heteronimo_de}`;
+const deNaBio = bio[0]?.startsWith(abreHeteronimo);
+
+const livre = textos.every((t) => !t.data.direitos);
+const fonteBio = (() => {
+  if (!link) return '';
+  const { hostname } = new URL(link);
+  const wiki = hostname.match(/^(\w+)\.wikipedia\.org$/);
+  return wiki ? `Wikipédia, ${wiki[1]}` : hostname.replace(/^www\./, '');
+})();
+---
+
+<Base titulo={nome} tela="autor" descricao={bio.join(' ').match(/^.{0,150}[.?!](?=\s|$)/)?.[0] ?? `${nome}: vida e textos.`}>
+  <main id="conteudo" class="autor">
+    <section class:list={['abertura', { 'com-retrato': retrato }]}>
+      {retrato && <Gravura nome={retrato} />}
+      <div class="nome">
+        <h1 class="gotica" style={`--largura:${largura.toFixed(2)}`}><Letras texto={degraus.join(' ')} /></h1>
+      </div>
+      <div class="dados">
+        <p class="versal">{dados}</p>
+        {heteronimo_de && !deNaBio && (
+          <p class="de">Heterônimo de {criador ? <a href={rota.autor(criador.id)}>{heteronimo_de}</a> : heteronimo_de}</p>
+        )}
+        {bio.map((p, i) => (
+          <p class="bio">
+            {i === 0 && criador && deNaBio
+              ? <>Heterônimo de <a href={rota.autor(criador.id)}>{heteronimo_de}</a>{p.slice(abreHeteronimo.length)}</>
+              : p}
+          </p>
+        ))}
+        {heteronimos.length > 0 && (
+          <nav class="heteronimos" aria-labelledby="heteronimos">
+            <h2 class="versal" id="heteronimos">Heterônimos</h2>
+            <ul>
+              {heteronimos.map((h) => (
+                <li class="pont">
+                  <a href={rota.autor(h.id)}>{h.data.nome}</a>
+                  <span class="fio" aria-hidden="true" />
+                  <span>{plural(textosDe(h.id).length, 'texto')}</span>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+      </div>
+    </section>
+
+    {vida && <Regua vida={vida} />}
+
+    <section class="obras" aria-labelledby="obras">
+      <h2 class="sr-only" id="obras">Textos</h2>
+      {textos.map((texto) => <Obra texto={texto} />)}
+    </section>
+  </main>
+
+  <footer class="colofao autor-colofao">
+    {retrato && (
+      <div>
+        <p><b>Retrato.</b> {origem[0]}{origem.length > 1 && <i lang="fr">{LIVRO_DO_RETRATO}</i>}{origem[1]}. Domínio público.</p>
+        {link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
+      </div>
+    )}
+    <div>
+      {textos.map(({ data: t }) => (
+        <p>
+          <b lang={idiomaDe(t.titulo, t.idioma)}>{t.titulo}{!/[.…?!]$/.test(t.titulo) && '.'}</b>{' '}
+          {t.link ? <a href={t.link}>{t.fonte}</a> : t.fonte}.
+        </p>
+      ))}
+      {livre && <p>{textos.length === 1 ? 'Texto' : 'Textos'} em domínio público.</p>}
+    </div>
+    {!retrato && link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
+  </footer>
+</Base>

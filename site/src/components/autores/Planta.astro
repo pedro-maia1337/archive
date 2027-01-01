@@ -1,0 +1,58 @@
+---
+// Planta de bulbo ao lado da lista. O script recua cada linha até depois do contorno da gravura.
+import Gravura from '../Gravura.astro';
+---
+
+<figure class="planta arte"><Gravura nome="bulbos" /></figure>
+
+<script>
+  import { GRAVURAS } from '../../lib/arte';
+
+  const PASSO = 36; // largura de um degrau
+  const FOLGA = 20; // distância mínima entre a planta e o texto
+  const AR = 14; // altura a mais conferida acima e abaixo da linha
+  const contorno = GRAVURAS.bulbos.contorno!, N = contorno.length;
+  const planta = document.querySelector<HTMLElement>('.planta')!;
+  const catalogo = planta.closest<HTMLElement>('.catalogo')!;
+  const linhas = [...catalogo.querySelectorAll<HTMLElement>('header, h2, li')];
+
+  function degraus() {
+    for (const l of linhas) l.style.marginLeft = '';
+    const estilo = getComputedStyle(planta);
+    const aoLado = estilo.display !== 'none' && estilo.position === 'absolute';
+    catalogo.classList.toggle('em-degraus', aoLado);
+    if (!aoLado) return;
+
+    const f = planta.getBoundingClientRect();
+    const inicio = catalogo.getBoundingClientRect().left + parseFloat(getComputedStyle(catalogo).paddingLeft);
+    /** Recuo que livra a linha do trecho de planta ao lado dela, e a amostra onde esse trecho começa. */
+    const medir = (l: HTMLElement) => {
+      const r = l.getBoundingClientRect();
+      const a = Math.max(0, Math.floor(((r.top - f.top - AR) / f.height) * N));
+      const b = Math.max(0, Math.ceil(((r.bottom - f.top + AR) / f.height) * N));
+      const m = Math.max(0, ...contorno.slice(a, b));
+      return { a, recuo: m ? Math.max(0, Math.ceil((f.left + m * f.width + FOLGA - inicio) / PASSO) * PASSO) : 0 };
+    };
+    let lista: Element | null = null, anterior = 0;
+    for (const l of linhas) {
+      let { a, recuo } = medir(l);
+      if (l.tagName === 'LI') {
+        // abaixo da planta, a lista que já começou ao lado dela segue alinhada
+        if (lista === l.parentElement && a > N - 12) recuo = Math.max(recuo, anterior);
+        lista = l.parentElement;
+      }
+      l.style.marginLeft = `${recuo}px`;
+      // recuada, a linha pode quebrar, crescer e alcançar um trecho mais largo
+      for (let v = medir(l).recuo; v > recuo; v = medir(l).recuo) l.style.marginLeft = `${(recuo = v)}px`;
+      if (l.tagName === 'LI') anterior = recuo;
+    }
+  }
+
+  let pedido = 0;
+  const pedir = () => { cancelAnimationFrame(pedido); pedido = requestAnimationFrame(degraus); };
+  addEventListener('resize', pedir);
+  addEventListener('modo', degraus);
+  document.fonts.addEventListener('loadingdone', degraus);
+  document.fonts.ready.then(degraus);
+  degraus();
+</script>

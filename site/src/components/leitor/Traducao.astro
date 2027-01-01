@@ -1,0 +1,21 @@
+---
+import type { Estrofe } from '../../lib/texto';
+import { creditoTraducao } from '../../lib/leitor';
+import Versos from './Versos.astro';
+
+interface Props {
+  estrofes: Estrofe[];
+  prosa: boolean;
+  tradutor: string;
+}
+const { estrofes, prosa, tradutor } = Astro.props;
+const credito = creditoTraducao(tradutor);
+---
+
+<section class="traducao" id="traducao" aria-labelledby="titulo-traducao">
+  <header data-pagefind-ignore>
+    <h2 id="titulo-traducao">Tradução</h2>
+    <p>{credito && <>{credito}. </>}<a href="#original">Voltar ao original</a></p>
+  </header>
+  <Versos estrofes={estrofes} prosa={prosa} prefixo="t" lang="pt-BR" />
+</section>

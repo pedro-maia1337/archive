@@ -1,0 +1,110 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Estrofe from '../../../../components/livro/Estrofe.astro';
+import Fonte from '../../../../components/livro/Fonte.astro';
+import Minis from '../../../../components/livro/Minis.astro';
+import Prancha from '../../../../components/livro/Prancha.astro';
+import Rosto from '../../../../components/livro/Rosto.astro';
+import Seta from '../../../../components/livro/Seta.astro';
+import { rota, textosPublicados, type Texto } from '../../../../lib/acervo';
+import { gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
+import { lerCorpo, textoPuro } from '../../../../lib/texto';
+import '../../../../styles/livro.css';
+
+export async function getStaticPaths() {
+  return (await textosPublicados()).map((texto) => {
+    const [autor, slug] = texto.id.split('/');
+    return { params: { autor, texto: slug }, props: { texto } };
+  });
+}
+
+interface Props { texto: Texto }
+const { texto } = Astro.props;
+const { titulo, autor, idioma } = texto.data;
+const { original } = lerCorpo(texto.body);
+// travessão de diálogo não vira capitular
+const capitular = /^[\p{Ps}\p{Pi}\p{Po}]*\p{L}/u.test(textoPuro(original[0][0]));
+const prosa = original.every((e) => e.length === 1);
+
+// As pranchas pr-* foram feitas para este poema; os outros usam a gravura do tema, se houver.
+const bateau = texto.id === 'arthur-rimbaud/le-bateau-ivre';
+const tema = bateau ? undefined : temaDoTexto(texto.id);
+const gravura = tema && gravuraDoTema(tema);
+
+/** Há títulos em português para textos russos: só o que está em cirílico é russo. */
+const lingua = (s: string) => (idioma === 'pt' || (idioma === 'ru' && !/\p{Script=Cyrillic}/u.test(s)) ? undefined : idioma);
+const PASTA = '/arte/bateau-ivre/';
+---
+
+<Base semBarra tela="leitura" titulo={`${titulo}, modo livro`} descricao={`${titulo}, de ${autor}, em um livro aberto à luz de velas.`}>
+  <script is:inline>document.documentElement.classList.add('com-livro');</script>
+  <div class="modo-livro" data-pagefind-ignore="all">
+    <canvas id="fundo" aria-hidden="true"></canvas>
+    <header class="topo">
+      <a id="voltar" href={rota.texto(texto.id)}>Fechar livro</a>
+      <h1 lang={lingua(titulo)}>{titulo}{/[.?!…]$/.test(titulo) ? '' : '.'}</h1>
+      <button id="todas" type="button">Apagar velas</button>
+    </header>
+
+    <main class="livro" id="conteudo" aria-label={`${titulo}, livro aberto`} data-texto={texto.id} data-titulo={titulo} data-autor={autor} data-lang={lingua(titulo)}>
+      <div class="miolo e"></div>
+      <div class="miolo d"></div>
+
+      {/* O texto inteiro: é o que se lê sem JavaScript, e é dele que o script monta as páginas. */}
+      <article class="manuscrito">
+        {bateau && <Prancha marca="barco" imagem={`${PASTA}pr-barco.webp`} alt="Barco pequeno arrastado por um redemoinho, coberto em parte por renda" />}
+        {gravura && <Prancha marca="gravura" gravura={gravura} />}
+        {bateau ? (
+          <Rosto texto={texto} estrofes={original} prosa={prosa} lingua={lingua}>
+            <div class="cols">
+              <div class="nota">
+                <p>Rimbaud escreveu este poema em 1871, aos dezesseis anos, antes de ver o mar.</p>
+                <p>Quem fala é o próprio barco: perde a tripulação, desce o rio e se entrega às águas.</p>
+                <p>São vinte e cinco quadras em alexandrinos.</p>
+              </div>
+              <Minis />
+            </div>
+            <img class="polvo" src={`${PASTA}polvo-sepia.webp`} alt="" />
+          </Rosto>
+        ) : (
+          <Rosto texto={texto} estrofes={original} prosa={prosa} lingua={lingua} />
+        )}
+        {original.map((e, i) => (
+          <>
+            {bateau && i === 13 && <Prancha marca="afogado" imagem={`${PASTA}pr-afogado.webp`} alt="Corpos à deriva sob nuvens e gaivotas, com renda sobre o céu" />}
+            <Estrofe linhas={e} lang={idioma === 'pt' ? undefined : idioma} prosa={prosa} capitular={capitular && i === 0} />
+          </>
+        ))}
+        {bateau ? (
+          <Prancha marca="navio" imagem={`${PASTA}pr-navio.webp`} alt="Navio que afunda, metade já sob a água, com renda no fundo do mar">
+            Texto: <i>Œuvres</i>, Mercure de France, Paris, 1958. Gravuras de Hildibrand, Hetzel, Paris, 1871. Poema e gravuras em domínio público.
+          </Prancha>
+        ) : (
+          <Fonte texto={texto} gravura={gravura} />
+        )}
+      </article>
+      {bateau && (
+        <>
+          {/* entra antes da última página quando falta uma para fechar o par */}
+          <template data-reserva><Prancha imagem={`${PASTA}pr-proa.webp`} alt="Proa de um veleiro sobre um polvo gigante, com renda no céu" /></template>
+          {/* ocupa a sobra no pé de uma página, se couber */}
+          <template data-sobra><div class="pe-minis"><Minis /></div></template>
+        </>
+      )}
+
+      <nav class="pe" aria-label="Páginas">
+        <button id="ant" type="button"><Seta />Anterior</button>
+        <output id="onde" aria-live="polite"></output>
+        <button id="prox" type="button">Próxima<Seta /></button>
+      </nav>
+    </main>
+
+    <canvas id="luz" aria-hidden="true"></canvas>
+    {[0, 1, 2].map(() => <button class="vela" type="button"></button>)}
+  </div>
+</Base>
+
+<script>
+  import { abrirLivro } from '../../../../lib/livro';
+  abrirLivro();
+</script>

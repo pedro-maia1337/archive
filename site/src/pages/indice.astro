@@ -1,0 +1,86 @@
+---
+import '../styles/indice.css';
+import Base from '../layouts/Base.astro';
+import Gravura from '../components/Gravura.astro';
+import Letras from '../components/Letras.astro';
+import Ficha from '../components/indice/Ficha.astro';
+import { chaveDoTitulo } from '../components/indice/ordem';
+import { autorDe, autoresPublicados, plural, textosPublicados } from '../lib/acervo';
+
+const pt = new Intl.Collator('pt');
+const textos = (await textosPublicados())
+  .map((texto) => ({ texto, chave: chaveDoTitulo(texto.data.titulo, texto.data.idioma) }))
+  .sort((a, b) => pt.compare(a.chave, b.chave) || pt.compare(a.texto.id, b.texto.id));
+const autores = (await autoresPublicados()).sort((a, b) => pt.compare(a.data.nome, b.data.nome));
+const nome = new Map(autores.map((a) => [a.id, a.data.nome]));
+const temas = [...new Set(textos.flatMap((t) => t.texto.data.temas))].sort(pt.compare);
+
+const grupos = Map.groupBy(textos, (t) => t.chave[0].toUpperCase());
+const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['ano', 'ano']];
+---
+
+<Base titulo="Índice" tela="indice" descricao="Todos os textos do acervo, por título, autor, tema ou ano.">
+  <main id="conteudo" class="indice">
+    <div class="estante arte"><Gravura nome="estante" densidade={1} pe /></div>
+    <div class="miolo">
+      <h1 class="gotica"><Letras texto="Índice" /></h1>
+
+      <script is:inline>
+        // busca no endereço: a lista inteira não aparece antes de ser filtrada
+        if (/[?&](q|autor|tema|por)=[^&]/.test(location.search)) {
+          const r = document.documentElement;
+          r.classList.add('indice-espera');
+          setTimeout(() => r.classList.remove('indice-espera'), 3000);
+        }
+      </script>
+      <noscript><style is:inline>.indice form { display: none; }</style></noscript>
+
+      <form role="search" autocomplete="off">
+        <input type="search" name="q" aria-label="Buscar" placeholder="Título, autor, tema ou ano" enterkeyhint="search" spellcheck="false" />
+        <div class="ajustes">
+          <fieldset aria-label="Ordenar por">
+            <legend aria-hidden="true">Por</legend>
+            {ordens.map(([k, r]) => <button type="button" data-por={k} aria-pressed={k === 'titulo' ? 'true' : 'false'}>{r}</button>)}
+          </fieldset>
+          <label>Autor <select name="autor">
+            <option value="">todos</option>
+            {autores.map((a) => <option value={a.id}>{a.data.nome}</option>)}
+          </select></label>
+          <label>Tema <select name="tema">
+            <option value="">todos</option>
+            {temas.map((t) => <option value={t}>{t}</option>)}
+          </select></label>
+        </div>
+      </form>
+
+      <div class="conta">
+        <output>{plural(textos.length, 'texto')}</output>
+        <button type="button" data-limpar hidden>Limpar</button>
+      </div>
+
+      <div class="saida" data-por="titulo">
+        {[...grupos].map(([letra, ts]) => (
+          <section class="grupo">
+            <h2 class="gotica">{letra}</h2>
+            <div>{ts.map(({ texto }) => <Ficha texto={texto} autor={nome.get(autorDe(texto))!} />)}</div>
+          </section>
+        ))}
+      </div>
+      <p class="vazio" hidden>Nada com esses termos.</p>
+      <section class="versos" aria-labelledby="nos-versos" hidden>
+        <h2 class="gotica" id="nos-versos">Nos versos</h2>
+        <ul></ul>
+      </section>
+      <p class="sr-only" role="status" data-aviso-versos></p>
+    </div>
+  </main>
+
+  <footer class="colofao">
+    <p><b>Arte.</b> A biblioteca do Nautilus, em <i lang="fr">Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Domínio público.</p>
+    <p><b>Textos.</b> A fonte de cada um está na própria ficha.</p>
+  </footer>
+</Base>
+
+<script>
+  import '../lib/indice';
+</script>

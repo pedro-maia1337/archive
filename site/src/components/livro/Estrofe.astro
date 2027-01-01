@@ -1,0 +1,15 @@
+---
+// Uma estrofe (ou um parágrafo, na prosa). O script lê daqui o texto que vai para as páginas.
+import type { Estrofe } from '../../lib/texto';
+
+interface Props {
+  linhas: Estrofe;
+  lang?: string;
+  prosa: boolean;
+  /** A primeira estrofe abre com a capitular. */
+  capitular: boolean;
+}
+const { linhas, lang, prosa, capitular } = Astro.props;
+---
+
+<p class:list={['estrofe', { prosa, cap: capitular }]} lang={lang}>{linhas.map((l) => <span class="verso" id={`v${l.n}`} data-n={l.n} style={l.recuo ? `--recuo:${l.recuo}` : undefined}>{l.trechos.map((p) => (p.italico ? <i>{p.t}</i> : p.t))}</span>)}</p>

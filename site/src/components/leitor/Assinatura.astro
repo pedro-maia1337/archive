@@ -1,0 +1,11 @@
+---
+// "por Autor", no subtítulo. Leva também o título para a busca: dentro do h1 ele aparece duas vezes, inteiro e letra a letra.
+import type { Texto } from '../../lib/acervo';
+
+interface Props {
+  texto: Texto;
+}
+const { titulo, autor } = Astro.props.texto.data;
+---
+
+<span>por <span data-pagefind-body><span data-pagefind-weight="7" data-titulo={titulo} data-pagefind-index-attrs="data-titulo" data-pagefind-meta="title[data-titulo]">{autor}</span></span></span>

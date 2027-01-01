@@ -1,0 +1,18 @@
+---
+// Última página: de onde vêm o texto e a gravura.
+import { FICHA, type Gravura } from '../../lib/arte';
+import type { Texto } from '../../lib/acervo';
+
+interface Props {
+  texto: Texto;
+  gravura?: Gravura;
+}
+const { texto, gravura } = Astro.props;
+const { fonte, link } = texto.data;
+---
+
+<footer class="fonte-texto" data-marca="fonte">
+  <h2>Fonte</h2>
+  <p>{fonte.replace(/\.?$/, '.')}{link && <> <a href={link}>Ver a fonte</a></>}</p>
+  {gravura && <p>Gravura: {FICHA[gravura].origem}.</p>}
+</footer>
