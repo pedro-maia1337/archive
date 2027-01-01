@@ -1,0 +1,140 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getEntry } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import Gravura from '../../../../components/Gravura.astro';
+import Assinatura from '../../../../components/leitor/Assinatura.astro';
+import BateauIvre from '../../../../components/leitor/BateauIvre.astro';
+import Painel from '../../../../components/leitor/Painel.astro';
+import Titulo from '../../../../components/leitor/Titulo.astro';
+import Traducao from '../../../../components/leitor/Traducao.astro';
+import Versos from '../../../../components/leitor/Versos.astro';
+import { TEXTO_DO_DIA, abertura, autorDe, rota, textosPublicados, type Texto } from '../../../../lib/acervo';
+import { FICHA, gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
+import { creditoTraducao, ehProsa, forma, ladoDaCapitular, temCirilico, totalDe } from '../../../../lib/leitor';
+import { lerCorpo } from '../../../../lib/texto';
+import '../../../../styles/leitor.css';
+
+export const getStaticPaths = (async () =>
+  (await textosPublicados()).map((texto) => {
+    const [autor, nome] = texto.id.split('/');
+    return { params: { autor, texto: nome }, props: { texto } };
+  })) satisfies GetStaticPaths;
+
+interface Props {
+  texto: Texto;
+}
+const { texto } = Astro.props;
+const { data } = texto;
+const corpo = lerCorpo(texto.body);
+const prosa = ehProsa(corpo), total = totalDe(corpo.original), temTraducao = corpo.traducao.length > 0;
+const exclusiva = texto.id === TEXTO_DO_DIA;
+const tema = exclusiva ? undefined : temaDoTexto(texto.id);
+const gravura = tema && gravuraDoTema(tema);
+// movimento só no que se move na cena: a água e as estrelas
+const ONDA: Partial<Record<string, number>> = { mar: 0.5, barco: 0.58 };
+const autor = await getEntry('autores', autorDe(texto));
+const credito = creditoTraducao(data.tradutor);
+---
+
+<Base titulo={data.titulo} tela="leitura" descricao={`${forma(texto, corpo)}, por ${data.autor}. ${abertura(texto)}`}>
+  <a slot="controles" id="livro" href={rota.livro(texto.id)}>Livro</a>
+
+  <main id="conteudo" class="leitor" data-total={total} data-prosa={prosa || undefined}>
+    <header class:list={['placa', exclusiva ? 'placa-mar' : 'placa-letra']}>
+      <div class="titulo">
+        {exclusiva && <img class="arte" src="/arte/bateau-ivre/hipocampo-pixel.png" width="61" height="125" alt="" />}
+        <Titulo texto={texto} />
+        {exclusiva && <img class="arte" src="/arte/bateau-ivre/hipocampo-pixel.png" width="61" height="125" alt="" />}
+      </div>
+      <p class="sub versal"><span>{forma(texto, corpo)},</span> <Assinatura texto={texto} /></p>
+      {exclusiva && <canvas class="arte" data-mar="topo" data-luz data-largo role="img" aria-label="Navio tombado entre ondas altas"></canvas>}
+    </header>
+    <div class="renda arte"></div>
+
+    <div class="mesa">
+      <div class="folha">
+        {temTraducao && <p class="atalho" data-pagefind-ignore><a href="#traducao">Ir para a tradução</a></p>}
+        {exclusiva ? (
+          <BateauIvre corpo={corpo} tradutor={data.tradutor} />
+        ) : (
+          <div class:list={['quadro', gravura ? 'com-prancha' : 'so-letra', { russo: temCirilico(texto.body ?? '') }]} style={prosa ? undefined : `--lado:${ladoDaCapitular(corpo.original[0])}`}>
+            {gravura && (
+              <figure class="prancha arte"><Gravura nome={gravura} onda={ONDA[tema!]} estrelas={tema === 'noite'} /></figure>
+            )}
+            <div class="coluna">
+              <section id="original" aria-label={temTraducao ? 'Original' : 'Texto'}>
+                <Versos estrofes={corpo.original} prosa={prosa} lang={data.idioma} capitular />
+              </section>
+              {temTraducao && <Traducao estrofes={corpo.traducao} prosa={prosa} tradutor={data.tradutor} />}
+            </div>
+          </div>
+        )}
+        <footer class="colofao" data-pagefind-ignore>
+          <p><b>Texto.</b> {data.fonte.replace(/\.$/, '')}.{data.link && <> <a href={data.link}>Ver a fonte</a>.</>}{data.direitos === undefined && ' Domínio público.'}{temTraducao && credito && ` ${credito}.`}</p>
+          {exclusiva && <p class="arte"><b>Arte.</b> Gravuras de Hildibrand para <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Domínio público.</p>}
+          {gravura && <p class="arte"><b>Arte.</b> {FICHA[gravura].alt}. {FICHA[gravura].origem}. Domínio público.</p>}
+        </footer>
+      </div>
+      <Painel texto={texto} prosa={prosa} total={total} temTraducao={temTraducao} heteronimoDe={autor?.data.heteronimo_de} />
+    </div>
+  </main>
+</Base>
+
+<script>
+  // Progresso: a linha que está no meio da tela. Comanda o painel e o endereço do modo livro.
+  const leitor = document.querySelector<HTMLElement>('.leitor')!;
+  const linhas = [...leitor.querySelectorAll<HTMLElement>('.verso')];
+  const totais = { v: +leitor.dataset.total!, t: linhas.filter((l) => l.id[0] === 't').length };
+  const prosa = leitor.dataset.prosa !== undefined;
+  const onde = document.getElementById('onde')!, medida = document.getElementById('medida')!;
+  const livro = document.getElementById('livro') as HTMLAnchorElement, enderecoLivro = livro.href;
+  const versoes = [...document.querySelectorAll<HTMLAnchorElement>('.versoes a')];
+
+  /** Ponto do texto que está no meio da tela: a linha e a fração da altura dela. */
+  let ancora: { linha: HTMLElement; fracao: number } | undefined;
+
+  const ler = () => {
+    const meio = innerHeight * 0.5, alto = document.documentElement.scrollHeight;
+    const cabeTudo = alto <= innerHeight + 4, fim = cabeTudo || innerHeight + scrollY >= alto - 4;
+    let atual = linhas[0];
+    if (fim) atual = linhas[linhas.length - 1];
+    else if (scrollY >= 20) for (const l of linhas) { if (l.getBoundingClientRect().top > meio) break; atual = l; }
+
+    const caixa = atual.getBoundingClientRect();
+    ancora = scrollY < 20 || !caixa.height ? undefined : { linha: atual, fracao: (meio - caixa.top) / caixa.height };
+
+    const versao = atual.id[0] as 'v' | 't', n = +atual.id.slice(1), total = totais[versao];
+    let fracao = n / total;
+    if (prosa) {
+      const irmas = linhas.filter((l) => l.id[0] === versao);
+      const topo = irmas[0].getBoundingClientRect().top, pe = irmas[irmas.length - 1].getBoundingClientRect().bottom;
+      fracao = fim ? 1 : scrollY < 20 ? 0 : Math.min(1, Math.max(0, (meio - topo) / (pe - topo)));
+    }
+    const lido = prosa ? `${Math.round(fracao * 100)}% lido` : `Verso ${n} de ${total}`;
+    onde.textContent = versao === 't' ? `Tradução: ${lido.toLowerCase()}` : lido;
+    medida.style.width = `${Math.max(1, fracao * 100)}%`;
+    livro.href = enderecoLivro + (n > 1 ? `#v${Math.min(n, totais.v)}` : '');
+    versoes.forEach((a, i) => { if ((versao === 't') === (i === 1)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  };
+  let pedido = 0;
+  addEventListener('scroll', () => { pedido ||= requestAnimationFrame(() => { pedido = 0; ler(); }); }, { passive: true });
+  addEventListener('resize', ler);
+  // trocar o tamanho da letra ou a arte muda a altura de tudo: a leitura continua no mesmo ponto.
+  // A microtarefa espera os outros ouvintes de "modo" (os degraus) e vem antes da pintura.
+  addEventListener('modo', () => queueMicrotask(() => {
+    if (ancora) {
+      const caixa = ancora.linha.getBoundingClientRect();
+      scrollBy({ top: caixa.top + caixa.height * ancora.fracao - innerHeight * 0.5, behavior: 'instant' });
+    }
+    ler();
+  }));
+
+  // as fontes e os degraus mudam a altura do texto: quem chegou por #v12 volta ao verso
+  document.fonts.ready.then(() => requestAnimationFrame(() => {
+    const chegada = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+    if (location.hash && chegada?.type === 'navigate') document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    ler();
+  }));
+  ler();
+</script>

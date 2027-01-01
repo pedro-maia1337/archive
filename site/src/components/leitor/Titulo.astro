@@ -1,0 +1,17 @@
+---
+// Título da placa. O tamanho sai do comprimento do título e da palavra mais longa (leitor.css).
+import Letras from '../Letras.astro';
+import type { Texto } from '../../lib/acervo';
+import { linguaDe, partesDoTitulo, temCirilico } from '../../lib/leitor';
+
+interface Props {
+  texto: Texto;
+}
+const { titulo, idioma } = Astro.props.texto.data;
+const { nome, aparte, aparteEmPortugues } = partesDoTitulo(titulo);
+const lang = linguaDe(nome, idioma);
+const cirilico = temCirilico(nome); // a gótica não tem cirílico
+const maior = Math.max(...nome.split(/\s+/).map((p) => p.length));
+---
+
+<h1 class:list={[{ cirilico }]} lang={lang} style={`--letras:${nome.length};--maior:${maior}`}>{cirilico ? nome : <Letras texto={nome} />}{aparte && <> <span class="aparte" lang={aparteEmPortugues ? 'pt-BR' : lang}>{aparte}</span></>}</h1>
