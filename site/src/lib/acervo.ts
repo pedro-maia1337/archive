@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { lerCorpo, textoPuro } from './texto';
 
-export const SITE = 'Acervo literário';
+export const SITE = 'Tertúlia';
 
 export type Texto = CollectionEntry<'textos'>;
 export type Autor = CollectionEntry<'autores'>;

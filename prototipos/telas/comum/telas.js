@@ -14,7 +14,7 @@ const rota=t=>t.leitor||'indice.html#'+t.id;
   const pag=document.body.dataset.tela,atual=(p)=>pag===p?'page':null;
   document.querySelector('.barra').append(
     $('nav',{class:'links','aria-label':'Principal'},$('a',{href:'../leitor/leitor.html'},'Leitura'),$('a',{href:'autores.html','aria-current':atual('autores')||(pag==='autor'?'true':null)},'Autores'),$('a',{href:'temas.html','aria-current':atual('temas')},'Temas'),$('a',{href:'indice.html','aria-current':atual('indice')},'Índice')),
-    $('a',{class:'marca',href:'inicio.html','aria-current':atual('inicio')},'Acervo literário.'),
+    $('a',{class:'marca',href:'inicio.html','aria-current':atual('inicio')},'Tertúlia.'),
     $('div',{class:'controles'},...[['menor','A−','Diminuir o texto'],['maior','A+','Aumentar o texto'],['texto','Só texto'],['noite','Noite']].map(([a,r,l])=>$('button',{type:'button','data-acao':a,'aria-label':l},r))));
   for(const h of document.querySelectorAll('[data-deriva]')){let n=0;const t=h.textContent,d=$('span',{'aria-hidden':'true'});t.split(' ').forEach((p,k)=>{if(k)d.append(' ');d.append($('span',{class:'pal'},[...p].map(c=>$('i',{style:'--i:'+n++},c))))});
     h.setAttribute('aria-label',t);h.replaceChildren(d)}

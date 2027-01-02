@@ -1,4 +1,4 @@
-# Acervo literário
+# Tertúlia
 
 Acervo online de poemas, trechos e citações de autores brasileiros e internacionais. Cada texto é lido em uma página própria, com arte inspirada no que ele diz.
 
@@ -199,7 +199,7 @@ O projeto lê arquivos `.md` guardados na máquina e mostra cada um em uma tela 
 
 ## Decisões em aberto
 
-- [x] Nome do projeto: Acervo literário
+- [x] Nome do projeto: Tertúlia
 - [x] Direção visual: combinação do impresso (B) com a arte em pontos (A)
 - [x] Temas com imagem: mar, noite, janela, flor, olhos, horas e barco
 - [ ] Quem produz as artes e quantos textos terão arte exclusiva

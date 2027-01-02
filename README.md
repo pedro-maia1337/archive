@@ -1,4 +1,4 @@
-# Acervo literário
+# Tertúlia
 
 Acervo online de poemas, trechos e citações. Cada texto é lido em uma página própria, com arte inspirada no que ele diz.
 

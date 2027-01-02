@@ -1,4 +1,4 @@
-# Design do Acervo literário
+# Design da Tertúlia
 
 Guia das telas do site. Foi tirado dos protótipos aprovados em `prototipos/`: quando este texto e um protótipo divergirem, vale o protótipo.
 
@@ -69,7 +69,7 @@ Nos títulos góticos, cada letra fica um pouco fora da linha e flutua devagar (
 
 ## Estrutura das páginas
 
-- **Barra:** 48px, fixa no topo, fundo da página e fio de 1px embaixo. Navegação à esquerda (Autores, Temas, Índice), "Acervo literário." no centro e controles à direita. Só texto, sem ícones nem caixas. A tela atual é sublinhada; ao passar o mouse, a opção ganha um fundo leve de canto arredondado; a opção ligada inverte as cores.
+- **Barra:** 48px, fixa no topo, fundo da página e fio de 1px embaixo. Navegação à esquerda (Autores, Temas, Índice), "Tertúlia." no centro e controles à direita. Só texto, sem ícones nem caixas. A tela atual é sublinhada; ao passar o mouse, a opção ganha um fundo leve de canto arredondado; a opção ligada inverte as cores.
 - **Margem lateral:** `clamp(20px, 4vw, 60px)`.
 - **Largura máxima:** 1240px para a folha do leitor, 1440px a 1700px nas outras telas.
 - **Painel lateral do leitor:** 260px, com sobre o poema, progresso, ver também e palavras.
