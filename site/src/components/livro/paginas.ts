@@ -71,8 +71,13 @@ export function criarPaginas(livro: HTMLElement) {
     ...nomes.map((n) => decodificar(`/arte/gravuras/${n}.png`).then((i) => gravuras.set(n, i))),
     ...['e', 'd'].map((l) => decodificar(`/arte/livro/pagina-${l}.webp`)),
   ]);
-  const imagens = [manuscrito, reserva, sobra].flatMap((e) => [...(e?.querySelectorAll('img') ?? [])].map((i) => i.src));
-  const mantidas = [...new Set(imagens)].map((src) => { const i = new Image(); i.src = src; i.decode().catch(() => {}); return i; });
+  const imagens = [manuscrito, reserva, sobra].flatMap((e) => [...(e?.querySelectorAll('img') ?? [])].map((i) => {
+    const leve = i.closest('picture')?.querySelector('source');
+    return leve && matchMedia(leve.media).matches ? leve.srcset : i.src;
+  }));
+  // as pranchas vêm depois do que o livro precisa para abrir
+  const mantidas: HTMLImageElement[] = [];
+  prontas.then(() => { for (const src of new Set(imagens)) { const i = new Image(); i.src = src; i.decode().catch(() => {}); mantidas.push(i); } });
 
   let paginas: Pagina[] = [], uma = false;
 

@@ -12,9 +12,10 @@ body:has(.modo-livro) { background: #0b0b0a; }
 /* a mesma barra do leitor, em negativo */
 .modo-livro .topo { position: absolute; inset: 0 0 auto; z-index: 6; display: grid; grid-template-columns: 1fr minmax(0, auto) 1fr; align-items: center; gap: 0 16px; height: 48px; padding: 0 15px; background: #0b0b0a; border-bottom: 1px solid #8a7f68; color: #ead9b8; font-size: 17px; }
 .modo-livro .topo h1 { overflow: hidden; font: 800 17px/1.5 var(--font-marca); text-overflow: ellipsis; white-space: nowrap; }
-.modo-livro .topo :is(a, button) { justify-self: start; padding: 3px 9px; color: inherit; text-decoration: none; white-space: nowrap; }
+.modo-livro .topo :is(a, button) { justify-self: start; display: inline-flex; align-items: center; height: 32px; padding: 0 10px; border-radius: var(--canto); transition: background-color .15s; color: inherit; text-decoration: none; white-space: nowrap; }
 .modo-livro .topo button { justify-self: end; }
-.modo-livro .topo :is(a, button):hover { background: #ead9b8; color: #0b0b0a; }
+@media (hover: hover) { .modo-livro .topo :is(a, button):hover { background: var(--realce); } }
+@media (pointer: coarse) { .modo-livro .topo :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; } }
 
 /* livro antigo: capa de pano, folhas desiguais e o papel real das guardas do volume de 1871 */
 .com-livro .livro { position: absolute; left: 50%; top: var(--ly); width: var(--lw); height: var(--lh); transform: translateX(-50%); z-index: 1; font-size: var(--em); perspective: 2600px; }
@@ -55,6 +56,7 @@ body:has(.modo-livro) { background: #0b0b0a; }
 .livro .pagina.e .prancha { left: -1em; right: -.2em; }
 .livro .pagina.d .prancha { left: -.3em; right: -.8em; }
 .livro .prancha > div { flex: 1; min-height: 0; border: 1.5px solid #3a281a; padding: 4px; }
+.livro .prancha picture { display: contents; }
 .livro .prancha img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; border: 1px solid #3a281a; }
 .livro .em-pontos > div { display: grid; place-items: center; }
 .livro .em-pontos img { box-sizing: content-box; width: auto; height: auto; image-rendering: pixelated; }

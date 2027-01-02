@@ -18,6 +18,9 @@
   --placa-filete: #cdc5a4;
   --placa-ponto: #c9beac;
   --escala: 1;
+  /* opções: canto e fundo ao passar o mouse; a opção ligada inverte as cores */
+  --canto: 7px;
+  --realce: color-mix(in srgb, currentColor 14%, transparent);
   color-scheme: light;
 }
 

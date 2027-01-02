@@ -1,0 +1,10 @@
+---
+// Só o miolo da abertura, sem página em volta: a tela inicial busca o do dia.
+import TextoDoDia from '../../components/inicio/TextoDoDia.astro';
+import { filaDosDias } from '../../lib/dia';
+
+export const partial = true;
+export const getStaticPaths = async () => (await filaDosDias()).map((texto, n) => ({ params: { n: String(n) }, props: { texto } }));
+---
+
+<TextoDoDia texto={Astro.props.texto} />

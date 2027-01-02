@@ -12,8 +12,9 @@ As gravuras em pontos de cada texto nascem aqui. As regras estão em `DESIGN.md`
 
 - **topo**: a cena da placa. Repete em espelho até preencher a largura, e se desfaz para cima.
 - **apaga** (em qualquer peça): tira rótulos impressos dentro do desenho. Lista de traços `[grossura, [x, y], …]`, em frações da imagem inteira.
-- **lateral**: a gravura que invade a página. O texto corre em degraus ao lado do contorno dela.
-- **segunda** e **terceira**: acompanham a continuação do original e a tradução. Opcionais.
+- **lateral**: a gravura da abertura, encostada na margem esquerda. O texto corre à direita dela, em uma coluna só.
+- **segunda** até **setima**: acompanham a continuação do original e a tradução. Opcionais, mas todo texto com mais de 34 versos pede ao menos uma, e os longos, cerca de uma a cada 35 a 50 versos. O leitor reparte as peças pelo texto, na ordem da receita.
+- Uma peça pode vir de outro texto: `"segunda": "autor/texto#lateral"`. Prefira as que têm movimento.
 - **ornamento**: a figura pequena dos dois lados do título. Opcional.
 
 ## Movimento

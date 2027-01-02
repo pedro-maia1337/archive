@@ -67,15 +67,18 @@ export function iniciarPontos() {
   };
 
   const todas = () => artes.forEach(pintar);
-  const ro = new ResizeObserver((es) => es.forEach((e) => { const a = artes.get(e.target); if (a) medir(a); }));
-  for (const cv of document.querySelectorAll<HTMLCanvasElement>('canvas[data-gravura]')) {
+  const ro = new ResizeObserver((es) => requestAnimationFrame(() => es.forEach((e) => { const a = artes.get(e.target); if (a) medir(a); })));
+  // só baixa a gravura que está na tela ou perto dela: em Temas são mais de quarenta
+  const perto = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { perto.unobserve(e.target); abrir(e.target as HTMLCanvasElement); } }), { rootMargin: '700px 0px' });
+  const abrir = (cv: HTMLCanvasElement) => {
     const img = new Image();
     img.src = `/arte/${cv.dataset.pasta ?? 'gravuras'}/${cv.dataset.gravura}.png`;
     img.decode().then(() => {
       artes.set(cv, { cv, img, dens: +(cv.dataset.densidade || 1), W: 0, H: 0, chave: '' });
       ro.observe(cv);
     }, () => {});
-  }
+  };
+  for (const cv of document.querySelectorAll<HTMLCanvasElement>('canvas[data-gravura]')) perto.observe(cv);
   let pedido = 0;
   addEventListener('scroll', () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; todas(); }); }, { passive: true });
   addEventListener('modo', todas);

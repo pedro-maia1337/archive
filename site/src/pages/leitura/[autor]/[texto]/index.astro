@@ -10,7 +10,7 @@ import Painel from '../../../../components/leitor/Painel.astro';
 import Titulo from '../../../../components/leitor/Titulo.astro';
 import Traducao from '../../../../components/leitor/Traducao.astro';
 import Versos from '../../../../components/leitor/Versos.astro';
-import { TEXTO_DO_DIA, abertura, autorDe, rota, textosPublicados, type Texto } from '../../../../lib/acervo';
+import { COM_ARTE_EXCLUSIVA, abertura, autorDe, rota, textosPublicados, type Texto } from '../../../../lib/acervo';
 import { FICHA, gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
 import { arquivoDaArte, arteDoTexto, vivaDe } from '../../../../lib/artes';
 import { creditoTraducao, ehProsa, forma, ladoDaCapitular, temCirilico, totalDe } from '../../../../lib/leitor';
@@ -31,7 +31,7 @@ const { texto } = Astro.props;
 const { data } = texto;
 const corpo = lerCorpo(texto.body);
 const prosa = ehProsa(corpo), total = totalDe(corpo.original), temTraducao = corpo.traducao.length > 0;
-const exclusiva = texto.id === TEXTO_DO_DIA;
+const exclusiva = texto.id === COM_ARTE_EXCLUSIVA;
 const arte = exclusiva ? undefined : arteDoTexto(texto.id);
 // texto ainda sem arte própria: a gravura do tema, numa prancha
 const tema = exclusiva || arte ? undefined : temaDoTexto(texto.id);
@@ -135,7 +135,7 @@ const credito = creditoTraducao(data.tradutor);
   addEventListener('scroll', () => { pedido ||= requestAnimationFrame(() => { pedido = 0; ler(); }); }, { passive: true });
   addEventListener('resize', ler);
   // trocar o tamanho da letra ou a arte muda a altura de tudo: a leitura continua no mesmo ponto.
-  // A microtarefa espera os outros ouvintes de "modo" (os degraus) e vem antes da pintura.
+  // A microtarefa espera os outros ouvintes de "modo" e vem antes da pintura.
   addEventListener('modo', () => queueMicrotask(() => {
     if (ancora) {
       const caixa = ancora.linha.getBoundingClientRect();
@@ -144,7 +144,7 @@ const credito = creditoTraducao(data.tradutor);
     ler();
   }));
 
-  // as fontes e os degraus mudam a altura do texto: quem chegou por #v12 volta ao verso
+  // as fontes mudam a altura do texto: quem chegou por #v12 volta ao verso
   document.fonts.ready.then(() => requestAnimationFrame(() => {
     const chegada = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
     if (location.hash && chegada?.type === 'navigate') document.getElementById(location.hash.slice(1))?.scrollIntoView();

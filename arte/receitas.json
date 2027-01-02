@@ -267,7 +267,8 @@
   },
   "alvares-de-azevedo/lembranca-de-morrer": {
    "topo": {"fonte":"wc:Dore The Raven 1884-15.jpg","corte":[0.01,0.24,0.98,0.34],"largura":287,"movimento":["nevoa"],"obra":"Gustave Doré, The Raven, 1884","legenda":"O cemitério ao luar","alt":"Cruzes e ciprestes contra a lua."},
-   "lateral": {"fonte":"wc:Dore The Raven 1884-15.jpg","corte":[0.01,0.05,0.98,0.88],"altura":406,"movimento":["nevoa"],"obra":"Gustave Doré, The Raven, 1884","legenda":"O cemitério ao luar","alt":"A lua nasce atrás das cruzes de um cemitério."}
+   "lateral": {"fonte":"wc:Dore The Raven 1884-15.jpg","corte":[0.01,0.05,0.98,0.88],"altura":406,"movimento":["nevoa"],"obra":"Gustave Doré, The Raven, 1884","legenda":"O cemitério ao luar","alt":"A lua nasce atrás das cruzes de um cemitério."},
+   "segunda": "edgar-allan-poe/ulalume#lateral"
   },
   "alvares-de-azevedo/pallida-a-luz-da-lampada-sombria": {
    "topo": {"fonte":"wc:Dore The Raven 1884-24.jpg","corte":[0,0.62,1,0.35],"largura":284,"ceu":0.3,"agua":true,"obra":"Gustave Doré, The Raven, 1884","legenda":"O mar sob a lua","alt":"Ondas de espuma à noite."},
@@ -279,17 +280,21 @@
   },
   "alvaro-de-campos/aniversario": {
    "topo": {"fonte":"wc:Clarence Cook, The House Beautiful. Frontispiz Ausgabe 1878.JPG","corte":[0.01,0.24,0.98,0.36],"largura":257,"sozinho":true,"ceu":0.14,"movimento":["nevoa"],"obra":"Walter Crane, em Clarence Cook, The House Beautiful, Nova York, 1878","legenda":"A mesa posta","alt":"Uma mulher põe a mesa diante da lareira."},
-   "lateral": {"fonte":"wc:Clarence Cook, The House Beautiful. Frontispiz Ausgabe 1878.JPG","corte":[0.01,0.02,0.98,0.92],"altura":448,"brilho":[0.5,0.5,0.4],"movimento":["luz"],"obra":"Walter Crane, em Clarence Cook, The House Beautiful, Nova York, 1878","legenda":"A mesa posta","alt":"Uma mulher arruma a mesa de chá numa sala cheia de louça; um gato dorme no tapete."}
+   "lateral": {"fonte":"wc:Clarence Cook, The House Beautiful. Frontispiz Ausgabe 1878.JPG","corte":[0.01,0.02,0.98,0.92],"altura":448,"brilho":[0.5,0.5,0.4],"movimento":["luz"],"obra":"Walter Crane, em Clarence Cook, The House Beautiful, Nova York, 1878","legenda":"A mesa posta","alt":"Uma mulher arruma a mesa de chá numa sala cheia de louça; um gato dorme no tapete."},
+   "segunda": "machado-de-assis/soneto-de-natal#lateral"
   },
   "alvaro-de-campos/poema-em-linha-recta": {
    "topo": {"fonte":"wc:Balli di Sfessania, Guatsetto - Mestolino. Septième numéro d'une suite de 24 pièces (Lieure 385, Meaume 645), GDUT1321.jpg","corte":[0.02,0.12,0.96,0.66],"largura":275,"isola":0.72,"ceu":0.1,"movimento":["vento"],"obra":"Jacques Callot, Balli di Sfessania, c. 1621","legenda":"Guatsetto e Mestolino","alt":"Mascarados de chapéu de pluma, curvados em reverência."},
-   "lateral": {"fonte":"wc:Balli di Sfessania, Guatsetto - Mestolino. Septième numéro d'une suite de 24 pièces (Lieure 385, Meaume 645), GDUT1321.jpg","corte":[0.02,0.12,0.44,0.66],"altura":358,"isola":0.72,"movimento":["balanco"],"obra":"Jacques Callot, Balli di Sfessania, c. 1621","legenda":"Guatsetto","alt":"Um mascarado de chapéu de pluma, curvado em reverência."}
+   "lateral": {"fonte":"wc:Balli di Sfessania, Guatsetto - Mestolino. Septième numéro d'une suite de 24 pièces (Lieure 385, Meaume 645), GDUT1321.jpg","corte":[0.02,0.12,0.44,0.66],"altura":358,"isola":0.72,"movimento":["balanco"],"obra":"Jacques Callot, Balli di Sfessania, c. 1621","legenda":"Guatsetto","alt":"Um mascarado de chapéu de pluma, curvado em reverência."},
+   "segunda": "sor-juana-ines-de-la-cruz/hombres-necios-que-acusais#lateral"
   },
   "alvaro-de-campos/tabacaria": {
    "topo": {"fonte":"ia:tableaudeparis01texi/n52","corte":[0,0.14,0.95,0.185],"largura":640,"legenda":"Os bulevares de Paris","alt":"Fachadas de uma rua movimentada, com carruagens e gente a pé."},
    "lateral": {"fonte":"wc:Gustave Doré - Ludgate Hill.jpg","corte":[0,0,1,1],"obra":"Gustave Doré, London: A Pilgrimage, 1872","legenda":"Ludgate Hill","alt":"Uma rua cheia de carroças e gente, com um comboio a passar na ponte."},
-   "segunda": {"fonte":"ia:tableaudeparis01texi/n49","corte":[0.28,0.505,0.42,0.39],"legenda":"Um frequentador do bulevar","alt":"Um homem de barba fuma um charuto, com a sombra na parede."},
-   "ornamento": {"fonte":"ia:tableaudeparis01texi/n49","corte":[0.33,0.505,0.3,0.2],"isola":0.8,"largura":70,"contorno":[[0.1,1],[0.12,0.8],[0.3,0.6],[0.25,0.2],[0.5,0],[0.72,0.1],[0.85,0.42],[0.72,0.6],[0.98,0.85],[1,1]],"legenda":"Um frequentador do bulevar"}
+   "segunda": {"fonte":"ia:tableaudeparis01texi/n49","corte":[0.28,0.505,0.42,0.39],"movimento":["nevoa"],"legenda":"Um frequentador do bulevar","alt":"Um homem de barba fuma um charuto, com a sombra na parede."},
+   "ornamento": {"fonte":"ia:tableaudeparis01texi/n49","corte":[0.33,0.505,0.3,0.2],"isola":0.8,"largura":70,"contorno":[[0.1,1],[0.12,0.8],[0.3,0.6],[0.25,0.2],[0.5,0],[0.72,0.1],[0.85,0.42],[0.72,0.6],[0.98,0.85],[1,1]],"legenda":"Um frequentador do bulevar"},
+   "terceira": "charles-baudelaire/le-gout-de-l-infini#lateral",
+   "quarta": "bocage/magro-de-olhos-azues#lateral"
   },
   "alvaro-de-campos/todas-as-cartas-de-amor": {
    "topo": {"fonte":"wc:Jonquils and English Leaves.jpg","corte":[0.02,0.1,0.54,0.3],"largura":194,"sozinho":true,"ceu":0.14,"movimento":["petalas"],"obra":"Walter Crane, A Flower Wedding, c. 1905","legenda":"A leitora","alt":"Uma mulher lê uma folha de papel sob uma árvore em flor."},
@@ -400,7 +405,8 @@
   },
   "casimiro-de-abreu/meus-oito-annos": {
    "topo": {"fonte":"wc:Praya Rodriguez.jpg","corte":[0.02,0.05,0.96,0.58],"largura":304,"movimento":["aves"],"obra":"Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835","legenda":"Praia Rodrigues","alt":"Palmeiras diante do mar e dos morros do Rio de Janeiro."},
-   "lateral": {"fonte":"wc:Praya Rodriguez.jpg","corte":[0.45,0.04,0.45,0.84],"altura":457,"movimento":["balanco"],"obra":"Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835","legenda":"Praia Rodrigues","alt":"Palmeiras altas diante do mar e dos morros."}
+   "lateral": {"fonte":"wc:Praya Rodriguez.jpg","corte":[0.45,0.04,0.45,0.84],"altura":457,"movimento":["balanco"],"obra":"Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835","legenda":"Praia Rodrigues","alt":"Palmeiras altas diante do mar e dos morros."},
+   "segunda": "vicente-de-carvalho/velho-tema-i#lateral"
   },
   "castro-alves/adormecida": {
    "topo": {"fonte":"wc:Jasmin officinale - Jasmin officinal (NYPL b14485031-1108756).tiff","corte":[0.15,0.155,0.56,0.22],"largura":239,"isola":0.85,"ceu":0.1,"movimento":["petalas"],"obra":"Pierre-Joseph Redouté, em Duhamel du Monceau, Traité des arbres et arbustes, Paris, 1801","legenda":"Jasmineiro","alt":"Flores e folhas de jasmim."},
@@ -422,7 +428,8 @@
   },
   "cesario-verde/contrariedades": {
    "topo": {"fonte":"wc:Adriaen van Ostade - Os cantores.jpg","corte":[0.12,0.38,0.84,0.34],"largura":295,"sozinho":true,"ceu":0.14,"movimento":["nevoa"],"obra":"Adriaen van Ostade, c. 1667","legenda":"À janela","alt":"Homens curvados sobre uma folha de papel, à janela."},
-   "lateral": {"fonte":"wc:Adriaen van Ostade - Os cantores.jpg","corte":[0.02,0.02,0.96,0.88],"altura":345,"movimento":["folhas"],"obra":"Adriaen van Ostade, c. 1667","legenda":"À janela","alt":"Homens à janela, curvados sobre uma folha de papel."}
+   "lateral": {"fonte":"wc:Adriaen van Ostade - Os cantores.jpg","corte":[0.02,0.02,0.96,0.88],"altura":345,"movimento":["folhas"],"obra":"Adriaen van Ostade, c. 1667","legenda":"À janela","alt":"Homens à janela, curvados sobre uma folha de papel."},
+   "segunda": "florbela-espanca/os-versos-que-te-fiz#lateral"
   },
   "cesario-verde/de-tarde": {
    "topo": {"fonte":"ia:astronomie-populaire-description-generale-.-camille-flammarion/n104","corte":[0.135,0.37,0.63,0.3],"largura":205,"legenda":"A terra dá ao homem os seus frutos","alt":"Uma mulher de saia clara e bois à sombra das árvores, à tarde.","sozinho":true,"ceu":0.1,"gama":0.7},
@@ -467,7 +474,8 @@
   },
   "cruz-e-sousa/antifona": {
    "topo": {"fonte":"wc:Choix des plus belles fleurs (Plate 104) (7851491138).jpg","corte":[0.2,0.14,0.65,0.38],"largura":184,"isola":0.9,"ceu":0.1,"movimento":["petalas","nevoa"],"obra":"Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833","legenda":"Magnólia","alt":"Flores brancas de magnólia."},
-   "lateral": {"fonte":"wc:Choix des plus belles fleurs (Plate 104) (7851491138).jpg","corte":[0.17,0.14,0.7,0.7],"altura":419,"isola":0.9,"movimento":["balanco"],"obra":"Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833","legenda":"Magnólia","alt":"Um ramo de magnólia, com a flor aberta."}
+   "lateral": {"fonte":"wc:Choix des plus belles fleurs (Plate 104) (7851491138).jpg","corte":[0.17,0.14,0.7,0.7],"altura":419,"isola":0.9,"movimento":["balanco"],"obra":"Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833","legenda":"Magnólia","alt":"Um ramo de magnólia, com a flor aberta."},
+   "segunda": "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro#lateral"
   },
   "cruz-e-sousa/carcere-das-almas": {
    "topo": {"fonte":"wc:Focillon-Piranesi p0065-Les prisons, pl 7.jpg","corte":[0.05,0.35,0.9,0.3],"largura":333,"movimento":["nevoa"],"obra":"Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761","legenda":"A ponte levadiça","alt":"Escadas e passadiços de uma prisão."},
@@ -636,7 +644,8 @@
   },
   "francois-villon/ballade-des-pendus": {
    "topo": {"fonte":"wc:Les misères et les malheurs de la guerre - 11 - La pendaison.png","corte":[0.035,0.08,0.93,0.72],"largura":420,"movimento":["chuva"],"obra":"Jacques Callot, Les Misères et les malheurs de la guerre, 1633","legenda":"La Pendaison","alt":"Enforcados numa árvore, entre soldados."},
-   "lateral": {"fonte":"wc:Les misères et les malheurs de la guerre - 11 - La pendaison.png","corte":[0.27,0.07,0.42,0.78],"altura":265,"movimento":["aves"],"obra":"Jacques Callot, Les Misères et les malheurs de la guerre, 1633","legenda":"La Pendaison","alt":"Muitos homens pendem dos galhos de uma árvore."}
+   "lateral": {"fonte":"wc:Les misères et les malheurs de la guerre - 11 - La pendaison.png","corte":[0.27,0.07,0.42,0.78],"altura":265,"movimento":["aves"],"obra":"Jacques Callot, Les Misères et les malheurs de la guerre, 1633","legenda":"La Pendaison","alt":"Muitos homens pendem dos galhos de uma árvore."},
+   "segunda": "augusto-dos-anjos/budhismo-moderno#lateral"
   },
   "franz-kafka/die-baeume": {
    "topo": {"fonte":"wc:Twee boomstammen, RP-P-1956-384.jpg","corte":[0.2,0.55,0.62,0.3],"largura":246,"ceu":0.25,"movimento":["neve"],"obra":"Xilogravura holandesa, Rijksmuseum","legenda":"Dois troncos","alt":"Troncos de árvore cravados no chão."},
@@ -730,7 +739,8 @@
   },
   "goncalves-dias/leito-de-folhas-verdes": {
    "topo": {"fonte":"wc:STERN(1862) p305 The Monkey-bread Tree.jpg","corte":[0.03,0.15,0.93,0.45],"largura":354,"movimento":["folhas"],"obra":"Walter Crane, em Laurence Sterne, 1862","legenda":"A grande árvore","alt":"A copa larga de uma árvore."},
-   "lateral": {"fonte":"wc:STERN(1862) p305 The Monkey-bread Tree.jpg","corte":[0.42,0.1,0.54,0.8],"altura":390,"movimento":["folhas"],"obra":"Walter Crane, em Laurence Sterne, 1862","legenda":"A grande árvore","alt":"Os galhos de uma árvore imensa sobre o capim alto."}
+   "lateral": {"fonte":"wc:STERN(1862) p305 The Monkey-bread Tree.jpg","corte":[0.42,0.1,0.54,0.8],"altura":390,"movimento":["folhas"],"obra":"Walter Crane, em Laurence Sterne, 1862","legenda":"A grande árvore","alt":"Os galhos de uma árvore imensa sobre o capim alto."},
+   "segunda": "castro-alves/adormecida#lateral"
   },
   "graciliano-ramos/comeco-declarando-que-me-chamo-paulo-honorio": {
    "topo": {"fonte":"wc:Portret van Nicolaas Boddink van Laer, Inventarisnummer NL-HlmNHA 53013601.JPG","corte":[0.05,0.12,0.88,0.33],"largura":280,"sozinho":true,"ceu":0.14,"movimento":["nevoa"],"obra":"Gravura holandesa, 1639","legenda":"Homem que escreve","alt":"Um homem de barba longa."},
@@ -746,11 +756,13 @@
   },
   "guerra-junqueiro/a-moleirinha": {
    "topo": {"fonte":"wc:'Around the Moon' by Bayard and Neuville 20.jpg","corte":[0.02,0.12,0.96,0.42],"largura":223,"ceu":0.2,"gama":0.8,"movimento":["nevoa"],"obra":"Émile Bayard e Alphonse de Neuville, em Jules Verne, Autour de la Lune, 1870","legenda":"O burrinho ao luar","alt":"Nuvens e lua sobre uma cabana."},
-   "lateral": {"fonte":"wc:'Around the Moon' by Bayard and Neuville 20.jpg","corte":[0.03,0.05,0.94,0.9],"altura":441,"gama":0.8,"movimento":["estrelas"],"obra":"Émile Bayard e Alphonse de Neuville, em Jules Verne, Autour de la Lune, 1870","legenda":"O burrinho ao luar","alt":"Um burrinho ao lado de um poço, sob a lua."}
+   "lateral": {"fonte":"wc:'Around the Moon' by Bayard and Neuville 20.jpg","corte":[0.03,0.05,0.94,0.9],"altura":441,"gama":0.8,"movimento":["estrelas"],"obra":"Émile Bayard e Alphonse de Neuville, em Jules Verne, Autour de la Lune, 1870","legenda":"O burrinho ao luar","alt":"Um burrinho ao lado de um poço, sob a lua."},
+   "segunda": "aleksandr-puchkin/pressagios#lateral"
   },
   "guerra-junqueiro/eiras-ao-luar": {
    "topo": {"fonte":"wc:Crépuscule - (estampe) ((3e état), Epreuve d'artiste, n°2) - C. Pissarro - btv1b6955115k.jpg","corte":[0.345,0.34,0.53,0.44],"largura":325,"movimento":["estrelas"],"obra":"Camille Pissarro, Crépuscule, c. 1879","legenda":"Crepúsculo com medas","alt":"Medas de feno à beira de um caminho."},
-   "lateral": {"fonte":"wc:Crépuscule - (estampe) ((3e état), Epreuve d'artiste, n°2) - C. Pissarro - btv1b6955115k.jpg","corte":[0.5,0.33,0.37,0.46],"altura":207,"movimento":["estrelas"],"obra":"Camille Pissarro, Crépuscule, c. 1879","legenda":"Crepúsculo com medas","alt":"Medas de feno e duas pessoas num caminho, ao anoitecer."}
+   "lateral": {"fonte":"wc:Crépuscule - (estampe) ((3e état), Epreuve d'artiste, n°2) - C. Pissarro - btv1b6955115k.jpg","corte":[0.5,0.33,0.37,0.46],"altura":207,"movimento":["estrelas"],"obra":"Camille Pissarro, Crépuscule, c. 1879","legenda":"Crepúsculo com medas","alt":"Medas de feno e duas pessoas num caminho, ao anoitecer."},
+   "segunda": "cruz-e-sousa/sinfonias-do-ocaso#lateral"
   },
   "guillaume-apollinaire/l-adieu": {
    "topo": {"fonte":"wc:Choix des plus belles fleurs (Plate 115) (7851500748).jpg","corte":[0.28,0.19,0.5,0.38],"largura":146,"isola":0.9,"ceu":0.1,"movimento":["petalas"],"obra":"Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833","legenda":"Urze","alt":"Flores de urze."},
@@ -998,7 +1010,9 @@
   },
   "mario-de-sa-carneiro/dispersao": {
    "topo": {"fonte":"wc:Piranesi Carcere XIV.JPG","corte":[0,0.2,1,0.65],"largura":304,"movimento":["nevoa"],"obra":"Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761","legenda":"O arco gótico","alt":"Escadas que se cruzam numa prisão imensa."},
-   "lateral": {"fonte":"wc:Piranesi Carcere XIV.JPG","corte":[0,0.02,0.62,0.96],"altura":353,"movimento":["nevoa"],"obra":"Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761","legenda":"O arco gótico","alt":"Escadas e arcos que se perdem uns nos outros."}
+   "lateral": {"fonte":"wc:Piranesi Carcere XIV.JPG","corte":[0,0.02,0.62,0.96],"altura":353,"movimento":["nevoa"],"obra":"Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761","legenda":"O arco gótico","alt":"Escadas e arcos que se perdem uns nos outros."},
+   "segunda": "paul-verlaine/mon-reve-familier#lateral",
+   "terceira": "cruz-e-sousa/carcere-das-almas#lateral"
   },
   "mario-de-sa-carneiro/quasi": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n104","corte":[0.05,0.2,0.9,0.16],"largura":600,"ceu":0.2,"legenda":"As aves e a altura do voo","alt":"Aves de asas abertas sobre picos altos."},
@@ -1199,7 +1213,8 @@
   },
   "tomas-antonio-gonzaga/eu-marilia-nao-sou-algum-vaqueiro": {
    "topo": {"fonte":"wc:Charles-François Daubigny, The Ford (Le Gue), 1865, NGA 41954.jpg","corte":[0.01,0.35,0.98,0.6],"largura":321,"agua":true,"obra":"Charles-François Daubigny, Le Gué, 1865","legenda":"O vau","alt":"Gado atravessa a água, sob as árvores."},
-   "lateral": {"fonte":"wc:Charles-François Daubigny, The Ford (Le Gue), 1865, NGA 41954.jpg","corte":[0.1,0.02,0.62,0.93],"altura":344,"movimento":["folhas"],"obra":"Charles-François Daubigny, Le Gué, 1865","legenda":"O vau","alt":"Uma boiada atravessa a água, sob uma grande árvore."}
+   "lateral": {"fonte":"wc:Charles-François Daubigny, The Ford (Le Gue), 1865, NGA 41954.jpg","corte":[0.1,0.02,0.62,0.93],"altura":344,"movimento":["folhas"],"obra":"Charles-François Daubigny, Le Gué, 1865","legenda":"O vau","alt":"Uma boiada atravessa a água, sob uma grande árvore."},
+   "segunda": "conceicao-evaristo/meia-lagrima#lateral"
   },
   "ugo-foscolo/a-zacinto": {
    "topo": {"fonte":"wc:Villetelle pont romain d'Ambrussum 1841 - Archives départementales de l’Hérault - FRAD034-9FI-315-00009.jpg","corte":[0.21,0.26,0.59,0.46],"largura":264,"agua":true,"obra":"Litografia francesa, 1841","legenda":"A ponte romana de Ambrussum","alt":"Uma ponte antiga em ruína, sobre a água."},
@@ -1333,7 +1348,8 @@
   },
   "alberto-caeiro/eu-nunca-guardei-rebanhos": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n497","corte":[0.364,0.097,0.322,0.808],"gira":90,"largura":550,"movimento":["vento"],"legenda":"Rebanho entre pedras, sob nuvens","alt":"Rebanho entre pedras, sob nuvens"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n337","corte":[0.157,0.223,0.755,0.569],"isola":0.86,"limpa":true,"altura":331,"movimento":["balanco"],"legenda":"Ovelhas ao pé de uma ruína","alt":"Ovelhas ao pé de uma ruína"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n337","corte":[0.157,0.223,0.755,0.569],"isola":0.86,"limpa":true,"altura":331,"movimento":["balanco"],"legenda":"Ovelhas ao pé de uma ruína","alt":"Ovelhas ao pé de uma ruína"},
+   "segunda": "antero-de-quental/na-mao-de-deus#lateral"
   },
   "alberto-caeiro/eu-queria-ter-o-tempo-e-o-sossego-suficientes": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n187","corte":[0.131,0.558,0.79,0.147],"largura":550,"agua":true,"legenda":"Barco e pérgula na beira do lago","alt":"Barco e pérgula na beira do lago"},
@@ -1441,7 +1457,8 @@
   },
   "aleksandr-puchkin/do-portugues": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n395","corte":[0.366,0.165,0.305,0.763],"gira":90,"largura":550,"agua":true,"legenda":"Rio largo ao pé das colinas","alt":"Rio largo ao pé das colinas"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n335","corte":[0.012,0.328,0.814,0.382],"gira":90,"movimento":["balanco"],"legenda":"Conversa junto ao muro do jardim","alt":"Conversa junto ao muro do jardim"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n335","corte":[0.012,0.328,0.814,0.382],"gira":90,"movimento":["balanco"],"legenda":"Conversa junto ao muro do jardim","alt":"Conversa junto ao muro do jardim"},
+   "segunda": "cruz-e-sousa/sinfonias-do-ocaso#lateral"
   },
   "aleksandr-puchkin/dom-inutil": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n61","corte":[0.285,0.149,0.298,0.747],"gira":90,"largura":550,"agua":true,"movimento":["nevoa"],"legenda":"Lago escuro sob a montanha","alt":"Lago escuro sob a montanha"},
@@ -1481,11 +1498,13 @@
   },
   "aleksandr-puchkin/o-antchar": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n165","corte":[0.315,0.089,0.359,0.822],"gira":270,"largura":550,"movimento":["areia"],"legenda":"Miragem e caravana no deserto","alt":"Miragem e caravana no deserto"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n141","corte":[0.153,0.088,0.746,0.739],"movimento":["vento"],"legenda":"Galhos trançados de árvores mortas","alt":"Galhos trançados de árvores mortas"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n141","corte":[0.153,0.088,0.746,0.739],"movimento":["vento"],"legenda":"Galhos trançados de árvores mortas","alt":"Galhos trançados de árvores mortas"},
+   "segunda": "carlos-drummond-de-andrade/transfiguracao#lateral"
   },
   "aleksandr-puchkin/o-cavaleiro-pobre": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n118","corte":[0.277,0.103,0.316,0.792],"gira":90,"largura":550,"movimento":["nevoa"],"legenda":"Castelo em ruína sob nuvens pesadas","alt":"Castelo em ruína sob nuvens pesadas"},
-   "lateral": {"fonte":"ia:lesfleursanime01gran/n187","corte":[0.102,0.057,0.773,0.738],"isola":0.9,"altura":435,"movimento":["folhas"],"legenda":"Ramo de louro com escudo e espada","alt":"Ramo de louro com escudo e espada"}
+   "lateral": {"fonte":"ia:lesfleursanime01gran/n187","corte":[0.102,0.057,0.773,0.738],"isola":0.9,"altura":435,"movimento":["folhas"],"legenda":"Ramo de louro com escudo e espada","alt":"Ramo de louro com escudo e espada"},
+   "segunda": "antero-de-quental/o-palacio-da-ventura#lateral"
   },
   "aleksandr-puchkin/o-demonio": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n135","corte":[0.384,0.103,0.316,0.792],"gira":90,"largura":550,"movimento":["folhas"],"legenda":"Bosque de faias antigas, com ovelhas","alt":"Bosque de faias antigas, com ovelhas"},
@@ -1549,11 +1568,14 @@
   },
   "alvaro-de-campos/adiamento": {
    "topo": {"fonte":"ia:tableaudeparis01texi/n20","corte":[0.011,0.511,0.956,0.182],"largura":550,"legenda":"Cartaz de teatro com a multidão em cena","alt":"Cartaz de teatro com a multidão em cena"},
-   "lateral": {"fonte":"ia:tableaudeparis01texi/n20","corte":[0.011,0.123,0.956,0.638],"isola":0.86,"limpa":true,"altura":287,"legenda":"Cartaz de teatro com a multidão em cena","alt":"Cartaz de teatro com a multidão em cena"}
+   "lateral": {"fonte":"ia:tableaudeparis01texi/n20","corte":[0.011,0.123,0.956,0.638],"isola":0.86,"limpa":true,"altura":287,"legenda":"Cartaz de teatro com a multidão em cena","alt":"Cartaz de teatro com a multidão em cena"},
+   "segunda": "gustave-flaubert/un-chaudron-fele#lateral"
   },
   "alvaro-de-campos/afinal-a-melhor-maneira-de-viajar-e-sentir": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n494","corte":[0.473,0.081,0.335,0.838],"gira":90,"largura":550,"agua":true,"legenda":"Navio a vela diante de um rochedo","alt":"Navio a vela diante de um rochedo"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n494","corte":[0.056,0.304,0.835,0.392],"gira":90,"movimento":["agua"],"legenda":"Navio a vela diante de um rochedo","alt":"Navio a vela diante de um rochedo"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n494","corte":[0.056,0.304,0.835,0.392],"gira":90,"movimento":["agua"],"legenda":"Navio a vela diante de um rochedo","alt":"Navio a vela diante de um rochedo"},
+   "segunda": "oswald-de-andrade/falacao#lateral",
+   "terceira": "olavo-bilac/via-lactea-xiii#lateral"
   },
   "alvaro-de-campos/ah-como-outrora-era-outra-a-que-eu-nao": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n424","corte":[0.079,0.594,0.787,0.147],"largura":550,"legenda":"Padre junto às colunas da cripta","alt":"Padre junto às colunas da cripta"},
@@ -1565,7 +1587,8 @@
   },
   "alvaro-de-campos/ah-perante-esta-unica-realidade-que-e-o-misterio": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n68","corte":[0.076,0.629,0.789,0.147],"largura":550,"agua":true,"legenda":"Fenda funda entre paredões, sobre o mar","alt":"Fenda funda entre paredões, sobre o mar"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n68","corte":[0.076,0.108,0.789,0.792],"isola":0.86,"limpa":true,"altura":435,"movimento":["agua"],"legenda":"Fenda funda entre paredões, sobre o mar","alt":"Fenda funda entre paredões, sobre o mar"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n68","corte":[0.076,0.108,0.789,0.792],"isola":0.86,"limpa":true,"altura":435,"movimento":["agua"],"legenda":"Fenda funda entre paredões, sobre o mar","alt":"Fenda funda entre paredões, sobre o mar"},
+   "segunda": "friedrich-nietzsche/chaos-in-sich-haben#lateral"
   },
   "alvaro-de-campos/ah-que-extraordinario": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n418","corte":[0.192,0.668,0.595,0.111],"largura":550,"legenda":"Portão esculpido com cavalos na rua","alt":"Portão esculpido com cavalos na rua"},
@@ -1613,7 +1636,8 @@
   },
   "alvaro-de-campos/esta-velha-angustia": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n349","corte":[0.156,0.632,0.685,0.127],"largura":550,"legenda":"Mulheres num beco escuro de Roma","alt":"Mulheres num beco escuro de Roma"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n349","corte":[0.156,0.104,0.685,0.677],"legenda":"Mulheres num beco escuro de Roma","alt":"Mulheres num beco escuro de Roma"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n349","corte":[0.156,0.104,0.685,0.677],"legenda":"Mulheres num beco escuro de Roma","alt":"Mulheres num beco escuro de Roma"},
+   "segunda": "william-shakespeare/tomorrow-and-tomorrow#lateral"
   },
   "alvaro-de-campos/estou-cansado-e-claro": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n497","corte":[0.404,0.097,0.322,0.808],"gira":90,"largura":550,"movimento":["vento"],"legenda":"Rebanho entre pedras, sob nuvens","alt":"Rebanho entre pedras, sob nuvens"},
@@ -1625,7 +1649,8 @@
   },
   "alvaro-de-campos/grandes-sao-os-desertos-e-tudo-e-deserto": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n118","corte":[0.013,0.663,0.918,0.15],"largura":550,"movimento":["areia","estrelas"],"legenda":"Paisagem da Lua, de pedra e sombra","alt":"Paisagem da Lua, de pedra e sombra"},
-   "lateral": {"fonte":"ia:atmosphere00flamiala/n118","corte":[0.013,0.089,0.918,0.8],"movimento":["areia","estrelas"],"legenda":"Paisagem da Lua, de pedra e sombra","alt":"Paisagem da Lua, de pedra e sombra"}
+   "lateral": {"fonte":"ia:atmosphere00flamiala/n118","corte":[0.013,0.089,0.918,0.8],"movimento":["areia","estrelas"],"legenda":"Paisagem da Lua, de pedra e sombra","alt":"Paisagem da Lua, de pedra e sombra"},
+   "segunda": "euclides-da-cunha/o-sertanejo-e-antes-de-tudo-um-forte#lateral"
   },
   "alvaro-de-campos/ha-tantos-deuses": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n303","corte":[0.142,0.522,0.771,0.144],"largura":550,"legenda":"Túmulo real de mármore na igreja","alt":"Túmulo real de mármore na igreja"},
@@ -1689,11 +1714,13 @@
   },
   "alvaro-de-campos/sao-poucos-os-momentos-de-prazer-na-vida": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n335","corte":[0.303,0.126,0.314,0.785],"gira":90,"largura":550,"movimento":["balanco"],"legenda":"Conversa junto ao muro do jardim","alt":"Conversa junto ao muro do jardim"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n41","corte":[0.093,0.231,0.723,0.569],"isola":0.86,"limpa":true,"altura":346,"movimento":["balanco"],"legenda":"Grupo à sombra de um carvalho enorme","alt":"Grupo à sombra de um carvalho enorme"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n41","corte":[0.093,0.231,0.723,0.569],"isola":0.86,"limpa":true,"altura":346,"movimento":["balanco"],"legenda":"Grupo à sombra de um carvalho enorme","alt":"Grupo à sombra de um carvalho enorme"},
+   "segunda": "ricardo-reis/quer-pouco#lateral"
   },
   "alvaro-de-campos/sou-eu-eu-mesmo-tal-qual-resultei-de-tudo": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n94","corte":[0.093,0.608,0.762,0.142],"largura":550,"movimento":["balanco"],"legenda":"Casas entre árvores e jardins","alt":"Casas entre árvores e jardins"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n382","corte":[0.164,0.177,0.678,0.554],"isola":0.86,"limpa":true,"altura":360,"movimento":["balanco"],"legenda":"Casa de madeira com varanda","alt":"Casa de madeira com varanda"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n382","corte":[0.164,0.177,0.678,0.554],"isola":0.86,"limpa":true,"altura":360,"movimento":["balanco"],"legenda":"Casa de madeira com varanda","alt":"Casa de madeira com varanda"},
+   "segunda": "fernando-pessoa/eu-amo-tudo-o-que-foi#lateral"
   },
   "alvaro-de-campos/ver-as-coisas-ate-ao-fundo": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n359","corte":[0.351,0.134,0.301,0.755],"gira":90,"largura":550,"agua":true,"legenda":"Arcos de pedra cavados pelo mar","alt":"Arcos de pedra cavados pelo mar"},
@@ -1705,7 +1732,8 @@
   },
   "arthur-rimbaud/chanson-de-la-plus-haute-tour": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n225","corte":[0.41,0.074,0.337,0.845],"gira":90,"largura":550,"agua":true,"legenda":"Ponte de pedra junto a uma grande árvore","alt":"Ponte de pedra junto a uma grande árvore"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n477","corte":[0.114,0.112,0.792,0.783],"movimento":["agua"],"legenda":"Torre redonda em ruína, à beira d’água","alt":"Torre redonda em ruína, à beira d’água"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n477","corte":[0.114,0.112,0.792,0.783],"movimento":["agua"],"legenda":"Torre redonda em ruína, à beira d’água","alt":"Torre redonda em ruína, à beira d’água"},
+   "segunda": "edna-st-vincent-millay/afternoon-on-a-hill#lateral"
   },
   "arthur-rimbaud/fleurs": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n21","corte":[0.398,0.103,0.314,0.785],"gira":90,"largura":550,"agua":true,"legenda":"Castelo entre árvores, à beira do lago","alt":"Castelo entre árvores, à beira do lago"},
@@ -1741,7 +1769,8 @@
   },
   "bertolt-brecht/an-die-nachgeborenen": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n232","corte":[0.052,0.563,0.762,0.142],"largura":550,"agua":true,"movimento":["nevoa"],"legenda":"Torre do Parlamento sobre o Tâmisa, com barcos","alt":"Torre do Parlamento sobre o Tâmisa, com barcos"},
-   "lateral": {"fonte":"ia:atmosphere00flamiala/n401","corte":[0.126,0.233,0.772,0.673],"movimento":["chuva"],"legenda":"Chuva forte sobre a cidade","alt":"Chuva forte sobre a cidade"}
+   "lateral": {"fonte":"ia:atmosphere00flamiala/n401","corte":[0.126,0.233,0.772,0.673],"movimento":["chuva"],"legenda":"Chuva forte sobre a cidade","alt":"Chuva forte sobre a cidade"},
+   "segunda": "gerard-manley-hopkins/carrion-comfort#lateral"
   },
   "bertolt-brecht/auf-einen-chinesischen-teewurzellowen": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n215","corte":[0.143,0.353,0.792,0.147],"largura":550,"movimento":["folhas"],"legenda":"Samambaias e pedras no chão da mata","alt":"Samambaias e pedras no chão da mata"},
@@ -1801,7 +1830,8 @@
   },
   "bertolt-brecht/vom-armen-b-b": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n391","corte":[0.149,0.572,0.781,0.145],"largura":550,"movimento":["nevoa"],"legenda":"Pico de montanha acima dos pinheiros","alt":"Pico de montanha acima dos pinheiros"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n387","corte":[0.126,0.238,0.795,0.562],"isola":0.86,"limpa":true,"altura":311,"movimento":["agua"],"legenda":"Água escura no fundo da mata","alt":"Água escura no fundo da mata"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n387","corte":[0.126,0.238,0.795,0.562],"isola":0.86,"limpa":true,"altura":311,"movimento":["agua"],"legenda":"Água escura no fundo da mata","alt":"Água escura no fundo da mata"},
+   "segunda": "virginia-woolf/a-luminous-halo#lateral"
   },
   "bertolt-brecht/von-allen-werken": {
    "topo": "pedro-kilkerry/taca#topo",
@@ -1809,7 +1839,9 @@
   },
   "bertolt-brecht/von-der-kindsmorderin-marie-farrar": {
    "topo": "bertolt-brecht/der-radwechsel#topo",
-   "lateral": "alvaro-de-campos/comeco-a-conhecer-me-nao-existo#lateral"
+   "lateral": "alvaro-de-campos/comeco-a-conhecer-me-nao-existo#lateral",
+   "segunda": "marcel-proust/longtemps-je-me-suis-couche#lateral",
+   "terceira": "james-joyce/snow-was-general-all-over-ireland#lateral"
   },
   "boris-pasternak/a-morte-do-poeta": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n49","corte":[0.126,0.489,0.466,0.087],"largura":550,"legenda":"Homem ao pé de uma escadaria de pedra","alt":"Homem ao pé de uma escadaria de pedra"},
@@ -1825,7 +1857,10 @@
   },
   "boris-pasternak/de-1905": {
    "topo": "aleksandr-puchkin/para#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n263","corte":[0.163,0.108,0.765,0.758],"movimento":["agua"],"legenda":"O farol de Eddystone na tempestade","alt":"O farol de Eddystone na tempestade"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n263","corte":[0.163,0.108,0.765,0.758],"movimento":["agua"],"legenda":"O farol de Eddystone na tempestade","alt":"O farol de Eddystone na tempestade"},
+   "segunda": "louise-labe/je-vis-je-meurs#lateral",
+   "terceira": "lautreamont/vieil-ocean#lateral",
+   "quarta": "olavo-bilac/as-ondas#lateral"
   },
   "boris-pasternak/definicao-de-poesia": {
    "topo": "aleksandr-puchkin/pressagios#topo",
@@ -1917,7 +1952,8 @@
   },
   "carlos-drummond-de-andrade/a-semana-foi-assim": {
    "topo": "emily-dickinson/fame-is-a-bee#topo",
-   "lateral": "edgar-allan-poe/a-dream#lateral"
+   "lateral": "edgar-allan-poe/a-dream#lateral",
+   "segunda": "edgar-allan-poe/evening-star#lateral"
   },
   "carlos-drummond-de-andrade/alem-da-terra-alem-do-ceu": {
    "topo": "edgar-allan-poe/dreams#topo",
@@ -1989,7 +2025,8 @@
   },
   "carlos-drummond-de-andrade/eterno": {
    "topo": "edgar-allan-poe/israfel#topo",
-   "lateral": "fernando-pessoa/a-noite-vai-alta#lateral"
+   "lateral": "fernando-pessoa/a-noite-vai-alta#lateral",
+   "segunda": "lautreamont/vieil-ocean#lateral"
   },
   "carlos-drummond-de-andrade/eu-quisera-ver-o-mundo": {
    "topo": "alberto-caeiro/se-depois-de-eu-morrer-quiserem-escrever-a-minha#topo",
@@ -2057,7 +2094,8 @@
   },
   "carlos-drummond-de-andrade/papinho-lirico-no-dia-dos-namorados": {
    "topo": "fernando-pessoa/ah-como-eu-quereria#topo",
-   "lateral": "francois-villon/ballade-des-menus-propos#lateral"
+   "lateral": "francois-villon/ballade-des-menus-propos#lateral",
+   "segunda": "edgar-allan-poe/hymn-to-aristogeiton-and-harmodius#lateral"
   },
   "carlos-drummond-de-andrade/poema-culinario": {
    "topo": "gerard-de-nerval/artemis#topo",
@@ -2137,11 +2175,13 @@
   },
   "carlos-marighella/canto-da-terra": {
    "topo": "alberto-caeiro/dizem-que-em-cada-coisa-uma-coisa-oculta-mora#topo",
-   "lateral": "william-blake/the-little-black-boy#lateral"
+   "lateral": "william-blake/the-little-black-boy#lateral",
+   "segunda": "joseph-conrad/going-up-that-river#lateral"
   },
   "carlos-marighella/capoeira": {
    "topo": "alvaro-de-campos/sou-eu-eu-mesmo-tal-qual-resultei-de-tudo#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n164","corte":[0.045,0.278,0.792,0.373],"gira":90,"legenda":"Entrada larga de uma caverna, com pessoas","alt":"Entrada larga de uma caverna, com pessoas"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n164","corte":[0.045,0.278,0.792,0.373],"gira":90,"legenda":"Entrada larga de uma caverna, com pessoas","alt":"Entrada larga de uma caverna, com pessoas"},
+   "segunda": "goncalves-dias/i-juca-pirama-x#lateral"
   },
   "carlos-marighella/confraternizacao": {
    "topo": "ricardo-reis/floresce-em-ti-o-magna-terra-em-cores#topo",
@@ -2149,7 +2189,8 @@
   },
   "carlos-marighella/fernando-de-noronha": {
    "topo": "edgar-allan-poe/the-haunted-palace#topo",
-   "lateral": "alvaro-de-campos/afinal-a-melhor-maneira-de-viajar-e-sentir#lateral"
+   "lateral": "alvaro-de-campos/afinal-a-melhor-maneira-de-viajar-e-sentir#lateral",
+   "segunda": "sara-teasdale/i-am-not-yours#lateral"
   },
   "carlos-marighella/liberdade": {
    "topo": "ricardo-reis/que-mais-que-um-ludo-ou-jogo-e-a#topo",
@@ -2217,7 +2258,9 @@
   },
   "charles-baudelaire/le-gout-de-l-infini": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n63","corte":[0.057,0.494,0.907,0.149],"largura":550,"legenda":"Estudioso curvado sobre um aparelho","alt":"Estudioso curvado sobre um aparelho"},
-   "lateral": {"fonte":"ia:lesfleursanime01gran/n84","corte":[0.024,0.157,0.829,0.607],"isola":0.9,"altura":347,"movimento":["nevoa"],"legenda":"A planta do tabaco, com cachimbos e fumaça","alt":"A planta do tabaco, com cachimbos e fumaça"}
+   "lateral": {"fonte":"ia:lesfleursanime01gran/n84","corte":[0.024,0.157,0.829,0.607],"isola":0.9,"altura":347,"movimento":["nevoa"],"legenda":"A planta do tabaco, com cachimbos e fumaça","alt":"A planta do tabaco, com cachimbos e fumaça"},
+   "segunda": "charles-baudelaire/le-lethe#lateral",
+   "terceira": "gregorio-de-matos/nasce-o-sol#lateral"
   },
   "charles-baudelaire/le-lethe": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n229","corte":[0.404,0.059,0.359,0.897],"gira":90,"largura":550,"agua":true,"legenda":"Grandes árvores junto à lagoa","alt":"Grandes árvores junto à lagoa"},
@@ -2229,7 +2272,8 @@
   },
   "charles-baudelaire/les-litanies-de-satan": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n496","corte":[0.16,0.615,0.73,0.136],"largura":550,"movimento":["nevoa","brasas"],"legenda":"Homem na beira da cratera do Vesúvio","alt":"Homem na beira da cratera do Vesúvio"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n496","corte":[0.297,0.413,0.455,0.45],"movimento":["nevoa","brasas"],"legenda":"Homem na beira da cratera do Vesúvio","alt":"Homem na beira da cratera do Vesúvio"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n496","corte":[0.297,0.413,0.455,0.45],"movimento":["nevoa","brasas"],"legenda":"Homem na beira da cratera do Vesúvio","alt":"Homem na beira da cratera do Vesúvio"},
+   "segunda": "gerard-de-nerval/anteros#lateral"
   },
   "charles-baudelaire/les-yeux-de-berthe": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n366","corte":[0.055,0.406,0.793,0.148],"largura":550,"agua":true,"legenda":"Gruta de estalactites sobre a água","alt":"Gruta de estalactites sobre a água"},
@@ -2265,19 +2309,23 @@
   },
   "charles-bukowski/confissao": {
    "topo": "fernando-pessoa/a-noite#topo",
-   "lateral": "oscar-wilde/fantaisies-decoratives#lateral"
+   "lateral": "oscar-wilde/fantaisies-decoratives#lateral",
+   "segunda": "william-butler-yeats/when-you-are-old#lateral"
   },
   "charles-bukowski/encurralado": {
    "topo": "ricardo-reis/se-em-verdade-nao-sabes#topo",
-   "lateral": "edgar-allan-poe/silence#lateral"
+   "lateral": "edgar-allan-poe/silence#lateral",
+   "segunda": "jose-asuncion-silva/nocturno#lateral"
   },
   "charles-bukowski/entao-queres-ser-um-escritor": {
    "topo": "fernando-pessoa/ah-a-antiga-cancao#topo",
-   "lateral": "edgar-allan-poe/sonnet-to-science#lateral"
+   "lateral": "edgar-allan-poe/sonnet-to-science#lateral",
+   "segunda": "graciliano-ramos/comeco-declarando-que-me-chamo-paulo-honorio#lateral"
   },
   "charles-bukowski/o-passaro-azul": {
    "topo": "alberto-caeiro/nunca-sei-como-e-que-se-pode-achar-um#topo",
-   "lateral": "charles-baudelaire/sed-non-satiata#lateral"
+   "lateral": "charles-baudelaire/sed-non-satiata#lateral",
+   "segunda": "william-blake/the-blossom#lateral"
   },
   "charles-bukowski/poema-nos-meus-43-anos": {
    "topo": "ricardo-reis/vivem-em-nos-inumeros#topo",
@@ -2289,7 +2337,8 @@
   },
   "charles-bukowski/um-poema-de-amor": {
    "topo": "alvaro-de-campos/eu-eu-mesmo#topo",
-   "lateral": "alberto-caeiro/talvez-quem-ve-bem-nao-sirva-para-sentir#lateral"
+   "lateral": "alberto-caeiro/talvez-quem-ve-bem-nao-sirva-para-sentir#lateral",
+   "segunda": "dino-campana/la-chimera#lateral"
   },
   "charles-bukowski/uma-palavrinha-sobre-os-fazedores-de-poemas-rapidos-e": {
    "topo": "william-shakespeare/sonnet-15#topo",
@@ -2309,7 +2358,8 @@
   },
   "conceicao-evaristo/de-mae": {
    "topo": "alberto-caeiro/para-alem-da-curva-da-estrada#topo",
-   "lateral": "olavo-bilac/maternidade#lateral"
+   "lateral": "olavo-bilac/maternidade#lateral",
+   "segunda": "pierre-de-ronsard/quand-vous-serez-bien-vieille#lateral"
   },
   "conceicao-evaristo/do-fogo-que-em-mim-arde": {
    "topo": "alvaro-de-campos/que-somos-nos#topo",
@@ -2353,7 +2403,8 @@
   },
   "conceicao-evaristo/meu-rosario": {
    "topo": "arthur-rimbaud/l-etoile-a-pleure-rose#topo",
-   "lateral": "edgar-allan-poe/a-paean#lateral"
+   "lateral": "edgar-allan-poe/a-paean#lateral",
+   "segunda": "machado-de-assis/circulo-vicioso#lateral"
   },
   "conceicao-evaristo/para-a-menina": {
    "topo": "william-shakespeare/sonnet-23#topo",
@@ -2381,7 +2432,8 @@
   },
   "edgar-allan-poe/a-paean": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n284","corte":[0.061,0.587,0.796,0.148],"largura":550,"legenda":"Túmulos esculpidos dentro da igreja","alt":"Túmulos esculpidos dentro da igreja"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n111","corte":[0.158,0.146,0.763,0.746],"isola":0.86,"limpa":true,"altura":430,"legenda":"Mulheres ajoelhadas diante de um túmulo","alt":"Mulheres ajoelhadas diante de um túmulo"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n111","corte":[0.158,0.146,0.763,0.746],"isola":0.86,"limpa":true,"altura":430,"legenda":"Mulheres ajoelhadas diante de um túmulo","alt":"Mulheres ajoelhadas diante de um túmulo"},
+   "segunda": "edgar-allan-poe/song-i-saw-thee-on-thy-bridal-day#lateral"
   },
   "edgar-allan-poe/alone": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n77","corte":[0.148,0.487,0.759,0.142],"largura":550,"agua":true,"legenda":"Corredeira ao pé da montanha","alt":"Corredeira ao pé da montanha"},
@@ -2409,7 +2461,9 @@
   },
   "edgar-allan-poe/for-annie": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n164","corte":[0.33,0.679,0.554,0.103],"largura":550,"movimento":["folhas"],"legenda":"Sol entre os pinheiros, no caminho","alt":"Sol entre os pinheiros, no caminho"},
-   "lateral": {"fonte":"ia:lesfleursanime01gran/n51","corte":[0.147,0.18,0.618,0.538],"isola":0.9,"altura":412,"movimento":["petalas"],"legenda":"O amor-perfeito, dama pensativa","alt":"O amor-perfeito, dama pensativa"}
+   "lateral": {"fonte":"ia:lesfleursanime01gran/n51","corte":[0.147,0.18,0.618,0.538],"isola":0.9,"altura":412,"movimento":["petalas"],"legenda":"O amor-perfeito, dama pensativa","alt":"O amor-perfeito, dama pensativa"},
+   "segunda": "garcilaso-de-la-vega/en-tanto-que-de-rosa-y-azucena#lateral",
+   "terceira": "lord-byron/she-walks-in-beauty#lateral"
   },
   "edgar-allan-poe/hymn-to-aristogeiton-and-harmodius": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n300","corte":[0.072,0.265,0.762,0.142],"largura":550,"movimento":["nevoa"],"legenda":"Castelo no alto de uma colina","alt":"Castelo no alto de uma colina"},
@@ -2417,7 +2471,8 @@
   },
   "edgar-allan-poe/israfel": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n472","corte":[0.068,0.449,0.82,0.134],"largura":550,"movimento":["estrelas"],"legenda":"Aurora boreal sobre a mata","alt":"Aurora boreal sobre a mata"},
-   "lateral": {"fonte":"ia:quarlesemblems00quar/n265","corte":[0.1,0.1,0.82,0.79],"isola":0.8,"altura":435,"movimento":["estrelas"],"legenda":"Anjo criança toca uma harpa em forma de coração","alt":"Anjo criança toca uma harpa em forma de coração"}
+   "lateral": {"fonte":"ia:quarlesemblems00quar/n265","corte":[0.1,0.1,0.82,0.79],"isola":0.8,"altura":435,"movimento":["estrelas"],"legenda":"Anjo criança toca uma harpa em forma de coração","alt":"Anjo criança toca uma harpa em forma de coração"},
+   "segunda": "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro#lateral"
   },
   "edgar-allan-poe/lenore": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n185","corte":[0.114,0.444,0.816,0.152],"largura":550,"legenda":"Capela de colunas esculpidas, com uma figura sentada","alt":"Capela de colunas esculpidas, com uma figura sentada"},
@@ -2445,19 +2500,28 @@
   },
   "edgar-allan-poe/tamerlane": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n181","corte":[0.283,0.134,0.317,0.792],"gira":90,"largura":550,"movimento":["nevoa"],"legenda":"Aldeia e ponte ao pé das montanhas","alt":"Aldeia e ponte ao pé das montanhas"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n376","corte":[0.219,0.092,0.466,0.462],"movimento":["nevoa"],"legenda":"Castelo na crista do morro","alt":"Castelo na crista do morro"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n376","corte":[0.219,0.092,0.466,0.462],"movimento":["nevoa"],"legenda":"Castelo na crista do morro","alt":"Castelo na crista do morro"},
+   "segunda": "victor-hugo/a-mon-ami-s-b#lateral",
+   "terceira": "charles-baudelaire/l-ennemi#lateral",
+   "quarta": "jose-saramago/cavalaria#lateral",
+   "quinta": "fiodor-tiutchev/silentium#lateral",
+   "sexta": "william-blake/mock-on-mock-on-voltaire-rousseau#lateral"
   },
   "edgar-allan-poe/the-bells": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n469","corte":[0.211,0.111,0.317,0.792],"gira":90,"largura":550,"legenda":"Praça com mercado e fonte","alt":"Praça com mercado e fonte"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n420","corte":[0.055,0.208,0.831,0.646],"isola":0.86,"limpa":true,"altura":341,"movimento":["aves"],"legenda":"Catedral de torres altas entre árvores","alt":"Catedral de torres altas entre árvores"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n420","corte":[0.055,0.208,0.831,0.646],"isola":0.86,"limpa":true,"altura":341,"movimento":["aves"],"legenda":"Catedral de torres altas entre árvores","alt":"Catedral de torres altas entre árvores"},
+   "segunda": "aleksandr-puchkin/a-carta-incinerada#lateral",
+   "terceira": "olavo-bilac/os-sinos#lateral"
   },
   "edgar-allan-poe/the-coliseum": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n350","corte":[0.05,0.481,0.83,0.154],"largura":550,"movimento":["morcegos"],"legenda":"As ruínas do Coliseu","alt":"As ruínas do Coliseu"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n341","corte":[0.142,0.089,0.75,0.741],"legenda":"Colunas e muro do templo antigo, em Roma","alt":"Colunas e muro do templo antigo, em Roma"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n341","corte":[0.142,0.089,0.75,0.741],"legenda":"Colunas e muro do templo antigo, em Roma","alt":"Colunas e muro do templo antigo, em Roma"},
+   "segunda": "bertolt-brecht/fragen-eines-lesenden-arbeiters#lateral"
   },
   "edgar-allan-poe/the-conqueror-worm": {
    "topo": {"fonte":"ia:tableaudeparis01texi/n64","corte":[0,0.441,0.978,0.182],"largura":550,"legenda":"Sala de teatro cheia","alt":"Sala de teatro cheia"},
-   "lateral": {"fonte":"ia:tableaudeparis01texi/n118","corte":[0,0.162,1,0.654],"isola":0.86,"limpa":true,"altura":287,"legenda":"Palco e plateia de um teatro vazio","alt":"Palco e plateia de um teatro vazio"}
+   "lateral": {"fonte":"ia:tableaudeparis01texi/n118","corte":[0,0.162,1,0.654],"isola":0.86,"limpa":true,"altura":287,"legenda":"Palco e plateia de um teatro vazio","alt":"Palco e plateia de um teatro vazio"},
+   "segunda": "augusto-dos-anjos/psychologia-de-um-vencido#lateral"
   },
   "edgar-allan-poe/the-happiest-day-the-happiest-hour": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n491","corte":[0.125,0.169,0.774,0.144],"largura":550,"movimento":["nevoa"],"legenda":"Montanhas e lago vistos do alto","alt":"Montanhas e lago vistos do alto"},
@@ -2465,7 +2529,8 @@
   },
   "edgar-allan-poe/the-haunted-palace": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n87","corte":[0.369,0.111,0.307,0.77],"gira":90,"largura":550,"agua":true,"legenda":"Castelo refletido no lago","alt":"Castelo refletido no lago"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n331","corte":[0.192,0.164,0.686,0.68],"movimento":["estrelas"],"legenda":"Escadaria diante de um palácio, ao anoitecer","alt":"Escadaria diante de um palácio, ao anoitecer"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n331","corte":[0.192,0.164,0.686,0.68],"movimento":["estrelas"],"legenda":"Escadaria diante de um palácio, ao anoitecer","alt":"Escadaria diante de um palácio, ao anoitecer"},
+   "segunda": "gerard-de-nerval/le-reve-est-une-seconde-vie#lateral"
   },
   "edgar-allan-poe/the-lake": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n454","corte":[0.409,0.111,0.31,0.778],"gira":90,"largura":550,"agua":true,"legenda":"Ilha de árvores no meio do lago","alt":"Ilha de árvores no meio do lago"},
@@ -2481,11 +2546,13 @@
   },
   "edgar-allan-poe/to-helen-i-saw-thee-once": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n65","corte":[0.12,0.411,0.796,0.148],"largura":550,"movimento":["estrelas"],"legenda":"Arco coberto de hera num jardim, sob a lua","alt":"Arco coberto de hera num jardim, sob a lua"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n363","corte":[0.111,0.08,0.801,0.792],"movimento":["vento"],"legenda":"Figura num jardim de ciprestes","alt":"Figura num jardim de ciprestes"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n363","corte":[0.111,0.08,0.801,0.792],"movimento":["vento"],"legenda":"Figura num jardim de ciprestes","alt":"Figura num jardim de ciprestes"},
+   "segunda": "fernando-pessoa/a-lembrada-cancao#lateral"
   },
   "edgar-allan-poe/to-isadore": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n330","corte":[0.136,0.452,0.691,0.129],"largura":550,"movimento":["balanco"],"legenda":"Casa grande entre árvores, à beira de um caminho","alt":"Casa grande entre árvores, à beira de um caminho"},
-   "lateral": {"fonte":"ia:lesfleursanime02gran/n177","corte":[0.147,0.134,0.74,0.568],"isola":0.9,"altura":368,"movimento":["agua","petalas"],"legenda":"O lilás, dama à beira do riacho","alt":"O lilás, dama à beira do riacho"}
+   "lateral": {"fonte":"ia:lesfleursanime02gran/n177","corte":[0.147,0.134,0.74,0.568],"isola":0.9,"altura":368,"movimento":["agua","petalas"],"legenda":"O lilás, dama à beira do riacho","alt":"O lilás, dama à beira do riacho"},
+   "segunda": "eduard-moerike/er-ists#lateral"
   },
   "edgar-allan-poe/to-marie-louise": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n395","corte":[0.403,0.165,0.305,0.763],"gira":90,"largura":550,"agua":true,"legenda":"Rio largo ao pé das colinas","alt":"Rio largo ao pé das colinas"},
@@ -2501,7 +2568,9 @@
   },
   "edgar-allan-poe/ulalume": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n387","corte":[0.126,0.501,0.795,0.148],"largura":550,"agua":true,"legenda":"Água escura no fundo da mata","alt":"Água escura no fundo da mata"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n500","corte":[0.537,0.326,0.367,0.362],"movimento":["vento"],"legenda":"Túmulo antigo ao pé do cipreste","alt":"Túmulo antigo ao pé do cipreste"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n500","corte":[0.537,0.326,0.367,0.362],"movimento":["vento"],"legenda":"Túmulo antigo ao pé do cipreste","alt":"Túmulo antigo ao pé do cipreste"},
+   "segunda": "ricardo-reis/amo-o-que-vejo-porque-deixarei#lateral",
+   "terceira": "rainer-maria-rilke/herbst#lateral"
   },
   "emily-dickinson/a-dimple-in-the-tomb": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n341","corte":[0.168,0.541,0.757,0.141],"largura":550,"movimento":["balanco"],"legenda":"Ruínas de um castelo com uma grande árvore","alt":"Ruínas de um castelo com uma grande árvore"},
@@ -2697,7 +2766,8 @@
   },
   "fernando-pessoa/a-fuga": {
    "topo": "william-shakespeare/sonnet-28#topo",
-   "lateral": "edgar-allan-poe/to-helen#lateral"
+   "lateral": "edgar-allan-poe/to-helen#lateral",
+   "segunda": "paul-verlaine/mon-reve-familier#lateral"
   },
   "fernando-pessoa/a-lembrada-cancao": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n16","corte":[0.16,0.38,0.739,0.137],"largura":550,"agua":true,"legenda":"Ponte de madeira junto a um prédio antigo","alt":"Ponte de madeira junto a um prédio antigo"},
@@ -2717,7 +2787,8 @@
   },
   "fernando-pessoa/a-noite-e-calma-o-ar-e-grave": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n235","corte":[0.146,0.579,0.77,0.143],"largura":550,"agua":true,"legenda":"Barcas paradas no rio, entre salgueiros","alt":"Barcas paradas no rio, entre salgueiros"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n197","corte":[0.258,0.1,0.539,0.534],"movimento":["agua","estrelas"],"legenda":"Castelo sobre o lago, à noite","alt":"Castelo sobre o lago, à noite"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n197","corte":[0.258,0.1,0.539,0.534],"movimento":["agua","estrelas"],"legenda":"Castelo sobre o lago, à noite","alt":"Castelo sobre o lago, à noite"},
+   "segunda": "luis-de-camoes/alma-minha-gentil#lateral"
   },
   "fernando-pessoa/a-noite-vai-alta": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n189","corte":[0.342,0.089,0.319,0.8],"gira":90,"largura":550,"agua":true,"movimento":["aves"],"legenda":"Grande rochedo no mar, com barcos","alt":"Grande rochedo no mar, com barcos"},
@@ -2753,7 +2824,9 @@
   },
   "fernando-pessoa/amei-te-e-por-te-amar": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n7","corte":[0.334,0.103,0.314,0.785],"gira":90,"largura":550,"agua":true,"legenda":"Castelo na rocha, batido pelas ondas","alt":"Castelo na rocha, batido pelas ondas"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n383","corte":[0.163,0.106,0.762,0.755],"movimento":["agua"],"legenda":"Rochedo em forma de cabeça diante do mar","alt":"Rochedo em forma de cabeça diante do mar"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n383","corte":[0.163,0.106,0.762,0.755],"movimento":["agua"],"legenda":"Rochedo em forma de cabeça diante do mar","alt":"Rochedo em forma de cabeça diante do mar"},
+   "segunda": "antero-de-quental/oceano-nox#lateral",
+   "terceira": "alvares-de-azevedo/pallida-a-luz-da-lampada-sombria#lateral"
   },
   "fernando-pessoa/antigona": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n307","corte":[0.16,0.615,0.774,0.144],"largura":550,"movimento":["morcegos"],"legenda":"Arcos partidos de uma igreja em ruínas","alt":"Arcos partidos de uma igreja em ruínas"},
@@ -2793,7 +2866,8 @@
   },
   "francois-villon/ballade-de-la-grosse-margot": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n472","corte":[0.154,0.337,0.719,0.134],"largura":550,"legenda":"Mercado entre casas e torres medievais","alt":"Mercado entre casas e torres medievais"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n472","corte":[0.289,0.16,0.448,0.443],"legenda":"Mercado entre casas e torres medievais","alt":"Mercado entre casas e torres medievais"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n472","corte":[0.289,0.16,0.448,0.443],"legenda":"Mercado entre casas e torres medievais","alt":"Mercado entre casas e torres medievais"},
+   "segunda": "aleksandr-puchkin/a-uva#lateral"
   },
   "francois-villon/ballade-des-dames-du-temps-jadis": {
    "topo": "francisca-julia/inverno#topo",
@@ -2809,15 +2883,18 @@
   },
   "francois-villon/ballade-du-concours-de-blois": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n223","corte":[0.182,0.62,0.725,0.135],"largura":550,"agua":true,"legenda":"Cascata que desce entre árvores","alt":"Cascata que desce entre árvores"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n75","corte":[0.093,0.1,0.816,0.808],"isola":0.86,"limpa":true,"altura":435,"movimento":["agua"],"legenda":"Queda d’água num paredão coberto de plantas","alt":"Queda d’água num paredão coberto de plantas"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n75","corte":[0.093,0.1,0.816,0.808],"isola":0.86,"limpa":true,"altura":435,"movimento":["agua"],"legenda":"Queda d’água num paredão coberto de plantas","alt":"Queda d’água num paredão coberto de plantas"},
+   "segunda": "friedrich-hoelderlin/haelfte-des-lebens#lateral"
   },
   "francois-villon/ballade-en-reagal-en-arsenic-rocher": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n364","corte":[0.066,0.304,0.762,0.142],"largura":550,"agua":true,"legenda":"Rochedo inclinado sobre o mar","alt":"Rochedo inclinado sobre o mar"},
-   "lateral": {"fonte":"ia:quarlesemblems00quar/n19","corte":[0.1,0.1,0.82,0.79],"isola":0.8,"altura":429,"legenda":"Serpente enrolada num coração","alt":"Serpente enrolada num coração"}
+   "lateral": {"fonte":"ia:quarlesemblems00quar/n19","corte":[0.1,0.1,0.82,0.79],"isola":0.8,"altura":429,"legenda":"Serpente enrolada num coração","alt":"Serpente enrolada num coração"},
+   "segunda": "machado-de-assis/uma-creatura#lateral"
   },
   "francois-villon/epitre-a-mes-amis": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n513","corte":[0.483,0.103,0.316,0.792],"gira":90,"largura":550,"movimento":["nevoa"],"legenda":"Castelo no alto do morro, com cavaleiros","alt":"Castelo no alto do morro, com cavaleiros"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n82","corte":[0.11,0.089,0.774,0.766],"movimento":["balanco"],"legenda":"Escada de pedra que sobe até a torre","alt":"Escada de pedra que sobe até a torre"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n82","corte":[0.11,0.089,0.774,0.766],"movimento":["balanco"],"legenda":"Escada de pedra que sobe até a torre","alt":"Escada de pedra que sobe até a torre"},
+   "segunda": "oscar-wilde/suffering-is-one-very-long-moment#lateral"
   },
   "gerard-de-nerval/anteros": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n177","corte":[0.137,0.647,0.793,0.147],"largura":550,"agua":true,"legenda":"Cachoeira alta entre pinheiros","alt":"Cachoeira alta entre pinheiros"},
@@ -2885,7 +2962,8 @@
   },
   "gerard-manley-hopkins/the-leaden-echo-and-the-golden-echo": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n329","corte":[0.455,0.677,0.471,0.088],"largura":550,"agua":true,"movimento":["nevoa"],"legenda":"Cascata entre montanhas","alt":"Cascata entre montanhas"},
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n330","corte":[0.365,0.331,0.459,0.453],"movimento":["agua"],"legenda":"Cascata fina num paredão","alt":"Cascata fina num paredão"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n330","corte":[0.365,0.331,0.459,0.453],"movimento":["agua"],"legenda":"Cascata fina num paredão","alt":"Cascata fina num paredão"},
+   "segunda": "oscar-wilde/desespoir#lateral"
   },
   "gerard-manley-hopkins/the-windhover": {
    "topo": "rainer-maria-rilke/in-wachsenden-ringen#topo",
@@ -2893,7 +2971,13 @@
   },
   "gerard-manley-hopkins/the-wreck-of-the-deutschland": {
    "topo": "stephane-mallarme/brise-marine#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n263","corte":[0.163,0.108,0.765,0.758],"movimento":["neve","agua"],"legenda":"O farol de Eddystone na tempestade","alt":"O farol de Eddystone na tempestade"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n263","corte":[0.163,0.108,0.765,0.758],"movimento":["neve","agua"],"legenda":"O farol de Eddystone na tempestade","alt":"O farol de Eddystone na tempestade"},
+   "segunda": "pedro-kilkerry/nao-sei-da-causa#lateral",
+   "terceira": "luis-de-camoes/busque-amor-novas-artes#lateral",
+   "quarta": "luis-de-camoes/erros-meus#lateral",
+   "quinta": "machado-de-assis/circulo-vicioso#lateral",
+   "sexta": "charles-baudelaire/l-ennemi#lateral",
+   "setima": "gregorio-de-matos/nasce-o-sol#lateral"
   },
   "gerard-manley-hopkins/thou-art-indeed-just-lord": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n223","corte":[0.177,0.539,0.747,0.139],"largura":550,"movimento":["vento"],"legenda":"Árvore caída entre pedras","alt":"Árvore caída entre pedras"},
@@ -3109,7 +3193,8 @@
   },
   "manuel-bandeira/a-rosa": {
    "topo": "aleksandr-puchkin/na-estepe-do-mundo-triste-e-infinita#topo",
-   "lateral": "ricardo-reis/dois-e-o-prazer-gozar-e-o-goza-lo#lateral"
+   "lateral": "ricardo-reis/dois-e-o-prazer-gozar-e-o-goza-lo#lateral",
+   "segunda": "william-blake/the-sick-rose#lateral"
   },
   "manuel-bandeira/a-sombra-das-araucarias": {
    "topo": "victor-hugo/unite#topo",
@@ -3217,7 +3302,8 @@
   },
   "manuel-bandeira/o-inutil-luar": {
    "topo": "bertolt-brecht/auf-einen-chinesischen-teewurzellowen#topo",
-   "lateral": "edgar-allan-poe/the-haunted-palace#lateral"
+   "lateral": "edgar-allan-poe/the-haunted-palace#lateral",
+   "segunda": "gerard-manley-hopkins/that-nature-is-a-heraclitean-fire-and-of-the#lateral"
   },
   "manuel-bandeira/o-martelo": {
    "topo": "johann-wolfgang-von-goethe/rezensent#topo",
@@ -3229,7 +3315,8 @@
   },
   "manuel-bandeira/presepe": {
    "topo": "charles-baudelaire/un-hemisphere-dans-une-chevelure#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n282","corte":[0.192,0.146,0.526,0.521],"movimento":["folhas"],"legenda":"Mulher sob os arcos de um claustro","alt":"Mulher sob os arcos de um claustro"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n282","corte":[0.192,0.146,0.526,0.521],"movimento":["folhas"],"legenda":"Mulher sob os arcos de um claustro","alt":"Mulher sob os arcos de um claustro"},
+   "segunda": "gregorio-de-matos/pequei-senhor#lateral"
   },
   "manuel-bandeira/versos-de-natal": {
    "topo": "aleksandr-puchkin/l#topo",
@@ -3249,7 +3336,8 @@
   },
   "maria-firmina-dos-reis/meditacao": {
    "topo": "alvares-de-azevedo/pallida-a-luz-da-lampada-sombria#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n82","corte":[0.056,0.315,0.803,0.377],"gira":90,"movimento":["agua"],"legenda":"Falésia e ondas","alt":"Falésia e ondas"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n82","corte":[0.056,0.315,0.803,0.377],"gira":90,"movimento":["agua"],"legenda":"Falésia e ondas","alt":"Falésia e ondas"},
+   "segunda": "edgar-allan-poe/annabel-lee#segunda"
   },
   "maria-firmina-dos-reis/nas-praias-do-cuman": {
    "topo": "jose-de-alencar/verdes-mares-bravios#topo",
@@ -3257,7 +3345,8 @@
   },
   "maria-firmina-dos-reis/o-meu-desejo": {
    "topo": "aleksandr-puchkin/do-portugues#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n454","corte":[0.182,0.168,0.679,0.671],"legenda":"Figura diante do pórtico da igreja","alt":"Figura diante do pórtico da igreja"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n454","corte":[0.182,0.168,0.679,0.671],"legenda":"Figura diante do pórtico da igreja","alt":"Figura diante do pórtico da igreja"},
+   "segunda": "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro#lateral"
   },
   "maria-firmina-dos-reis/seu-nome": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n196","corte":[0.05,0.618,0.801,0.149],"largura":550,"movimento":["vento"],"legenda":"Pinheiro inclinado sobre a baía, com viajantes","alt":"Pinheiro inclinado sobre a baía, com viajantes"},
@@ -3301,7 +3390,8 @@
   },
   "olavo-bilac/beijo-eterno": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n140","corte":[0.014,0.667,0.972,0.159],"largura":550,"movimento":["estrelas"],"legenda":"Arco da lua sobre um castelo, à noite","alt":"Arco da lua sobre um castelo, à noite"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n327","corte":[0.078,0.33,0.771,0.363],"gira":90,"movimento":["balanco"],"legenda":"Escadaria e terraço de um jardim","alt":"Escadaria e terraço de um jardim"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n327","corte":[0.078,0.33,0.771,0.363],"gira":90,"movimento":["balanco"],"legenda":"Escadaria e terraço de um jardim","alt":"Escadaria e terraço de um jardim"},
+   "segunda": "luis-de-camoes/ines-de-castro#lateral"
   },
   "olavo-bilac/cancao": {
    "topo": "james-joyce/and-yes-i-said-yes#topo",
@@ -3349,7 +3439,9 @@
   },
   "olavo-bilac/satania": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n327","corte":[0.307,0.119,0.313,0.785],"gira":90,"largura":550,"movimento":["balanco"],"legenda":"Escadaria e terraço de um jardim","alt":"Escadaria e terraço de um jardim"},
-   "lateral": {"fonte":"ia:lesfleursanime01gran/n392","corte":[0.147,0.28,0.696,0.468],"isola":0.9,"altura":318,"movimento":["nevoa"],"legenda":"A malva, dama que serve remédios","alt":"A malva, dama que serve remédios"}
+   "lateral": {"fonte":"ia:lesfleursanime01gran/n392","corte":[0.147,0.28,0.696,0.468],"isola":0.9,"altura":318,"movimento":["nevoa"],"legenda":"A malva, dama que serve remédios","alt":"A malva, dama que serve remédios"},
+   "segunda": "florbela-espanca/os-versos-que-te-fiz#lateral",
+   "terceira": "dino-campana/la-chimera#lateral"
   },
   "olavo-bilac/solitudo": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n512","corte":[0.088,0.407,0.807,0.15],"largura":550,"movimento":["areia"],"legenda":"Cavaleiros na praia, sob as nuvens","alt":"Cavaleiros na praia, sob as nuvens"},
@@ -3369,7 +3461,8 @@
   },
   "oscar-wilde/fantaisies-decoratives": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n340","corte":[0.061,0.593,0.804,0.149],"largura":550,"agua":true,"legenda":"Chafariz no parque","alt":"Chafariz no parque"},
-   "lateral": {"fonte":"ia:lesfleursanime01gran/n99","corte":[0.158,0.142,0.796,0.576],"isola":0.9,"altura":343,"movimento":["petalas"],"legenda":"A tulipa, dama de vestido listrado","alt":"A tulipa, dama de vestido listrado"}
+   "lateral": {"fonte":"ia:lesfleursanime01gran/n99","corte":[0.158,0.142,0.796,0.576],"isola":0.9,"altura":343,"movimento":["petalas"],"legenda":"A tulipa, dama de vestido listrado","alt":"A tulipa, dama de vestido listrado"},
+   "segunda": "paul-verlaine/clair-de-lune#lateral"
   },
   "oscar-wilde/flower-of-love": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n191","corte":[0.483,0.112,0.326,0.815],"gira":90,"largura":550,"agua":true,"legenda":"Barco puxado na areia, com montanhas ao fundo","alt":"Barco puxado na areia, com montanhas ao fundo"},
@@ -3465,7 +3558,8 @@
   },
   "ricardo-reis/mestre-sao-placidas": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n31","corte":[0.117,0.569,0.713,0.133],"largura":550,"movimento":["folhas"],"legenda":"Carvalho velho junto à água","alt":"Carvalho velho junto à água"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n184","corte":[0.118,0.125,0.717,0.711],"movimento":["agua"],"legenda":"Castelo acima do rio, com pescadores","alt":"Castelo acima do rio, com pescadores"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n184","corte":[0.118,0.125,0.717,0.711],"movimento":["agua"],"legenda":"Castelo acima do rio, com pescadores","alt":"Castelo acima do rio, com pescadores"},
+   "segunda": "ruben-dario/cancion-de-otono-en-primavera#lateral"
   },
   "ricardo-reis/nada-fica-de-nada-nada-somos": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n306","corte":[0.341,0.097,0.322,0.808],"gira":90,"largura":550,"movimento":["folhas"],"legenda":"Arcos de um claustro em ruínas","alt":"Arcos de um claustro em ruínas"},
@@ -3541,15 +3635,18 @@
   },
   "sylvia-plath/40-graus-de-febre": {
    "topo": "charles-baudelaire/le-rebelle#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n495","corte":[0.36,0.09,0.353,0.349],"movimento":["nevoa"],"legenda":"O Vesúvio visto da encosta","alt":"O Vesúvio visto da encosta"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n495","corte":[0.36,0.09,0.353,0.349],"movimento":["nevoa"],"legenda":"O Vesúvio visto da encosta","alt":"O Vesúvio visto da encosta"},
+   "segunda": "aleksandr-puchkin/a-carta-incinerada#lateral"
   },
   "sylvia-plath/a-chegada-da-caixa-de-abelhas": {
    "topo": "gerard-manley-hopkins/i-wake-and-feel-the-fell-of-dark#topo",
-   "lateral": "william-shakespeare/sonnet-27#lateral"
+   "lateral": "william-shakespeare/sonnet-27#lateral",
+   "segunda": "marcel-proust/longtemps-je-me-suis-couche#lateral"
   },
   "sylvia-plath/a-coragem-de-calar": {
    "topo": "william-blake/the-argument-the-marriage-of-heaven-and-hell#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n497","corte":[0.09,0.314,0.792,0.373],"gira":90,"movimento":["vento"],"legenda":"Rebanho entre pedras, sob nuvens","alt":"Rebanho entre pedras, sob nuvens"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n497","corte":[0.09,0.314,0.792,0.373],"gira":90,"movimento":["vento"],"legenda":"Rebanho entre pedras, sob nuvens","alt":"Rebanho entre pedras, sob nuvens"},
+   "segunda": "augusto-dos-anjos/psychologia-de-um-vencido#lateral"
   },
   "sylvia-plath/a-lua-e-o-teixo": {
    "topo": "edgar-allan-poe/romance#topo",
@@ -3565,7 +3662,8 @@
   },
   "sylvia-plath/as-tulipas": {
    "topo": "aleksandr-puchkin/a-tchaadaev#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n508","corte":[0.045,0.304,0.835,0.392],"gira":90,"movimento":["balanco"],"legenda":"Terraço com plantas sobre o mar","alt":"Terraço com plantas sobre o mar"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n508","corte":[0.045,0.304,0.835,0.392],"gira":90,"movimento":["balanco"],"legenda":"Terraço com plantas sobre o mar","alt":"Terraço com plantas sobre o mar"},
+   "segunda": "james-joyce/snow-was-general-all-over-ireland#lateral"
   },
   "sylvia-plath/asilo-de-velhas": {
    "topo": "johann-wolfgang-von-goethe/mignon#topo",
@@ -3589,7 +3687,8 @@
   },
   "sylvia-plath/elmo": {
    "topo": "ricardo-reis/enquanto-eu-vir-o-sol-doirar-as-folhas#topo",
-   "lateral": "william-blake/the-human-abstract#lateral"
+   "lateral": "william-blake/the-human-abstract#lateral",
+   "segunda": "antero-de-quental/mors-amor#lateral"
   },
   "sylvia-plath/espelho": {
    "topo": "ricardo-reis/lenta-descansa-a-onda-que-a-mare-deixa#topo",
@@ -3601,15 +3700,19 @@
   },
   "sylvia-plath/lady-lazarus": {
    "topo": "charles-baudelaire/l-etranger#topo",
-   "lateral": "charles-baudelaire/un-cabaret-folatre-sur-la-route-de-bruxelles-a#lateral"
+   "lateral": "charles-baudelaire/un-cabaret-folatre-sur-la-route-de-bruxelles-a#lateral",
+   "segunda": "martim-codax/ondas-do-mar-de-vigo#lateral"
   },
   "sylvia-plath/lesbos": {
    "topo": "aleksandr-puchkin/o-tu-e-o-vos#topo",
-   "lateral": "william-shakespeare/sonnet-138#lateral"
+   "lateral": "william-shakespeare/sonnet-138#lateral",
+   "segunda": "ricardo-reis/cada-coisa-a-seu-tempo-tem-seu-tempo#lateral",
+   "terceira": "gerard-manley-hopkins/that-nature-is-a-heraclitean-fire-and-of-the#lateral"
   },
   "sylvia-plath/medusa": {
    "topo": "ricardo-reis/manha-que-raias-sem-olhar-a-mim#topo",
-   "lateral": "william-shakespeare/sonnet-65#lateral"
+   "lateral": "william-shakespeare/sonnet-65#lateral",
+   "segunda": "camilo-pessanha/singra-o-navio#lateral"
   },
   "sylvia-plath/mulher-esteril": {
    "topo": "alberto-caeiro/nao-basta-abrir-a-janela#topo",
@@ -3649,11 +3752,13 @@
   },
   "sylvia-plath/tulipas": {
    "topo": "aleksandr-puchkin/versos-compostos-durante-uma-noite-de-insonia#topo",
-   "lateral": "fernando-pessoa/aquele-breve-sorriso#lateral"
+   "lateral": "fernando-pessoa/aquele-breve-sorriso#lateral",
+   "segunda": "mikhail-lermontov/a-vela#lateral"
   },
   "victor-hugo/a-mon-ami-s-b": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n391","corte":[0.149,0.423,0.781,0.145],"largura":550,"movimento":["nevoa"],"legenda":"Pico de montanha acima dos pinheiros","alt":"Pico de montanha acima dos pinheiros"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n375","corte":[0.229,0.134,0.711,0.705],"movimento":["aves"],"legenda":"Águias em volta de um penhasco","alt":"Águias em volta de um penhasco"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n375","corte":[0.229,0.134,0.711,0.705],"movimento":["aves"],"legenda":"Águias em volta de um penhasco","alt":"Águias em volta de um penhasco"},
+   "segunda": "edgar-allan-poe/a-dream#lateral"
   },
   "victor-hugo/clair-de-lune": {
    "topo": "giacomo-leopardi/alla-luna#topo",
@@ -3693,7 +3798,8 @@
   },
   "vinicius-de-moraes/a-cidade-antiga": {
    "topo": "olavo-bilac/ciclo#topo",
-   "lateral": "marina-tsvetaieva/do-ciclo-louvor-de-afrodite#lateral"
+   "lateral": "marina-tsvetaieva/do-ciclo-louvor-de-afrodite#lateral",
+   "segunda": "oscar-wilde/impressions#lateral"
   },
   "vinicius-de-moraes/a-ponte-de-van-gogh": {
    "topo": "ricardo-reis/nao-quero-recordar-nem-conhecer-me#topo",
@@ -3701,7 +3807,8 @@
   },
   "vinicius-de-moraes/a-que-ha-de-vir": {
    "topo": "edgar-allan-poe/alone#topo",
-   "lateral": "maria-firmina-dos-reis/uma-tarde-no-cuman#lateral"
+   "lateral": "maria-firmina-dos-reis/uma-tarde-no-cuman#lateral",
+   "segunda": "lord-byron/she-walks-in-beauty#lateral"
   },
   "vinicius-de-moraes/a-rosa-de-hiroxima": {
    "topo": "edgar-allan-poe/to-not-long-ago-the-writer-of-these-lines#topo",
@@ -3717,7 +3824,8 @@
   },
   "vinicius-de-moraes/balada-da-praia-do-vidigal": {
    "topo": "ricardo-reis/ninguem-a-outro-ama-senao-que-ama#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n321","corte":[0.045,0.323,0.782,0.368],"gira":90,"movimento":["agua"],"legenda":"O monte São Miguel, na Cornualha, com gente na praia","alt":"O monte São Miguel, na Cornualha, com gente na praia"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n321","corte":[0.045,0.323,0.782,0.368],"gira":90,"movimento":["agua"],"legenda":"O monte São Miguel, na Cornualha, com gente na praia","alt":"O monte São Miguel, na Cornualha, com gente na praia"},
+   "segunda": "almeida-garrett/barca-bella#lateral"
   },
   "vinicius-de-moraes/bom-dia-tristeza": {
    "topo": "victor-hugo/reverie#topo",
@@ -3729,7 +3837,9 @@
   },
   "vinicius-de-moraes/elegia-ao-primeiro-amigo": {
    "topo": "gerard-manley-hopkins/thou-art-indeed-just-lord#topo",
-   "lateral": "edgar-allan-poe/to-marie-louise#lateral"
+   "lateral": "edgar-allan-poe/to-marie-louise#lateral",
+   "segunda": "jose-asuncion-silva/nocturno#lateral",
+   "terceira": "francesco-petrarca/solo-et-pensoso#lateral"
   },
   "vinicius-de-moraes/grande-paixao": {
    "topo": "maria-firmina-dos-reis/seu-nome#topo",
@@ -3745,7 +3855,8 @@
   },
   "vinicius-de-moraes/mistico": {
    "topo": "edgar-allan-poe/song-i-saw-thee-on-thy-bridal-day#topo",
-   "lateral": "gerard-de-nerval/artemis#lateral"
+   "lateral": "gerard-de-nerval/artemis#lateral",
+   "segunda": "william-butler-yeats/he-wishes-for-the-cloths-of-heaven#lateral"
   },
   "vinicius-de-moraes/mormaco": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n511","corte":[0.099,0.644,0.819,0.153],"largura":550,"agua":true,"legenda":"Ponte de pedra ao pé das montanhas","alt":"Ponte de pedra ao pé das montanhas"},
@@ -3757,7 +3868,11 @@
   },
   "vinicius-de-moraes/o-operario-em-construcao": {
    "topo": "william-blake/the-blossom#topo",
-   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n77","corte":[0.089,0.357,0.74,0.348],"gira":90,"movimento":["balanco"],"legenda":"Casas ao pé de um paredão coberto de mata","alt":"Casas ao pé de um paredão coberto de mata"}
+   "lateral": {"fonte":"ia:picturesqueeurop02tayl/n77","corte":[0.089,0.357,0.74,0.348],"gira":90,"movimento":["balanco"],"legenda":"Casas ao pé de um paredão coberto de mata","alt":"Casas ao pé de um paredão coberto de mata"},
+   "segunda": "virginia-woolf/a-luminous-halo#lateral",
+   "terceira": "rainer-maria-rilke/um-eines-verses-willen#lateral",
+   "quarta": "victor-hugo/soleils-couchants-vi#lateral",
+   "quinta": "gregorio-de-matos/nasce-o-sol#lateral"
   },
   "vinicius-de-moraes/o-poeta": {
    "topo": "william-blake/infant-joy#topo",
@@ -3769,7 +3884,8 @@
   },
   "vinicius-de-moraes/o-unico-caminho": {
    "topo": "edgar-allan-poe/a-paean#topo",
-   "lateral": "gerard-manley-hopkins/patience-hard-thing#lateral"
+   "lateral": "gerard-manley-hopkins/patience-hard-thing#lateral",
+   "segunda": "marina-tsvetaieva/do-ciclo-louvor-de-afrodite#lateral"
   },
   "vinicius-de-moraes/o-vale-do-paraiso": {
    "topo": "william-blake/the-clod-and-the-pebble#topo",
@@ -3781,11 +3897,13 @@
   },
   "vinicius-de-moraes/patria-minha": {
    "topo": "ricardo-reis/no-magno-dia-ate-os-sons-sao-claros#topo",
-   "lateral": "aleksandr-puchkin/o-demonio#lateral"
+   "lateral": "aleksandr-puchkin/o-demonio#lateral",
+   "segunda": "oswald-de-andrade/escapulario#lateral"
   },
   "vinicius-de-moraes/pelos-caminhos-da-vida": {
    "topo": "emily-dickinson/there-is-a-word#topo",
-   "lateral": "alberto-caeiro/para-alem-da-curva-da-estrada#lateral"
+   "lateral": "alberto-caeiro/para-alem-da-curva-da-estrada#lateral",
+   "segunda": "mikhail-lermontov/saio-sozinho-para-a-estrada#lateral"
   },
   "vinicius-de-moraes/primavera": {
    "topo": "victor-hugo/l-enfance#topo",
@@ -3873,7 +3991,8 @@
   },
   "vinicius-de-moraes/um-beijo": {
    "topo": "fernando-pessoa/a-ceifeira#topo",
-   "lateral": "aleksandr-puchkin/l#lateral"
+   "lateral": "aleksandr-puchkin/l#lateral",
+   "segunda": "dante-alighieri/francesca-da-rimini#lateral"
   },
   "vinicius-de-moraes/variacao-sobre-um-soneto-de-shakespeare": {
    "topo": "william-blake/the-divine-image#topo",
@@ -3893,7 +4012,8 @@
   },
   "william-blake/auguries-of-innocence": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n127","corte":[0.175,0.518,0.682,0.127],"largura":550,"movimento":["balanco"],"legenda":"Grande árvore com cervos na clareira","alt":"Grande árvore com cervos na clareira"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n135","corte":[0.101,0.31,0.803,0.378],"gira":90,"movimento":["folhas"],"legenda":"Bosque de faias antigas, com ovelhas","alt":"Bosque de faias antigas, com ovelhas"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n135","corte":[0.101,0.31,0.803,0.378],"gira":90,"movimento":["folhas"],"legenda":"Bosque de faias antigas, com ovelhas","alt":"Bosque de faias antigas, com ovelhas"},
+   "segunda": "william-blake/the-blossom#lateral"
   },
   "william-blake/earth-s-answer": {
    "topo": "emily-dickinson/as-if-the-sea-should-part#topo",
@@ -3933,11 +4053,14 @@
   },
   "william-blake/of-the-sleep-of-ulro-jerusalem": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n187","corte":[0.101,0.459,0.843,0.138],"largura":550,"movimento":["estrelas","cadentes"],"legenda":"Bólide cruza o céu sobre os viajantes","alt":"Bólide cruza o céu sobre os viajantes"},
-   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n175","corte":[0.308,0.372,0.539,0.254],"gira":90,"movimento":["nevoa"],"legenda":"Cidade de torres e telhados vista do alto","alt":"Cidade de torres e telhados vista do alto"}
+   "lateral": {"fonte":"ia:picturesqueeurop01tayl/n175","corte":[0.308,0.372,0.539,0.254],"gira":90,"movimento":["nevoa"],"legenda":"Cidade de torres e telhados vista do alto","alt":"Cidade de torres e telhados vista do alto"},
+   "segunda": "walt-whitman/when-i-heard-the-learn-d-astronomer#lateral"
   },
   "william-blake/proverbs-of-hell-the-marriage-of-heaven-and-hell": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n460","corte":[0.084,0.347,0.771,0.144],"largura":550,"movimento":["balanco"],"legenda":"Gente descansa no vale, sob uma árvore","alt":"Gente descansa no vale, sob uma árvore"},
-   "lateral": "william-blake/the-tyger#lateral"
+   "lateral": "william-blake/the-tyger#lateral",
+   "segunda": "victor-hugo/a-mon-ami-s-b#lateral",
+   "terceira": "antero-de-quental/na-mao-de-deus#lateral"
   },
   "william-blake/song-how-sweet-i-roam-d-from-field-to": {
    "topo": {"fonte":"ia:picturesqueeurop01tayl/n525","corte":[0.137,0.439,0.659,0.123],"largura":550,"movimento":["balanco"],"legenda":"Campo com gado, visto entre duas árvores","alt":"Campo com gado, visto entre duas árvores"},
@@ -3993,7 +4116,8 @@
   },
   "william-blake/the-prolific-and-the-devouring": {
    "topo": {"fonte":"ia:atmosphere00flamiala/n367","corte":[0.046,0.461,0.929,0.152],"largura":550,"movimento":["chuva","brasas"],"legenda":"Raio derruba a árvore na mata","alt":"Raio derruba a árvore na mata"},
-   "lateral": {"fonte":"ia:quarlesemblems00quar/n59","corte":[0.1,0.1,0.82,0.79],"isola":0.8,"altura":435,"movimento":["brasas"],"legenda":"Criança sobre o globo, puxado por um touro e um porco","alt":"Criança sobre o globo, puxado por um touro e um porco"}
+   "lateral": {"fonte":"ia:quarlesemblems00quar/n59","corte":[0.1,0.1,0.82,0.79],"isola":0.8,"altura":435,"movimento":["brasas"],"legenda":"Criança sobre o globo, puxado por um touro e um porco","alt":"Criança sobre o globo, puxado por um touro e um porco"},
+   "segunda": "louise-labe/je-vis-je-meurs#lateral"
   },
   "william-blake/the-voice-of-the-devil-the-marriage-of-heaven": {
    "topo": {"fonte":"ia:picturesqueeurop02tayl/n496","corte":[0.16,0.66,0.73,0.136],"largura":550,"movimento":["nevoa","brasas"],"legenda":"Homem na beira da cratera do Vesúvio","alt":"Homem na beira da cratera do Vesúvio"},

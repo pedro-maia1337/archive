@@ -1,6 +1,6 @@
 ---
 // Estrofes ou parágrafos, com as quebras e os recuos da fonte. Cada linha tem id: v12 no original, t12 na tradução.
-import type { Estrofe, Linha } from '../../lib/texto';
+import { textoPuro, type Estrofe, type Linha } from '../../lib/texto';
 import { rubrica } from '../../lib/forma';
 import { inicial, temCirilico } from '../../lib/leitor';
 
@@ -18,18 +18,24 @@ const abre = Math.max(0, estrofes.findIndex((e) => !rubrica(e)));
 const letra = capitular ? inicial(estrofes[abre][0]) : undefined;
 // na gótica, estas descem abaixo da linha: ocupam mais uma, ou diminuem se a estrofe for curta
 const desce = /^[HJPY]$/.test(letra?.letra ?? '');
+// estrofe de abertura com um ou dois versos: a capitular diminui, para não empurrar a estrofe seguinte
+const abertura = estrofes[abre], tamanho = textoPuro(abertura[0]).length;
+const linhas = prosa ? (tamanho < 60 ? 1 : tamanho < 120 ? 2 : 3) : abertura.length;
+const baixa = linhas === 1 ? 'um' : linhas === 2 && 'dois';
 // a letra desenhada é enfeite; a do texto continua lá, invisível, para cópia, busca e leitor de tela
 const trechosDe = (l: Linha, primeira: boolean) =>
   primeira && letra ? [{ ...l.trechos[0], t: l.trechos[0].t.slice(letra.antes.length) }, ...l.trechos.slice(1)] : l.trechos;
+/** Linha só de pontos, que marca versos omitidos na edição. */
+const pontos = (l: Linha) => /^[.…·\s]{8,}$/.test(textoPuro(l));
 const recuo = (l: Linha) => (l.recuo ? `--r:${l.recuo / 2}em` : undefined);
 ---
 
 <div class:list={['poema', { prosa }]} lang={lang} data-pagefind-body>
   {estrofes.map((estrofe, e) => (
     <p class="estrofe">
-      {e === abre && letra && <span class:list={['letra', { serifa: temCirilico(letra.letra), desce: desce && (prosa || estrofe.length > 3), menor: desce && !prosa && estrofe.length <= 3 }]} aria-hidden="true">{letra.sinal && <span class:list={['sinal', { baixo: /^[„‚]/.test(letra.sinal), meio: /^[—–«-]/.test(letra.sinal) }]} data-l={letra.sinal} />}<span data-l={letra.letra} /></span>}
+      {e === abre && letra && <span class:list={['letra', baixa, { serifa: temCirilico(letra.letra), desce: desce && (prosa || estrofe.length > 3), menor: desce && !prosa && estrofe.length <= 3 }]} aria-hidden="true">{letra.sinal && <span class:list={['sinal', { baixo: /^[„‚]/.test(letra.sinal), meio: /^[—–«-]/.test(letra.sinal) }]} data-l={letra.sinal} />}<span data-l={letra.letra} /></span>}
       {estrofe.map((l, i) => (
-        <span class="verso" id={`${prefixo}${l.n}`} data-n={!prosa && l.n % 10 === 0 ? l.n : undefined} style={e === abre && i === 0 && letra ? undefined : recuo(l)}>{e === abre && i === 0 && letra && <span class="inicial">{letra.antes}</span>}{trechosDe(l, e === abre && i === 0).map((p) => (p.italico ? <i>{p.t}</i> : p.t))}</span>
+        <span class:list={['verso', { pontos: pontos(l) }]} id={`${prefixo}${l.n}`} data-n={!prosa && l.n % 10 === 0 ? l.n : undefined} style={e === abre && i === 0 && letra ? undefined : recuo(l)}>{e === abre && i === 0 && letra && <span class="inicial">{letra.antes}</span>}{trechosDe(l, e === abre && i === 0).map((p) => (p.italico ? <i>{p.t}</i> : p.t))}</span>
       ))}
     </p>
   ))}

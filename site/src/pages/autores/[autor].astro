@@ -8,14 +8,14 @@ import Regua from '../../components/autor/Regua.astro';
 import { ano, autorDe, autoresPublicados, plural, rota, textosPublicados } from '../../lib/acervo';
 import { FICHA } from '../../lib/arte';
 import retratos from '../../lib/retratos.json';
-import { idiomaDe, vidaDe } from '../../lib/vida';
+import { vidaDe } from '../../lib/vida';
 
 export async function getStaticPaths() {
   return (await autoresPublicados()).map((autor) => ({ params: { autor: autor.id }, props: { autor } }));
 }
 
 const { autor } = Astro.props;
-const { nome, nascimento, morte, pais, movimento, heteronimo_de, link } = autor.data;
+const { nome, nascimento, morte, pais, movimento, heteronimo_de } = autor.data;
 
 const publicados = await autoresPublicados();
 const acervo = await textosPublicados();
@@ -23,10 +23,10 @@ const textosDe = (id: string) => acervo.filter((t) => autorDe(t) === id);
 const textos = textosDe(autor.id);
 
 /** Retrato em pontos: o de Rimbaud foi feito à mão; os outros vêm de arte/gerar.mjs. Sem retrato, a abertura é só o nome e o texto. */
-const gerado = (retratos as Record<string, { legenda: string; link: string }>)[autor.id];
+const gerado = autor.id in retratos;
 const retrato = autor.id === 'arthur-rimbaud'
-  ? { nome: 'rimbaud', pasta: undefined, alt: FICHA.rimbaud.alt, origem: FICHA.rimbaud.origem, link: undefined }
-  : gerado && { nome: autor.id, pasta: 'retratos', alt: `Retrato de ${nome}`, origem: gerado.legenda, link: gerado.link };
+  ? { nome: 'rimbaud', pasta: undefined, alt: FICHA.rimbaud.alt }
+  : gerado && { nome: autor.id, pasta: 'retratos', alt: `Retrato de ${nome}` };
 const vida = vidaDe(autor, textos);
 const criador = publicados.find((a) => a.data.nome === heteronimo_de);
 const heteronimos = publicados
@@ -49,13 +49,6 @@ const largura = Math.max(...degraus.map((d, i) => [...d].reduce((s, c) => s + la
 /* As biografias dos heterônimos já abrem com o nome do criador: o link vai ali, sem repetir a informação em outra linha. */
 const abreHeteronimo = `Heterônimo de ${heteronimo_de}`;
 const deNaBio = bio[0]?.startsWith(abreHeteronimo);
-
-const fonteBio = (() => {
-  if (!link) return '';
-  const { hostname } = new URL(link);
-  const wiki = hostname.match(/^(\w+)\.wikipedia\.org$/);
-  return wiki ? `Wikipédia, ${wiki[1]}` : hostname.replace(/^www\./, '');
-})();
 ---
 
 <Base titulo={nome} tela="autor" descricao={bio.join(' ').match(/^.{0,150}[.?!](?=\s|$)/)?.[0] ?? `${nome}: vida e textos.`}>
@@ -102,21 +95,4 @@ const fonteBio = (() => {
     </section>
   </main>
 
-  <footer class="colofao autor-colofao">
-    {retrato && (
-      <div>
-        <p><b>Retrato.</b> {retrato.link ? <a href={retrato.link}>{retrato.origem}</a> : <Fragment set:html={retrato.origem.replace('Le Livre des masques', '<i lang="fr">$&</i>')} />}.</p>
-        {link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
-      </div>
-    )}
-    <div>
-      {textos.map(({ data: t }) => (
-        <p>
-          <b lang={idiomaDe(t.titulo, t.idioma)}>{t.titulo}{!/[.…?!]$/.test(t.titulo) && '.'}</b>{' '}
-          {t.link ? <a href={t.link}>{t.fonte}</a> : t.fonte}.
-        </p>
-      ))}
-    </div>
-    {!retrato && link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
-  </footer>
 </Base>

@@ -1,0 +1,39 @@
+---
+// Conteúdo da abertura da tela inicial: título, uma estrofe e a cena do texto. Usado em index.astro e em /dia/.
+import Letras from '../Letras.astro';
+import { rota, type Texto } from '../../lib/acervo';
+import { arquivoDaArte, arteDoTexto, vivaDe } from '../../lib/artes';
+import { epigrafeDe } from '../../lib/dia';
+import { linguaDe, partesDoTitulo, temCirilico } from '../../lib/leitor';
+
+interface Props {
+  texto: Texto;
+}
+const { texto } = Astro.props, { data, id } = texto;
+const { nome } = partesDoTitulo(data.titulo);
+const cirilico = temCirilico(nome); // a gótica não tem cirílico
+const maior = Math.max(...nome.split(/\s+/).map((p) => p.length));
+const topo = arteDoTexto(id)?.topo;
+// sem arte gerada, é o texto de arte exclusiva
+const cena = topo ? { ...topo, nome: arquivoDaArte(id, 'topo', topo) } : { nome: 'topo', alt: 'Navio tombado entre ondas altas', agua: true };
+---
+
+<div class="rosto">
+  <div class="acima">
+    <p class="data">Texto do dia<span data-hoje></span></p>
+    <h1 class:list={['gotica', { cirilico }]} lang={linguaDe(nome, data.idioma)} style={`--letras:${nome.length};--maior:${maior}`}><a href={rota.texto(id)}>{cirilico ? nome : <Letras texto={nome} />}</a></h1>
+    <p class="assina versal">{[data.autor, data.ano].filter(Boolean).join(', ')}</p>
+  </div>
+  <div class="abaixo">
+    <blockquote lang={data.idioma}>
+      {epigrafeDe(texto)!.map((v) => (
+        <span class="verso" style={v.recuo ? `margin-left:${v.recuo}ch` : undefined}>{v.trechos.map((p) => (p.italico ? <i>{p.t}</i> : p.t))}</span>
+      ))}
+    </blockquote>
+    <p class="entrar">
+      <a href={rota.texto(id)}>Ler na página</a>
+      <a href={rota.livro(id)}>Abrir o livro</a>
+    </p>
+  </div>
+</div>
+<canvas class="cena arte" data-mar={cena.nome} {...vivaDe(cena)} data-luz data-largo role="img" aria-label={cena.alt}></canvas>

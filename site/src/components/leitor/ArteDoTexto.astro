@@ -1,10 +1,10 @@
 ---
-// Corpo da leitura com as gravuras do texto: a lateral invade a página e o texto corre em degraus ao lado dela;
-// a segunda e a terceira acompanham o resto do original e a tradução.
+// Corpo da leitura com as gravuras do texto: gravuras à esquerda, texto em uma coluna só, do primeiro verso ao fim da tradução.
+// O texto é dividido em partes, sempre entre estrofes, e cada parte tem a sua gravura. Entre uma parte e outra o espaço é o de duas estrofes.
 import type { Texto } from '../../lib/acervo';
-import { arquivoDaArte, contornoDe, vivaDe, type ArteDoTexto, type Figura } from '../../lib/artes';
-import { totalDe } from '../../lib/leitor';
-import type { Corpo } from '../../lib/texto';
+import type { ArteDoTexto, Figura } from '../../lib/artes';
+import { textoPuro, type Corpo, type Estrofe } from '../../lib/texto';
+import Gravuras from './Gravuras.astro';
 import Traducao from './Traducao.astro';
 import Versos from './Versos.astro';
 
@@ -16,47 +16,75 @@ interface Props {
 }
 const { texto, corpo, arte, prosa } = Astro.props;
 const { original, traducao } = corpo, { idioma, tradutor } = texto.data;
-const arquivo = (nome: string, peca: Figura) => arquivoDaArte(texto.id, nome, peca), rotulo = traducao.length ? 'Original' : 'Texto';
+const rotulo = traducao.length ? 'Original' : 'Texto';
 
-// Versos ao lado da gravura: cerca de 24 linhas. O que passa disso vai para o bloco seguinte.
-const CABEM = 24, FOLGA = 10;
-const total = totalDe(original);
-let corte = original.length;
-if (!prosa && total > CABEM + FOLGA) {
-  corte = 1;
-  for (let n = original[0].length + 1; corte < original.length && n + original[corte].length <= CABEM + 2; corte++) n += original[corte].length + 1;
+/** Linhas que a estrofe ocupa. Na prosa, cerca de 70 caracteres por linha. */
+const altura = (e: Estrofe) => (prosa ? e.reduce((s, l) => s + Math.ceil(textoPuro(l).length / 70), 0) : e.length);
+const linhasDe = (estrofes: Estrofe[]) => estrofes.reduce((s, e) => s + altura(e), 0);
+
+/** Uma gravura a cada tantas linhas; parte menor que o mínimo se junta à vizinha, ou a gravura abriria um vão no texto. */
+const POR_GRAVURA = 35, MINIMO = 10;
+const figuras = (['segunda', 'terceira', 'quarta', 'quinta', 'sexta', 'setima'] as const).flatMap((nome) => (arte[nome] ? [{ nome: nome as string, ...arte[nome] }] : []));
+const pecas = [{ nome: 'lateral', ...arte.lateral }, ...figuras];
+
+type Peca = Figura & { nome: string };
+interface Parte { estrofes: Estrofe[]; gravuras: Peca[]; linhas: number; traducao?: Estrofe[] }
+/** Reparte as estrofes, sem quebrar nenhuma, cada parte com as gravuras que a altura dela pede. */
+function repartir(estrofes: Estrofe[], gravuras: Peca[]): Parte[] {
+  const passo = linhasDe(estrofes) / Math.max(1, gravuras.length), partes: Parte[] = [];
+  let dadas = 0, ate = 0, parte: Estrofe[] = [];
+  const fechar = (fim: number) => { partes.push({ estrofes: parte, gravuras: gravuras.slice(dadas, fim), linhas: linhasDe(parte) }); dadas = fim; parte = []; };
+  for (const e of estrofes) {
+    parte.push(e);
+    ate += altura(e);
+    // a última gravura fica para o que sobrar, até o fim
+    const devidas = Math.min(gravuras.length - 1, Math.floor(ate / passo + .15));
+    if (devidas > dadas && linhasDe(parte) >= MINIMO) fechar(devidas);
+  }
+  const ultima = partes.at(-1);
+  if (ultima && linhasDe(parte) < MINIMO) { ultima.estrofes.push(...parte); ultima.linhas = linhasDe(ultima.estrofes); }
+  else if (parte.length) fechar(gravuras.length);
+  return partes;
 }
-const inicio = original.slice(0, corte), resto = original.slice(corte);
-// poema curto: a tradução cabe ao lado da mesma gravura
-const juntos = !prosa && traducao.length > 0 && !resto.length && total <= 10;
-const figuras = (['segunda', 'terceira'] as const).flatMap((nome) => (arte[nome] ? [{ nome, ...arte[nome] }] : []));
-const doResto = resto.length ? figuras.shift() : undefined;
-const daTraducao = figuras.shift() ?? doResto;
-// --parte: quanto da largura da gravura cheia (300 pontos) esta ocupa
-const forma = ({ w, h }: Figura) => `--forma:${w}/${h};--prop:${(h / w).toFixed(3)};--parte:${Math.min(1, w / 300).toFixed(3)}`;
+/** Quantas gravuras um trecho pede. */
+const pede = (linhas: number) => Math.max(1, Math.round(linhas / POR_GRAVURA));
+
+const total = linhasDe(original);
+const doOriginal = pecas.slice(0, traducao.length ? (total > POR_GRAVURA ? 1 + pede(total - 24) : 1) : undefined);
+// a tradução usa as que sobraram; sem sobra, repete as do original, menos a da abertura
+const sobra = pecas.slice(doOriginal.length);
+const daTraducao = (sobra.length ? sobra : figuras).slice(0, pede(linhasDe(traducao)));
+const partes = repartir(original, doOriginal);
+const ultima = partes.at(-1)!;
+let partesDaTraducao: Parte[] = [];
+if (traducao.length && daTraducao.length && linhasDe(traducao) >= MINIMO) partesDaTraducao = repartir(traducao, daTraducao);
+// sem gravura própria, a tradução segue na mesma parte, e a gravura do original a acompanha
+else if (traducao.length) { ultima.traducao = traducao; ultima.linhas += linhasDe(traducao); }
+// uma parte só: a gravura pode passar do texto, porque nada vem depois dela
+if (partes.length === 1 && !partesDaTraducao.length && ultima.gravuras.length === 1) ultima.linhas = 99;
 ---
 
-<section class:list={[prosa ? 'ao-lado' : 'com-proa']} id="original" aria-label={rotulo} style={forma(arte.lateral)}>
-  <figure class="fig proa arte" data-contorno={contornoDe(arte.lateral)} style={forma(arte.lateral)}><canvas data-mar={arquivo('lateral', arte.lateral)} {...vivaDe(arte.lateral)} role="img" aria-label={arte.lateral.alt}></canvas></figure>
-  <Versos estrofes={inicio} prosa={prosa} lang={idioma} capitular />
-  {juntos && <Traducao estrofes={traducao} prosa={prosa} tradutor={tradutor} />}
-</section>
-{resto.length > 0 && (
-  <section class="dupla" aria-label={`${rotulo}, continuação`}>
-    <Versos estrofes={resto} lang={idioma} />
-    {doResto && <figure class="fig segunda arte" style={forma(doResto)}><canvas data-mar={arquivo(doResto.nome, doResto)} {...vivaDe(doResto)} role="img" aria-label={doResto.alt}></canvas></figure>}
-  </section>
-)}
-{traducao.length > 0 && !juntos && (
-  <div class="dupla">
-    <Traducao estrofes={traducao} prosa={prosa} tradutor={tradutor} />
-    {daTraducao && <figure class="fig segunda arte" style={forma(daTraducao)}><canvas data-mar={arquivo(daTraducao.nome, daTraducao)} {...vivaDe(daTraducao)} role="img" aria-label={daTraducao.alt}></canvas></figure>}
-  </div>
-)}
+<div class="fluxo">
+  {partes.map((p, i) => (
+    <section class="parte" id={i ? undefined : 'original'} aria-label={i ? `${rotulo}, continuação` : rotulo}>
+      <Gravuras id={texto.id} gravuras={p.gravuras} linhas={p.linhas} />
+      <div class="corrido">
+        <Versos estrofes={p.estrofes} prosa={prosa} lang={idioma} capitular={!i} />
+        {p.traducao && <Traducao estrofes={p.traducao} prosa={prosa} tradutor={tradutor} />}
+      </div>
+    </section>
+  ))}
+  {partesDaTraducao.map((p, i) => (
+    <div class="parte">
+      <Gravuras id={texto.id} gravuras={p.gravuras} linhas={p.linhas} />
+      <div class="corrido">
+        {i ? <Versos estrofes={p.estrofes} prosa={prosa} prefixo="t" lang="pt-BR" /> : <Traducao estrofes={p.estrofes} prosa={prosa} tradutor={tradutor} />}
+      </div>
+    </div>
+  ))}
+</div>
 
 <script>
-  import { iniciarDegraus } from '../../lib/degraus';
   import { iniciarMar } from '../../lib/mar';
   iniciarMar();
-  iniciarDegraus();
 </script>

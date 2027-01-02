@@ -81,8 +81,6 @@ html:not(.so-texto) .autor .com-retrato .dados { padding-top: 30px; }
 .autor .obra .comeco a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .autor .obra .resto { margin-top: 14px; }
 
-.autor-colofao { overflow-wrap: anywhere; }
-.autor-colofao div p + p { margin-top: .3em; }
 
 @media (max-width: 1000px) {
   html .autor.autor .abertura { display: block; padding: 0 var(--margem); }
@@ -102,17 +100,16 @@ html:not(.so-texto) .autor .com-retrato .dados { padding-top: 30px; }
   .autor .obra ol { columns: 1; }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 760px), (pointer: coarse) {
   /* alvos de toque de 44px */
-  .autor .obra h3 a { padding: 10px 0; }
+  .autor .obra h3 a { display: inline-block; min-width: 44px; padding: 10px 0; }
   .autor .obra .comeco { margin-top: 4px; }
   .autor .obra .comeco a { display: block; padding: 9px 0; }
   .autor .obra .meta a,
   .autor .obra .resto a,
   .autor .de a { display: inline-block; padding: 9px 0; white-space: nowrap; }
-  .autor .heteronimos a { padding: 9px 0; }
+  .autor .heteronimos a, .autor .obra li a { padding: 9px 0; }
   .autor .bio a { padding: 12px 0; }
-  .autor-colofao a { padding: 14px 0; }
 }
 
 @media (max-width: 600px) {

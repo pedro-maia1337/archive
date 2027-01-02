@@ -21,13 +21,16 @@
   input:focus-visible { outline: 0; border-bottom: 6px double var(--link); padding-bottom: 4px; }
 
   .ajustes { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 16px; align-items: baseline; }
-  fieldset { display: flex; flex-wrap: wrap; gap: 4px; align-items: baseline; }
-  legend { float: left; padding-right: 6px; }
-  .ajustes button { padding: 3px 8px; }
-  .ajustes button:hover, .ajustes [aria-pressed="true"] { background: var(--texto); color: var(--fundo); }
+  .ordem { display: flex; flex-wrap: wrap; gap: 4px; align-items: baseline; }
+  .ordem span { padding-right: 6px; }
+  .ajustes button { padding: 4px 11px; border-radius: var(--canto); transition: background-color .15s, color .15s; }
+  @media (hover: hover) { .ajustes button:hover:not([aria-pressed="true"]) { background: var(--realce); } }
+  .ajustes [aria-pressed="true"] { background: var(--texto); color: var(--fundo); }
   select {
-    max-width: 100%; padding: 4px 2px; color: inherit;
-    background: var(--fundo); border: 0; border-bottom: 1px solid var(--texto); border-radius: 0;
+    max-width: 100%; padding: 4px 22px 4px 2px; color: inherit; font: inherit; appearance: none; text-overflow: ellipsis;
+    /* a seta é desenhada: cada sistema tem a sua, e a do iPhone vem com uma caixa em volta */
+    background: linear-gradient(45deg, transparent 50%, currentColor 0) right 9px center / 5px 5px no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 0) right 4px center / 5px 5px no-repeat, var(--fundo);
+    border: 0; border-bottom: 1px solid var(--texto); border-radius: 0;
   }
 
   .conta { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; padding: 8px 0; border-block: 1px solid var(--fio); }
@@ -41,7 +44,7 @@
 
   summary { padding: 6px 0; font-size: 1.12em; cursor: pointer; list-style: none; }
   summary::-webkit-details-marker { display: none; }
-  summary b { min-width: 0; font-size: 1.06em; }
+  summary b { min-width: 0; font-size: 1.06em; overflow-wrap: anywhere; }
   summary:hover b, details[open] > summary b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
   /* nomes de autor: fonte de texto, mais aberta que a da leitura */
@@ -89,10 +92,11 @@
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 760px), (pointer: coarse) {
   .indice {
     .ajustes :is(button, select), .conta button { min-height: 44px; }
     .ajustes button { min-width: 44px; }
+    summary { min-height: 44px; }
     .conta { align-items: center; }
     .dados a { display: inline-block; padding: 9px 0; }
     .dados p + p { margin-top: 0; }

@@ -14,8 +14,10 @@
 /* a última fila, incompleta, fica no centro */
 .temas .frestas { --n: 6; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 10px; max-width: 1500px; margin: auto; }
 .temas .frestas li { width: calc((100% - (var(--n) - 1) * 10px) / var(--n) - .1px); }
-.temas .frestas a { display: block; height: 100%; padding: 5px 5px 9px; border: 1px solid var(--placa-filete); color: inherit; text-align: center; text-decoration: none; }
+.temas .frestas a { display: block; height: 100%; padding: 5px 5px 9px; border: 1px solid var(--placa-filete); border-radius: 10px; transition: background-color .15s; color: inherit; text-align: center; text-decoration: none; }
 .temas .vao { display: block; overflow: hidden; }
+.temas .frestas .vao { border-radius: 5px; }
+@media (hover: hover) { .temas .frestas a:hover { background: var(--realce); } }
 .temas .frestas .gravura { aspect-ratio: 162 / 215; }
 .temas .frestas b { display: block; padding-top: 9px; font-size: 1.16em; line-height: 1.2; }
 .temas .frestas .quantos { font-size: .88em; }
@@ -63,18 +65,23 @@
   .temas .janelas { padding: 18px 12px 24px; }
   .temas .janelas h1 { font-size: min(25vw, 120px); }
   .temas .abas { gap: 0 20px; }
-  .temas .abas a { min-height: 44px; align-items: center; }
   .temas .sobre { padding: 0 8px; margin-bottom: 16px; }
   .temas .frestas { --n: 3; gap: 8px 10px; }
   .temas .frestas a { padding: 4px 4px 7px; }
   /* com a letra ampliada, "Identidade" não pode passar da moldura */
   .temas .frestas b { font-size: min(1em, 4.6vw); }
-  .temas .frestas .quantos { font-size: min(.82em, 3.7vw); }
+  .temas .frestas .quantos { font-size: max(12px, min(.82em, 3.7vw)); }
   .temas .rosto { flex-direction: column; gap: 14px; text-align: center; }
   .temas .rosto .vao { width: 212px; }
   .temas .rosto .gravura { width: 200px; height: 266px; }
   .temas .tema h1 { font-size: min(19vw, 84px); }
-  .temas .lista a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* alvos de toque de 44px */
+@media (max-width: 760px), (pointer: coarse) {
+  .temas .abas a { min-height: 44px; align-items: center; }
+  .temas :is(.tema p, .atalho) a { display: inline-flex; align-items: center; min-height: 44px; }
+  .temas .lista a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
   .temas .lista .nota { margin-top: -6px; }
 }
 

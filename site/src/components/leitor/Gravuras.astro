@@ -1,0 +1,24 @@
+---
+// As gravuras à esquerda de uma parte do texto. Cada uma acompanha a sua leitura, parada na janela, e dá lugar à seguinte.
+import { arquivoDaArte, vivaDe, type Figura } from '../../lib/artes';
+
+interface Props {
+  /** Id do texto. */
+  id: string;
+  gravuras: (Figura & { nome: string })[];
+  /** Linhas do texto ao lado: a gravura não passa da altura dele. */
+  linhas: number;
+}
+const { id, gravuras, linhas } = Astro.props;
+const forma = ({ w, h }: Figura) => `--forma:${w}/${h};--prop:${(h / w).toFixed(3)};--parte:${Math.min(1, w / 300).toFixed(3)};--ao-lado:${Math.max(8, Math.floor(linhas / gravuras.length) - (gravuras.length > 1 ? 1 : 0))}`;
+---
+
+{gravuras.length > 0 && (
+  <div class="gravuras arte">
+    {gravuras.map((g) => (
+      <div class="trecho">
+        <figure class="fig proa" style={forma(g)}><canvas data-mar={arquivoDaArte(id, g.nome, g)} {...vivaDe(g)} data-solta={g.nome === 'lateral' ? undefined : 'topo'} role="img" aria-label={g.alt}></canvas></figure>
+      </div>
+    ))}
+  </div>
+)}

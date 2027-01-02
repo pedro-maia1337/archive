@@ -48,10 +48,10 @@ const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['a
       <form role="search" autocomplete="off">
         <input type="search" name="q" aria-label="Buscar" placeholder="Título, autor, tema ou ano" enterkeyhint="search" spellcheck="false" />
         <div class="ajustes">
-          <fieldset aria-label="Ordenar por">
-            <legend aria-hidden="true">Por</legend>
+          <div class="ordem" role="group" aria-label="Ordenar por">
+            <span aria-hidden="true">Por</span>
             {ordens.map(([k, r]) => <button type="button" data-por={k} aria-pressed={k === 'titulo' ? 'true' : 'false'}>{r}</button>)}
-          </fieldset>
+          </div>
           <label>Autor <select name="autor">
             <option value="">todos</option>
             {autores.map(([id, n]) => <option value={id}>{n}</option>)}
@@ -86,11 +86,6 @@ const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['a
       <p class="sr-only" role="status" data-aviso-versos></p>
     </div>
   </main>
-
-  <footer class="colofao">
-    <p><b>Arte.</b> A biblioteca do Nautilus, em <i lang="fr">Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871.</p>
-    <p><b>Textos.</b> A fonte de cada um está na própria ficha.</p>
-  </footer>
 </Base>
 
 <script>

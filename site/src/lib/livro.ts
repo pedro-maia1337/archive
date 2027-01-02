@@ -111,7 +111,7 @@ export async function abrirLivro() {
     uma = vw < 820 || vw / vh < 0.95 || vh < 480; // deitado no celular, duas páginas ficariam ilegíveis
     if (uma) {
       w = Math.min(vw - 36, 600); em = Math.min(19, Math.max(16, w / 22));
-      y = 52 + Math.min(110, vh * 0.12); h = Math.min(vh - y - 20, w * 1.92);
+      y = vh < 480 ? 60 : 52 + Math.min(110, vh * 0.12); h = Math.min(vh - y - 20, w * 1.92);
     } else {
       const H = vh - 100;
       em = Math.min((vw - (vw > 1350 ? 400 : 296)) / 60, H / 34, 20);

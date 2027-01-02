@@ -18,8 +18,10 @@
   .links a { color: var(--texto); text-decoration: none; padding: 6px 0; }
   .links a:hover, .links [aria-current] { text-decoration: underline; text-decoration-thickness: 1px; }
   .controles { display: flex; justify-content: flex-end; gap: 2px; }
-  .controles :is(a, button) { padding: 3px 9px; white-space: nowrap; color: inherit; text-decoration: none; }
-  .controles :is(a, button):hover, .controles [aria-pressed="true"] { background: var(--texto); color: var(--fundo); }
+  .controles :is(a, button) { display: inline-flex; align-items: center; justify-content: center; height: 32px; padding: 0 10px; border-radius: var(--canto); transition: background-color .15s, color .15s; white-space: nowrap; color: inherit; text-decoration: none; }
+  /* no toque, o "hover" ficaria preso e o botão pareceria ligado */
+  @media (hover: hover) { .controles :is(a, button):hover:not([aria-pressed="true"]) { background: var(--realce); } }
+  .controles [aria-pressed="true"] { background: var(--texto); color: var(--fundo); }
 
   /* letras e rótulos */
   .gotica { font-family: var(--font-titulo); font-weight: 400; line-height: .9; }
@@ -46,14 +48,27 @@
   .so-texto .pal i { animation: none; translate: none; rotate: none; }
 
   @media (max-width: 1000px) { .colofao { grid-template-columns: 1fr; } }
+  /* tablet em pé: o nome do site não encosta nos controles */
+  @media (max-width: 880px) {
+    .barra { padding: 0 14px; }
+    .controles :is(a, button) { padding-inline: 5px; }
+    .links { gap: 14px; }
+  }
   @media (max-width: 760px) {
     .barra { position: static; height: auto; grid-template-columns: 1fr auto; padding: 0 12px 0 20px; }
     .marca { grid-row: 1; justify-self: start; display: flex; align-items: center; min-height: 44px; }
     .links { grid-column: 1 / -1; justify-content: space-between; padding-right: 8px; border-top: 1px solid var(--fio); }
     .links a { min-height: 44px; display: flex; align-items: center; }
+    .colofao a { padding-block: 14px; }
     .controles { grid-row: 1; grid-column: 2; }
     .controles :is(a, button) { min-height: 44px; min-width: 44px; }
     .controles :is([data-acao="menor"], [data-acao="maior"]) { display: none; }
+  }
+  /* tablet e celular deitado: mesmo desenho, com alvos de 44px */
+  @media (pointer: coarse) {
+    :is(.links, .controles) :is(a, button), .marca { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+    .colofao p { line-height: 2.5; }
+    .colofao a { padding-block: 14px; }
   }
   @media (prefers-reduced-motion: reduce) { .pal i { animation: none; } * { transition: none !important; } }
 }

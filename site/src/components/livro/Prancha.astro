@@ -1,6 +1,6 @@
 ---
 // Gravura de página inteira, com filete duplo.
-// imagem: arquivo pronto, só em Le Bateau ivre. gravura: desenhada em pontos sépia pelo script, no tamanho da página.
+// imagem: arquivo pronto, só em Le Bateau ivre; o de mesmo nome com "-p" é a versão leve, para o celular. gravura: desenhada em pontos sépia pelo script, no tamanho da página.
 import { FICHA, GRAVURAS, type Gravura } from '../../lib/arte';
 
 interface Props {
@@ -15,6 +15,6 @@ const legenda = Astro.slots.has('default');
 ---
 
 <figure class:list={['prancha', { 'em-pontos': gravura }]} data-marca={marca} data-gravura={gravura} data-foco={gravura && GRAVURAS[gravura].foco}>
-  {gravura ? <div role="img" aria-label={FICHA[gravura].alt}></div> : <div><img src={imagem} alt={alt} /></div>}
+  {gravura ? <div role="img" aria-label={FICHA[gravura].alt}></div> : <div><picture><source media="(max-width: 819px)" srcset={imagem?.replace('.webp', '-p.webp')} /><img src={imagem} alt={alt} /></picture></div>}
   {legenda && <figcaption><slot /></figcaption>}
 </figure>

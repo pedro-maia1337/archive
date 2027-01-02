@@ -10,6 +10,10 @@ export interface ArteDoTexto {
   lateral: Figura;
   segunda?: Figura;
   terceira?: Figura;
+  quarta?: Figura;
+  quinta?: Figura;
+  sexta?: Figura;
+  setima?: Figura;
   ornamento?: { w: number; h: number };
   origens: { legendas: string[]; obra: string; link: string }[];
 }
@@ -17,10 +21,6 @@ export interface ArteDoTexto {
 export const arteDoTexto = (id: string) => (dados as unknown as Record<string, ArteDoTexto | undefined>)[id];
 /** Endereço da peça, sem a extensão. */
 export const arquivoDaArte = (id: string, nome: string, peca?: { de?: string }) => `/arte/textos/${peca?.de ?? `${id}/${nome}`}`;
-
-/** Alcance do desenho, faixa a faixa, no formato que os degraus leem. */
-export const contornoDe = ({ alcance }: Figura) =>
-  alcance.map((l, i) => `${((i + 1) / alcance.length).toFixed(3)}:${l}`).join(' ');
 
 /** Atributos que o canvas lê em mar.ts. Sem movimento na receita, a gravura fica parada. */
 export const vivaDe = ({ movimento, brilho, agua }: Viva & { agua?: boolean }) => {

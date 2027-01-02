@@ -45,6 +45,11 @@
     .cheio a::after { content: ""; position: absolute; inset: 0; }
   }
 }
+/* tela de toque larga: a linha inteira também responde */
+@media (pointer: coarse) {
+  .catalogo .cheio { position: relative; align-content: center; min-height: 44px; }
+  .catalogo .cheio a::after { content: ""; position: absolute; inset: 0; }
+}
 @media (max-width: 600px) {
   .catalogo {
     li .fio { min-width: 8px; }

@@ -532,6 +532,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n497"
+   },
+   {
+    "legendas": [
+     "O pastor adormecido"
+    ],
+    "obra": "Samuel Palmer, The Sleeping Shepherd, 1857",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_(British%2C_1805-1881)_-_The_Sleeping_Shepherd_-_1966.186_-_Cleveland_Museum_of_Art.jpg"
    }
   ],
   "lateral": {
@@ -571,6 +578,46 @@
     1,
     1,
     1
+   ]
+  },
+  "segunda": {
+   "alt": "Um pastor dorme sob uma latada; ao longe, bois lavram a colina.",
+   "movimento": [
+    "folhas"
+   ],
+   "de": "antero-de-quental/na-mao-de-deus/lateral",
+   "w": 300,
+   "h": 368,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.92
    ]
   }
  },
@@ -2378,6 +2425,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n335"
+   },
+   {
+    "legendas": [
+     "A lua nascente"
+    ],
+    "obra": "Samuel Palmer, The Rising Moon, 1857",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_The_Rising_Moon%2C_1857_(The_Etching_Club%2C_1857).jpg"
    }
   ],
   "lateral": {
@@ -2417,6 +2471,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A lua nasce atrás de ciprestes, sobre um rebanho deitado.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "cruz-e-sousa/sinfonias-do-ocaso/lateral",
+   "w": 300,
+   "h": 308,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.78
    ]
   }
  },
@@ -3068,6 +3162,46 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "Miragem e caravana no deserto",
+   "movimento": [
+    "areia"
+   ],
+   "de": "carlos-drummond-de-andrade/transfiguracao/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "aleksandr-puchkin/o-cavaleiro-pobre": {
@@ -3091,6 +3225,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n187"
+   },
+   {
+    "legendas": [
+     "O cavaleiro diante do castelo"
+    ],
+    "obra": "Gustave Doré, Idylls of the King, Londres, 1867–1869",
+    "link": "https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_3.jpg"
    }
   ],
   "lateral": {
@@ -3130,6 +3271,51 @@
     0.98,
     0.98,
     0.98
+   ]
+  },
+  "segunda": {
+   "alt": "Um cavaleiro de manto diante de um castelo claro, no alto de um penhasco.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.72,
+    0.35,
+    0.3
+   ],
+   "de": "antero-de-quental/o-palacio-da-ventura/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -4314,6 +4500,13 @@
     ],
     "obra": "Gustave Doré, The Raven, 1884",
     "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-15.jpg"
+   },
+   {
+    "legendas": [
+     "Túmulo antigo ao pé do cipreste"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop02tayl/page/n500"
    }
   ],
   "lateral": {
@@ -4353,6 +4546,46 @@
     0.95,
     0.9,
     0.84
+   ]
+  },
+  "segunda": {
+   "alt": "Túmulo antigo ao pé do cipreste",
+   "movimento": [
+    "vento"
+   ],
+   "de": "edgar-allan-poe/ulalume/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -4604,6 +4837,13 @@
     ],
     "obra": "Edmond Texier, Tableau de Paris, t. 1, Paris, 1852",
     "link": "https://archive.org/details/tableaudeparis01texi/page/n20"
+   },
+   {
+    "legendas": [
+     "O urso dançarino"
+    ],
+    "obra": "William Harvey, 1829",
+    "link": "https://commons.wikimedia.org/wiki/File:Grizzly_Bear%2C_Tower_Menaggerie%2C_1829.jpg"
    }
   ],
   "lateral": {
@@ -4641,6 +4881,46 @@
     0.96,
     0.96
    ]
+  },
+  "segunda": {
+   "alt": "Um urso dança diante de um tocador e da multidão.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "gustave-flaubert/un-chaudron-fele/lateral",
+   "w": 300,
+   "h": 189,
+   "alcance": [
+    0.85,
+    0.73,
+    0.8,
+    0.82,
+    0.82,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.97,
+    0.99,
+    1,
+    1,
+    1,
+    1,
+    0.99,
+    1,
+    1,
+    1,
+    0.98,
+    0.98,
+    0.98,
+    1,
+    1,
+    0.98,
+    0.98,
+    0.96,
+    0.89,
+    0.8
+   ]
   }
  },
  "alvaro-de-campos/afinal-a-melhor-maneira-de-viajar-e-sentir": {
@@ -4655,6 +4935,20 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n494"
+   },
+   {
+    "legendas": [
+     "A partida"
+    ],
+    "obra": "Charles-François Daubigny, Le Départ, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Departure_(Le_Depart)%2C_1862%2C_NGA_60851.jpg"
+   },
+   {
+    "legendas": [
+     "A Via Láctea"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n703"
    }
   ],
   "lateral": {
@@ -4694,6 +4988,86 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um trem parte soltando fumaça, à beira do rio.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "oswald-de-andrade/falacao/lateral",
+   "w": 300,
+   "h": 297,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  },
+  "terceira": {
+   "alt": "A Via Láctea sobe no céu estrelado, atrás das montanhas.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "olavo-bilac/via-lactea-xiii/lateral",
+   "w": 300,
+   "h": 333,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.93,
+    0.94,
+    0.81
    ]
   }
  },
@@ -4811,6 +5185,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n68"
+   },
+   {
+    "legendas": [
+     "O Buda"
+    ],
+    "obra": "Odilon Redon, Le Bouddha, 1896",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Le_Bouddha.jpg"
    }
   ],
   "lateral": {
@@ -4850,6 +5231,46 @@
     0.89,
     0.75,
     0.7
+   ]
+  },
+  "segunda": {
+   "alt": "Uma figura de manto, sob um astro, diante de uma forma clara na noite.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "friedrich-nietzsche/chaos-in-sich-haben/lateral",
+   "w": 300,
+   "h": 376,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.92
    ]
   }
  },
@@ -5038,6 +5459,13 @@
     ],
     "obra": "Walter Crane, em Clarence Cook, The House Beautiful, Nova York, 1878",
     "link": "https://commons.wikimedia.org/wiki/File:Clarence_Cook%2C_The_House_Beautiful._Frontispiz_Ausgabe_1878.JPG"
+   },
+   {
+    "legendas": [
+     "Ao pé do fogo"
+    ],
+    "obra": "Jan van de Velde II, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:Pannenkoekenbakster._NL-HlmNHA_53012552.JPG"
    }
   ],
   "lateral": {
@@ -5082,6 +5510,46 @@
     0.91,
     0.9,
     0.89
+   ]
+  },
+  "segunda": {
+   "alt": "Uma velha frita bolos para as crianças, ao pé do fogo, à noite.",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "machado-de-assis/soneto-de-natal/lateral",
+   "w": 300,
+   "h": 359,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9
    ]
   }
  },
@@ -5565,6 +6033,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n349"
+   },
+   {
+    "legendas": [
+     "Charles Meryon no leito"
+    ],
+    "obra": "Léopold Flameng, 1858",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles_Meryon_1858%2C_G.12028(2).jpg"
    }
   ],
   "lateral": {
@@ -5601,6 +6076,51 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um homem curvado na cama, com a sombra enorme na parede.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.4,
+    0.4
+   ],
+   "de": "william-shakespeare/tomorrow-and-tomorrow/lateral",
+   "w": 300,
+   "h": 220,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.91,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.88,
+    0.73
    ]
   }
  },
@@ -5746,6 +6266,13 @@
     ],
     "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
     "link": "https://archive.org/details/atmosphere00flamiala/page/n118"
+   },
+   {
+    "legendas": [
+     "Caminho na serra"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n469"
    }
   ],
   "lateral": {
@@ -5786,6 +6313,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um caminho entre rochas, com uma árvore seca diante de um vale.",
+   "movimento": [
+    "areia"
+   ],
+   "de": "euclides-da-cunha/o-sertanejo-e-antes-de-tudo-um-forte/lateral",
+   "w": 300,
+   "h": 271,
+   "alcance": [
+    0.78,
+    0.83,
+    0.88,
+    0.91,
+    0.95,
+    0.96,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.97,
+    0.97,
+    0.98,
+    0.98,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.94,
+    0.93,
+    0.91,
+    0.88,
+    0.84,
+    0.8,
+    0.75
    ]
   }
  },
@@ -6499,7 +7066,8 @@
    {
     "legendas": [
      "Guatsetto e Mestolino",
-     "Guatsetto"
+     "Guatsetto",
+     "Lucia e Trastullo"
     ],
     "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
     "link": "https://commons.wikimedia.org/wiki/File:Balli_di_Sfessania%2C_Guatsetto_-_Mestolino._Septi%C3%A8me_num%C3%A9ro_d'une_suite_de_24_pi%C3%A8ces_(Lieure_385%2C_Meaume_645)%2C_GDUT1321.jpg"
@@ -6534,6 +7102,46 @@
     0.58,
     0.9,
     0.99,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "segunda": {
+   "alt": "Um homem mascarado, de joelhos, beija a mão de uma mulher.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "sor-juana-ines-de-la-cruz/hombres-necios-que-acusais/lateral",
+   "w": 300,
+   "h": 246,
+   "alcance": [
+    0.37,
+    0.37,
+    0.39,
+    0.39,
+    0.38,
+    0.38,
+    0.9,
+    0.39,
+    0.41,
+    0.45,
+    0.51,
+    0.75,
+    0.77,
+    0.76,
+    0.82,
+    0.85,
+    1,
+    1,
+    1,
+    1,
+    1,
     1,
     1,
     1,
@@ -6749,7 +7357,8 @@
    },
    {
     "legendas": [
-     "Grupo à sombra de um carvalho enorme"
+     "Grupo à sombra de um carvalho enorme",
+     "Gente descansa no vale, sob uma árvore"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n41"
@@ -6793,6 +7402,46 @@
     0.99,
     0.8
    ]
+  },
+  "segunda": {
+   "alt": "Gente descansa no vale, sob uma árvore",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "ricardo-reis/quer-pouco/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "alvaro-de-campos/sou-eu-eu-mesmo-tal-qual-resultei-de-tudo": {
@@ -6810,6 +7459,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n94"
+   },
+   {
+    "legendas": [
+     "Entrada de casa coberta de hera"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop01tayl/page/n417"
    }
   ],
   "lateral": {
@@ -6850,6 +7506,46 @@
     0.86,
     0.77
    ]
+  },
+  "segunda": {
+   "alt": "Entrada de casa coberta de hera",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "fernando-pessoa/eu-amo-tudo-o-que-foi/lateral",
+   "w": 300,
+   "h": 424,
+   "alcance": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
   }
  },
  "alvaro-de-campos/tabacaria": {
@@ -6871,6 +7567,20 @@
     ],
     "obra": "Gustave Doré, London: A Pilgrimage, 1872",
     "link": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Ludgate_Hill.jpg"
+   },
+   {
+    "legendas": [
+     "A planta do tabaco, com cachimbos e fumaça"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
+    "link": "https://archive.org/details/lesfleursanime01gran/page/n84"
+   },
+   {
+    "legendas": [
+     "O fumante risonho"
+    ],
+    "obra": "Adriaen van Ostade, século XVII",
+    "link": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_Smiling_Smoker.jpg"
    }
   ],
   "lateral": {
@@ -6911,6 +7621,9 @@
   },
   "segunda": {
    "alt": "Um homem de barba fuma um charuto, com a sombra na parede.",
+   "movimento": [
+    "nevoa"
+   ],
    "w": 300,
    "h": 435,
    "alcance": [
@@ -6943,6 +7656,86 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "terceira": {
+   "alt": "A planta do tabaco, com cachimbos e fumaça",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "charles-baudelaire/le-gout-de-l-infini/lateral",
+   "w": 300,
+   "h": 347,
+   "alcance": [
+    0.76,
+    0.84,
+    0.87,
+    0.87,
+    0.88,
+    0.88,
+    0.93,
+    0.94,
+    0.93,
+    0.92,
+    0.9,
+    0.9,
+    0.89,
+    0.87,
+    0.93,
+    0.94,
+    0.98,
+    0.98,
+    0.96,
+    0.91,
+    0.89,
+    0.88,
+    0.88,
+    0.89,
+    0.93,
+    0.96,
+    0.98,
+    0.98,
+    0.93
+   ]
+  },
+  "quarta": {
+   "alt": "Um homem de chapéu, sentado à mesa com um cachimbo, sorri.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "bocage/magro-de-olhos-azues/lateral",
+   "w": 300,
+   "h": 287,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
    ]
   },
   "ornamento": {
@@ -7707,6 +8500,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n477"
+   },
+   {
+    "legendas": [
+     "O prado em Villerville"
+    ],
+    "obra": "Charles-François Daubigny, 1875",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Meadow_at_Grave%2C_near_Villerville_(Le_Pre_des_Graves%2C_a_Villerville)%2C_1875%2C_NGA_33790.jpg"
    }
   ],
   "lateral": {
@@ -7746,6 +8546,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um prado de capim ao vento, sob nuvens.",
+   "movimento": [
+    "vento"
+   ],
+   "de": "edna-st-vincent-millay/afternoon-on-a-hill/lateral",
+   "w": 300,
+   "h": 305,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
    ]
   }
  },
@@ -8866,7 +9706,8 @@
    },
    {
     "legendas": [
-     "Chuva forte sobre a cidade"
+     "Chuva forte sobre a cidade",
+     "Gente e animais fogem da enchente nas árvores"
     ],
     "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
     "link": "https://archive.org/details/atmosphere00flamiala/page/n401"
@@ -8877,6 +9718,46 @@
    "movimento": [
     "chuva"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Gente e animais fogem da enchente nas árvores",
+   "movimento": [
+    "chuva"
+   ],
+   "de": "gerard-manley-hopkins/carrion-comfort/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -9765,6 +10646,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n391"
+   },
+   {
+    "legendas": [
+     "A rua da Cité"
+    ],
+    "obra": "Fédor Hoffbauer e Émile Deschamps, 1875–1882",
+    "link": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_la_Rue_de_la_cit%C3%A9%2C_1850_-_Ancienne_Rue_de_la_lanterne.jpg"
    }
   ],
   "lateral": {
@@ -9804,6 +10692,46 @@
     1,
     1,
     1
+   ]
+  },
+  "segunda": {
+   "alt": "Uma rua de cidade, com fachadas altas, um carro e um lampião.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "virginia-woolf/a-luminous-halo/lateral",
+   "w": 300,
+   "h": 362,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91
    ]
   }
  },
@@ -9887,6 +10815,20 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n92"
+   },
+   {
+    "legendas": [
+     "O quarto escuro"
+    ],
+    "obra": "Charles-François Daubigny, Intérieur d’une auberge, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Interior_of_an_Inn_(Interieur_d'une_auberge)%2C_1862%2C_NGA_60844.jpg"
+   },
+   {
+    "legendas": [
+     "Inverno no campo"
+    ],
+    "obra": "Gravura neerlandesa, 1869–1929, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:'s_Winters_buiten_(titel_op_object)%2C_RP-P-1904-2678.jpg"
    }
   ],
   "lateral": {
@@ -9924,6 +10866,91 @@
     1,
     1,
     0.99
+   ]
+  },
+  "segunda": {
+   "alt": "Um quarto escuro, com a luz de uma lanterna no chão.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.45,
+    0.78,
+    0.4
+   ],
+   "de": "marcel-proust/longtemps-je-me-suis-couche/lateral",
+   "w": 300,
+   "h": 285,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.76
+   ]
+  },
+  "terceira": {
+   "alt": "Árvores altas e um canal entre margens nevadas.",
+   "movimento": [
+    "neve"
+   ],
+   "de": "james-joyce/snow-was-general-all-over-ireland/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -10179,6 +11206,27 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n529"
+   },
+   {
+    "legendas": [
+     "Meu destino"
+    ],
+    "obra": "Victor Hugo, Ma destinée, 1867",
+    "link": "https://commons.wikimedia.org/wiki/File:Ma_destin%C3%A9e_(My_Destiny)_by_Victor_Hugo%2C_1867.jpg"
+   },
+   {
+    "legendas": [
+     "O navio na tempestade"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_05.jpg"
+   },
+   {
+    "legendas": [
+     "Ondas e rochas na tempestade"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop02tayl/page/n296"
    }
   ],
   "lateral": {
@@ -10186,6 +11234,126 @@
    "movimento": [
     "agua"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Uma onda enorme se curva, coberta de espuma.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "louise-labe/je-vis-je-meurs/lateral",
+   "w": 300,
+   "h": 260,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.75
+   ]
+  },
+  "terceira": {
+   "alt": "O oceano inteiro em ondas, e um navio minúsculo no meio.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "lautreamont/vieil-ocean/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "quarta": {
+   "alt": "Ondas e rochas na tempestade",
+   "movimento": [
+    "agua"
+   ],
+   "de": "olavo-bilac/as-ondas/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -11797,7 +12965,8 @@
    },
    {
     "legendas": [
-     "Bólide cruza o céu sobre os viajantes"
+     "Bólide cruza o céu sobre os viajantes",
+     "A lua com halo sobre a cidade"
     ],
     "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
     "link": "https://archive.org/details/atmosphere00flamiala/page/n187"
@@ -11810,6 +12979,46 @@
     "cadentes"
    ],
    "de": "edgar-allan-poe/a-dream/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A lua com halo sobre a cidade",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "edgar-allan-poe/evening-star/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -12885,6 +14094,13 @@
     ],
     "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
     "link": "https://archive.org/details/atmosphere00flamiala/page/n472"
+   },
+   {
+    "legendas": [
+     "O navio na tempestade"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_05.jpg"
    }
   ],
   "lateral": {
@@ -12893,6 +14109,46 @@
     "nevoa"
    ],
    "de": "fernando-pessoa/a-noite-vai-alta/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "O oceano inteiro em ondas, e um navio minúsculo no meio.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "lautreamont/vieil-ocean/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -13920,7 +15176,8 @@
    },
    {
     "legendas": [
-     "O cardo recebe a visita de um burro"
+     "O cardo recebe a visita de um burro",
+     "O Amor balança um galho de murta"
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n370"
@@ -13961,6 +15218,46 @@
     0.99,
     0.95,
     0.96
+   ]
+  },
+  "segunda": {
+   "alt": "O Amor balança um galho de murta",
+   "movimento": [
+    "petalas"
+   ],
+   "de": "edgar-allan-poe/hymn-to-aristogeiton-and-harmodius/lateral",
+   "w": 300,
+   "h": 408,
+   "alcance": [
+    0.48,
+    0.63,
+    0.74,
+    0.86,
+    0.85,
+    0.81,
+    0.8,
+    0.99,
+    0.95,
+    0.95,
+    1,
+    0.87,
+    0.97,
+    0.96,
+    0.88,
+    0.77,
+    0.77,
+    0.89,
+    0.93,
+    0.94,
+    0.91,
+    0.88,
+    0.89,
+    1,
+    1,
+    0.79,
+    0.81,
+    0.76,
+    1
    ]
   }
  },
@@ -15158,6 +16455,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n197"
+   },
+   {
+    "legendas": [
+     "O rio Inhomirim"
+    ],
+    "obra": "Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:Rio_Jnhomerim.jpg"
    }
   ],
   "lateral": {
@@ -15199,6 +16503,46 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "Um barco com homens sobe um rio entre matas fechadas.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "joseph-conrad/going-up-that-river/lateral",
+   "w": 300,
+   "h": 283,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.94,
+    0.76
+   ]
   }
  },
  "carlos-marighella/capoeira": {
@@ -15223,6 +16567,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n164"
+   },
+   {
+    "legendas": [
+     "Aldeia dos Tapuias"
+    ],
+    "obra": "Victor Adam, a partir de Johann Moritz Rugendas, 1835",
+    "link": "https://commons.wikimedia.org/wiki/File:Adam%2C_Victor._Aldea_des_Tapuyos.jpeg"
    }
   ],
   "lateral": {
@@ -15259,6 +16610,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Gente reunida numa aldeia, sob uma grande árvore.",
+   "movimento": [
+    "folhas"
+   ],
+   "de": "goncalves-dias/i-juca-pirama-x/lateral",
+   "w": 300,
+   "h": 248,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.96,
+    0.75
    ]
   }
  },
@@ -15347,6 +16738,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n494"
+   },
+   {
+    "legendas": [
+     "O rochedo no mar"
+    ],
+    "obra": "Victor Hugo, Le Rocher Ortach, 1864",
+    "link": "https://commons.wikimedia.org/wiki/File:Le_rocher_Ortach.jpg"
    }
   ],
   "lateral": {
@@ -15387,6 +16785,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um rochedo escuro no mar, sob nuvens.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "sara-teasdale/i-am-not-yours/lateral",
+   "w": 300,
+   "h": 281,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.94,
+    0.76
    ]
   }
  },
@@ -15714,6 +17152,13 @@
     ],
     "obra": "Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
     "link": "https://commons.wikimedia.org/wiki/File:Praya_Rodriguez.jpg"
+   },
+   {
+    "legendas": [
+     "Laranjeira"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_120)_(7851505600).jpg"
    }
   ],
   "lateral": {
@@ -15753,6 +17198,46 @@
     0.91,
     0.92,
     0.92
+   ]
+  },
+  "segunda": {
+   "alt": "Um galho de laranjeira, com o fruto e as flores.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "vicente-de-carvalho/velho-tema-i/lateral",
+   "w": 300,
+   "h": 377,
+   "alcance": [
+    0.59,
+    0.62,
+    0.64,
+    0.83,
+    0.83,
+    0.83,
+    0.83,
+    0.98,
+    0.95,
+    0.89,
+    0.85,
+    0.87,
+    0.87,
+    0.84,
+    0.79,
+    0.82,
+    0.83,
+    0.83,
+    0.84,
+    0.83,
+    0.82,
+    0.79,
+    0.74,
+    0.55,
+    0.82,
+    0.5,
+    0.49,
+    0.49,
+    0.47
    ]
   }
  },
@@ -16094,6 +17579,13 @@
     ],
     "obra": "Adriaen van Ostade, c. 1667",
     "link": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Ostade_-_Os_cantores.jpg"
+   },
+   {
+    "legendas": [
+     "A mulher na janela"
+    ],
+    "obra": "James McNeill Whistler, Once a Week, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p090.png"
    }
   ],
   "lateral": {
@@ -16133,6 +17625,51 @@
     0.95,
     0.95,
     0.81
+   ]
+  },
+  "segunda": {
+   "alt": "Uma mulher de vestido longo, sentada junto à janela aberta.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.4,
+    0.2,
+    0.35
+   ],
+   "de": "florbela-espanca/os-versos-que-te-fiz/lateral",
+   "w": 300,
+   "h": 442,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.88
    ]
   }
  },
@@ -17167,10 +18704,18 @@
    },
    {
     "legendas": [
-     "A planta do tabaco, com cachimbos e fumaça"
+     "A planta do tabaco, com cachimbos e fumaça",
+     "A papoula, dama que espalha o sono"
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n84"
+   },
+   {
+    "legendas": [
+     "Os Alpes de Grenoble a Chambéry"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Chain_of_Alps_from_Grenoble_to_Chamberi_(Liber_Studiorum%2C_part_X%2C_plate_49)_MET_DP821485.jpg"
    }
   ],
   "lateral": {
@@ -17210,6 +18755,91 @@
     0.98,
     0.98,
     0.93
+   ]
+  },
+  "segunda": {
+   "alt": "A papoula, dama que espalha o sono",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "charles-baudelaire/le-lethe/lateral",
+   "w": 300,
+   "h": 372,
+   "alcance": [
+    1,
+    0.74,
+    0.81,
+    0.87,
+    0.89,
+    0.92,
+    0.93,
+    0.97,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.99,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.97,
+    0.95,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.89,
+    0.85,
+    0.55
+   ]
+  },
+  "terceira": {
+   "alt": "Raios de sol descem sobre montanhas e uma planície.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "de": "gregorio-de-matos/nasce-o-sol/lateral",
+   "w": 300,
+   "h": 294,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
    ]
   }
  },
@@ -17352,6 +18982,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n496"
+   },
+   {
+    "legendas": [
+     "Figura com cabeça de fera avança sob o raio"
+    ],
+    "obra": "Francis Quarles, Quarles’ Emblems, il. Charles Bennett e W. Harry Rogers, Londres, 1861",
+    "link": "https://archive.org/details/quarlesemblems00quar/page/n221"
    }
   ],
   "lateral": {
@@ -17392,6 +19029,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Figura com cabeça de fera avança sob o raio",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "gerard-de-nerval/anteros/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.99,
+    0.88,
+    0.83,
+    0.88,
+    0.93,
+    0.59,
+    0.9,
+    0.95,
+    0.96,
+    0.96,
+    0.96,
+    0.97,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.9,
+    0.96,
+    0.97,
+    0.96,
+    0.92,
+    0.77,
+    0.78,
+    0.91,
+    0.87,
+    0.76,
+    0.81,
+    0,
+    0
    ]
   }
  },
@@ -17949,6 +19626,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n99"
+   },
+   {
+    "legendas": [
+     "Diante do fogo"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Paul_Gustave_Dore_Raven3.jpg"
    }
   ],
   "lateral": {
@@ -17990,6 +19674,46 @@
     1,
     1
    ]
+  },
+  "segunda": {
+   "alt": "Uma figura sentada diante da lareira e outra de pé, na penumbra.",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "william-butler-yeats/when-you-are-old/lateral",
+   "w": 300,
+   "h": 395,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
+   ]
   }
  },
  "charles-bukowski/encurralado": {
@@ -18014,6 +19738,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n298"
+   },
+   {
+    "legendas": [
+     "Dois na noite"
+    ],
+    "obra": "Charles-François Daubigny, La Recherche d’une auberge, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Search_for_an_Inn_(La_Recherche_d'une_auberge)%2C_1862%2C_NGA_60843.jpg"
    }
   ],
   "lateral": {
@@ -18055,6 +19786,51 @@
     0.95,
     0.94
    ]
+  },
+  "segunda": {
+   "alt": "Duas figuras com uma lanterna caminham na noite.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.6,
+    0.78,
+    0.45
+   ],
+   "de": "jose-asuncion-silva/nocturno/lateral",
+   "w": 300,
+   "h": 326,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.91,
+    0.81
+   ]
   }
  },
  "charles-bukowski/entao-queres-ser-um-escritor": {
@@ -18074,6 +19850,13 @@
     ],
     "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
     "link": "https://archive.org/details/atmosphere00flamiala/page/n175"
+   },
+   {
+    "legendas": [
+     "Homem que escreve"
+    ],
+    "obra": "Gravura holandesa, 1639",
+    "link": "https://commons.wikimedia.org/wiki/File:Portret_van_Nicolaas_Boddink_van_Laer%2C_Inventarisnummer_NL-HlmNHA_53013601.JPG"
    }
   ],
   "lateral": {
@@ -18112,6 +19895,51 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "Um homem de barba longa, com a pena na mão, diante de um caderno.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.85,
+    0.9,
+    0.35
+   ],
+   "de": "graciliano-ramos/comeco-declarando-que-me-chamo-paulo-honorio/lateral",
+   "w": 300,
+   "h": 345,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
+   ]
   }
  },
  "charles-bukowski/o-passaro-azul": {
@@ -18133,6 +19961,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n261"
+   },
+   {
+    "legendas": [
+     "Menino no chão do bosque, com passarinhos"
+    ],
+    "obra": "William Blake, Songs of Innocence, il. Honor C. Appleton, Londres, 1911",
+    "link": "https://archive.org/details/innocencesongs00blakuoft/page/n116"
    }
   ],
   "lateral": {
@@ -18173,6 +20008,46 @@
     0.87,
     0.84,
     0.69
+   ]
+  },
+  "segunda": {
+   "alt": "Menino no chão do bosque, com passarinhos",
+   "movimento": [
+    "aves"
+   ],
+   "de": "william-blake/the-blossom/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -18316,6 +20191,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n241"
+   },
+   {
+    "legendas": [
+     "Perfil"
+    ],
+    "obra": "Odilon Redon, 1887",
+    "link": "https://commons.wikimedia.org/wiki/File:Dramatique_et_grandiose_avec_sa_figure_de_pr%C3%A9tresse_druidique_Odilon_Redon.jpg"
    }
   ],
   "lateral": {
@@ -18356,6 +20238,51 @@
     0.92,
     0.91,
     0.89
+   ]
+  },
+  "segunda": {
+   "alt": "O perfil de uma mulher de cabelos escuros, meio na sombra.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.7,
+    0.45,
+    0.4
+   ],
+   "de": "dino-campana/la-chimera/lateral",
+   "w": 300,
+   "h": 403,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.84
    ]
   }
  },
@@ -18739,6 +20666,13 @@
     ],
     "obra": "William Blake, Songs of Innocence, il. Honor C. Appleton, Londres, 1911",
     "link": "https://archive.org/details/innocencesongs00blakuoft/page/n81"
+   },
+   {
+    "legendas": [
+     "A fiandeira"
+    ],
+    "obra": "A Family Flight around Home, Boston, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:A_family_flight_around_home_(1884)_(14597964180).jpg"
    }
   ],
   "lateral": {
@@ -18779,6 +20713,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Uma velha fia com a roca junto à lareira.",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "pierre-de-ronsard/quand-vous-serez-bien-vieille/lateral",
+   "w": 300,
+   "h": 292,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
    ]
   }
  },
@@ -19436,6 +21410,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n395"
+   },
+   {
+    "legendas": [
+     "Interior de igreja"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Church_(Liber_Studiorum%2C_part_XIV%2C_plate_70)_MET_DP821585.jpg"
    }
   ],
   "lateral": {
@@ -19473,6 +21454,46 @@
     1,
     1,
     1
+   ]
+  },
+  "segunda": {
+   "alt": "Uma janela gótica ilumina a penumbra de uma igreja.",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "machado-de-assis/circulo-vicioso/lateral",
+   "w": 300,
+   "h": 292,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
    ]
   }
  },
@@ -19860,6 +21881,13 @@
     ],
     "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
     "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_104)_(7851491138).jpg"
+   },
+   {
+    "legendas": [
+     "A harpista"
+    ],
+    "obra": "A partir de Melchior Lorck",
+    "link": "https://commons.wikimedia.org/wiki/File:Turkish_woman_playing_the_harp%2C_Melchior_Lorich%2C_17th_century.jpg"
    }
   ],
   "lateral": {
@@ -19899,6 +21927,46 @@
     0.84,
     0.59,
     0.79
+   ]
+  },
+  "segunda": {
+   "alt": "Uma mulher sentada toca uma harpa enorme, junto de uma cortina.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro/lateral",
+   "w": 300,
+   "h": 420,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.89,
+    0.87
    ]
   }
  },
@@ -20562,6 +22630,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n111"
+   },
+   {
+    "legendas": [
+     "A flor de laranjeira, noiva"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
+    "link": "https://archive.org/details/lesfleursanime01gran/page/n363"
    }
   ],
   "lateral": {
@@ -20598,6 +22673,46 @@
     1,
     1,
     1
+   ]
+  },
+  "segunda": {
+   "alt": "A flor de laranjeira, noiva",
+   "movimento": [
+    "petalas"
+   ],
+   "de": "edgar-allan-poe/song-i-saw-thee-on-thy-bridal-day/lateral",
+   "w": 300,
+   "h": 358,
+   "alcance": [
+    0.85,
+    0.87,
+    0.88,
+    0.9,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.94,
+    0.94,
+    0.96,
+    0.95,
+    0.89,
+    0.89,
+    0.6
    ]
   }
  },
@@ -21076,6 +23191,20 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n51"
+   },
+   {
+    "legendas": [
+     "Rosa"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_102)_(7851489188).jpg"
+   },
+   {
+    "legendas": [
+     "A druidesa"
+    ],
+    "obra": "Odilon Redon, Druidesse, 1891",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Druidesse.jpg"
    }
   ],
   "lateral": {
@@ -21115,6 +23244,86 @@
     0.97,
     0.79,
     0.74
+   ]
+  },
+  "segunda": {
+   "alt": "Uma rosa aberta, com botões e folhas.",
+   "movimento": [
+    "petalas"
+   ],
+   "de": "garcilaso-de-la-vega/en-tanto-que-de-rosa-y-azucena/lateral",
+   "w": 300,
+   "h": 370,
+   "alcance": [
+    0.8,
+    0.83,
+    0.87,
+    0.85,
+    0.86,
+    0.86,
+    0.83,
+    0.81,
+    0.79,
+    0.78,
+    0.81,
+    0.83,
+    0.71,
+    0.7,
+    0.69,
+    0.69,
+    0.68,
+    0.7,
+    0.75,
+    0.85,
+    0.9,
+    0.93,
+    0.94,
+    0.95,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.89
+   ]
+  },
+  "terceira": {
+   "alt": "O perfil de uma mulher de véu, iluminado na noite.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "lord-byron/she-walks-in-beauty/lateral",
+   "w": 300,
+   "h": 340,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.95,
+    0.81
    ]
   }
  },
@@ -21202,6 +23411,13 @@
     ],
     "obra": "Francis Quarles, Quarles’ Emblems, il. Charles Bennett e W. Harry Rogers, Londres, 1861",
     "link": "https://archive.org/details/quarlesemblems00quar/page/n265"
+   },
+   {
+    "legendas": [
+     "A harpista"
+    ],
+    "obra": "A partir de Melchior Lorck",
+    "link": "https://commons.wikimedia.org/wiki/File:Turkish_woman_playing_the_harp%2C_Melchior_Lorich%2C_17th_century.jpg"
    }
   ],
   "lateral": {
@@ -21241,6 +23457,46 @@
     0.83,
     0.83,
     0
+   ]
+  },
+  "segunda": {
+   "alt": "Uma mulher sentada toca uma harpa enorme, junto de uma cortina.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro/lateral",
+   "w": 300,
+   "h": 420,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.89,
+    0.87
    ]
   }
  },
@@ -21590,17 +23846,34 @@
   "origens": [
    {
     "legendas": [
-     "Aldeia e ponte ao pé das montanhas"
+     "Aldeia e ponte ao pé das montanhas",
+     "Cavaleiros na praia, sob as nuvens"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n181"
    },
    {
     "legendas": [
-     "Castelo na crista do morro"
+     "Castelo na crista do morro",
+     "Águias em volta de um penhasco",
+     "Castelo no alto do morro, com cavaleiros"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n376"
+   },
+   {
+    "legendas": [
+     "A baía de Weymouth"
+    ],
+    "obra": "Maxime Lalanne, a partir de John Constable",
+    "link": "https://commons.wikimedia.org/wiki/File:Baie_de_Weymouth_(Constable)_-_Lalanne_sc._d'ap._Constable._LCCN2003674013.jpg"
+   },
+   {
+    "legendas": [
+     "A Jungfrau"
+    ],
+    "obra": "Félix Vallotton, La Jungfrau, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_La_Jungfrau_1892.jpg"
    }
   ],
   "lateral": {
@@ -21608,6 +23881,206 @@
    "movimento": [
     "nevoa"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Águias em volta de um penhasco",
+   "movimento": [
+    "aves"
+   ],
+   "de": "victor-hugo/a-mon-ami-s-b/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "terceira": {
+   "alt": "Um clarão entre nuvens de tempestade, sobre uma praia.",
+   "movimento": [
+    "chuva"
+   ],
+   "de": "charles-baudelaire/l-ennemi/lateral",
+   "w": 300,
+   "h": 327,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.92,
+    0.81
+   ]
+  },
+  "quarta": {
+   "alt": "Castelo no alto do morro, com cavaleiros",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "jose-saramago/cavalaria/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "quinta": {
+   "alt": "Uma montanha branca sob a lua crescente e as estrelas.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "fiodor-tiutchev/silentium/lateral",
+   "w": 300,
+   "h": 223,
+   "alcance": [
+    0.96,
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.9,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.93,
+    0.9,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.88,
+    0.73
+   ]
+  },
+  "sexta": {
+   "alt": "Cavaleiros na praia, sob as nuvens",
+   "movimento": [
+    "areia"
+   ],
+   "de": "william-blake/mock-on-mock-on-voltaire-rousseau/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -21650,7 +24123,8 @@
   "origens": [
    {
     "legendas": [
-     "Praça com mercado e fonte"
+     "Praça com mercado e fonte",
+     "Torre de igreja acima das casas"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n469"
@@ -21661,6 +24135,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n420"
+   },
+   {
+    "legendas": [
+     "Homem caído no quarto em chamas"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n449"
    }
   ],
   "lateral": {
@@ -21700,6 +24181,86 @@
     0.8,
     0.75,
     0.68
+   ]
+  },
+  "segunda": {
+   "alt": "Homem caído no quarto em chamas",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "aleksandr-puchkin/a-carta-incinerada/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "terceira": {
+   "alt": "Torre de igreja acima das casas",
+   "movimento": [
+    "aves"
+   ],
+   "de": "olavo-bilac/os-sinos/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -21755,6 +24316,46 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "As ruínas do Coliseu",
+   "movimento": [
+    "morcegos"
+   ],
+   "de": "bertolt-brecht/fragen-eines-lesenden-arbeiters/lateral",
+   "w": 300,
+   "h": 412,
+   "alcance": [
+    0.69,
+    0.67,
+    0.67,
+    0.95,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.99,
+    0.99,
+    0.99,
+    0.99,
+    0.99,
+    0.99
+   ]
   }
  },
  "edgar-allan-poe/the-conqueror-worm": {
@@ -21769,6 +24370,13 @@
     ],
     "obra": "Edmond Texier, Tableau de Paris, t. 1, Paris, 1852",
     "link": "https://archive.org/details/tableaudeparis01texi/page/n64"
+   },
+   {
+    "legendas": [
+     "Um verme"
+    ],
+    "obra": "Brehms Tierleben, Leipzig",
+    "link": "https://commons.wikimedia.org/wiki/File:Arenia_fragilis.png"
    }
   ],
   "lateral": {
@@ -21805,6 +24413,46 @@
     0.97,
     0.96,
     0.9
+   ]
+  },
+  "segunda": {
+   "alt": "O corpo anelado de um verme, enrolado em laços.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "augusto-dos-anjos/psychologia-de-um-vencido/lateral",
+   "w": 300,
+   "h": 201,
+   "alcance": [
+    0.8,
+    0.87,
+    0.9,
+    0.93,
+    0.94,
+    0.95,
+    0.97,
+    0.98,
+    0.98,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.93,
+    0.91,
+    0.87,
+    0.52,
+    0.53,
+    0.53,
+    0.53,
+    0.52,
+    0.51,
+    0.5,
+    0.45,
+    0.42,
+    0
    ]
   }
  },
@@ -21884,6 +24532,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n87"
+   },
+   {
+    "legendas": [
+     "A porta"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:The_Raven_(1884)_pg_37.jpg"
    }
   ],
   "lateral": {
@@ -21923,6 +24578,51 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Uma porta alta se entreabre e deixa ver uma figura.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.6,
+    0.4
+   ],
+   "de": "gerard-de-nerval/le-reve-est-une-seconde-vie/lateral",
+   "w": 300,
+   "h": 454,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.92,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.91
    ]
   }
  },
@@ -22161,6 +24861,46 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "Arco coberto de hera num jardim, sob a lua",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "fernando-pessoa/a-lembrada-cancao/lateral",
+   "w": 300,
+   "h": 271,
+   "alcance": [
+    0.69,
+    0.8,
+    0.87,
+    0.91,
+    0.94,
+    0.96,
+    0.98,
+    0.99,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.96,
+    0.9,
+    0.86
+   ]
   }
  },
  "edgar-allan-poe/to-isadore": {
@@ -22184,6 +24924,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 2, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime02gran/page/n177"
+   },
+   {
+    "legendas": [
+     "A violeta"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, Paris, 1847",
+    "link": "https://commons.wikimedia.org/wiki/File:Violette_(Grandville).jpg"
    }
   ],
   "lateral": {
@@ -22224,6 +24971,46 @@
     0.91,
     0.88,
     0.82
+   ]
+  },
+  "segunda": {
+   "alt": "Uma moça sentada entre folhas e flores de violeta.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "eduard-moerike/er-ists/lateral",
+   "w": 300,
+   "h": 315,
+   "alcance": [
+    0.44,
+    0.57,
+    0.81,
+    0.87,
+    0.84,
+    0.81,
+    0.81,
+    0.83,
+    0.86,
+    0.9,
+    0.99,
+    0.99,
+    1,
+    0.99,
+    1,
+    0.99,
+    0.97,
+    0.98,
+    0.98,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.95,
+    0.88,
+    0.85
    ]
   }
  },
@@ -22424,6 +25211,14 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n387"
+   },
+   {
+    "legendas": [
+     "Lago escuro sob a montanha",
+     "A alameda de tílias"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop01tayl/page/n61"
    }
   ],
   "lateral": {
@@ -22431,6 +25226,87 @@
    "movimento": [
     "vento"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Lago escuro sob a montanha",
+   "movimento": [
+    "agua",
+    "nevoa"
+   ],
+   "de": "ricardo-reis/amo-o-que-vejo-porque-deixarei/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "terceira": {
+   "alt": "Uma alameda de árvores altas, com o chão coberto de folhas.",
+   "movimento": [
+    "folhas"
+   ],
+   "de": "rainer-maria-rilke/herbst/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -26156,6 +29032,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n274"
+   },
+   {
+    "legendas": [
+     "Olhos fechados"
+    ],
+    "obra": "Odilon Redon, Yeux clos, 1890",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon%2C_Yeux_Clos_(Closed_Eyes)%2C_1890%2C_NGA_40271.jpg"
    }
   ],
   "lateral": {
@@ -26197,6 +29080,46 @@
     0.84,
     0.87,
     0.86
+   ]
+  },
+  "segunda": {
+   "alt": "Um rosto de olhos fechados, que mal se define, acima de uma água calma.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "paul-verlaine/mon-reve-familier/lateral",
+   "w": 300,
+   "h": 319,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.78
    ]
   }
  },
@@ -26466,6 +29389,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n235"
+   },
+   {
+    "legendas": [
+     "Luar sobre a água"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n126"
    }
   ],
   "lateral": {
@@ -26506,6 +29436,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A lua abre as nuvens e ilumina uma água calma.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "luis-de-camoes/alma-minha-gentil/lateral",
+   "w": 300,
+   "h": 361,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91
    ]
   }
  },
@@ -27018,6 +29988,20 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n383"
+   },
+   {
+    "legendas": [
+     "O navio ao luar"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_20.jpg"
+   },
+   {
+    "legendas": [
+     "A aparição sobre o mar"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-24.jpg"
    }
   ],
   "lateral": {
@@ -27056,6 +30040,92 @@
     0.92,
     0.9,
     0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A lua entre névoa, sobre um mar vazio e um navio distante.",
+   "movimento": [
+    "agua",
+    "luz"
+   ],
+   "brilho": [
+    0.76,
+    0.2,
+    0.35
+   ],
+   "de": "antero-de-quental/oceano-nox/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "terceira": {
+   "alt": "Uma figura de véu claro flutua sobre o mar, sob a lua.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "alvares-de-azevedo/pallida-a-luz-da-lampada-sombria/lateral",
+   "w": 300,
+   "h": 426,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.94,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.89,
     0.87
    ]
   }
@@ -28520,6 +31590,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n472"
+   },
+   {
+    "legendas": [
+     "A videira, dama com cacho de uvas"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, t. 2, Paris, 1867",
+    "link": "https://archive.org/details/lesfleursanime02gran/page/n49"
    }
   ],
   "lateral": {
@@ -28556,6 +31633,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A videira, dama com cacho de uvas",
+   "movimento": [
+    "folhas"
+   ],
+   "de": "aleksandr-puchkin/a-uva/lateral",
+   "w": 300,
+   "h": 344,
+   "alcance": [
+    0,
+    0.92,
+    0.55,
+    0.89,
+    0.98,
+    0.89,
+    0.92,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.97,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.97,
+    0.97,
+    0.96,
+    0.97,
+    0.96,
+    0.97,
+    0.95,
+    0.94,
+    1,
+    1,
+    1
    ]
   }
  },
@@ -28754,6 +31871,13 @@
     ],
     "obra": "Jacques Callot, Les Misères et les malheurs de la guerre, 1633",
     "link": "https://commons.wikimedia.org/wiki/File:Les_mis%C3%A8res_et_les_malheurs_de_la_guerre_-_11_-_La_pendaison.png"
+   },
+   {
+    "legendas": [
+     "Urubus"
+    ],
+    "obra": "John James Audubon, The Birds of America, Londres, 1827–1838",
+    "link": "https://commons.wikimedia.org/wiki/File:106_Black_Vulture_or_Carrion_Crow.jpg"
    }
   ],
   "lateral": {
@@ -28794,6 +31918,46 @@
     0.95,
     0.76
    ]
+  },
+  "segunda": {
+   "alt": "Dois urubus sobre um animal morto.",
+   "movimento": [
+    "aves"
+   ],
+   "de": "augusto-dos-anjos/budhismo-moderno/lateral",
+   "w": 300,
+   "h": 169,
+   "alcance": [
+    0.56,
+    0.64,
+    0.62,
+    0.63,
+    0.66,
+    0.81,
+    0.83,
+    0.86,
+    0.86,
+    0.86,
+    0.84,
+    0.72,
+    0.7,
+    0.69,
+    0.72,
+    0.75,
+    0.78,
+    0.79,
+    0.91,
+    0.97,
+    0.99,
+    0.99,
+    1,
+    0.99,
+    0.99,
+    0.99,
+    0.99,
+    1,
+    1
+   ]
   }
  },
  "francois-villon/ballade-du-concours-de-blois": {
@@ -28809,6 +31973,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n223"
+   },
+   {
+    "legendas": [
+     "O cisne"
+    ],
+    "obra": "Thomas Bewick, Yale Center for British Art",
+    "link": "https://commons.wikimedia.org/wiki/File:Thomas_Bewick_-_%22The_Mute_Swan%22_or_%22Tame_Swan%22_-_B1994.4.673_-_Yale_Center_for_British_Art.jpg"
    }
   ],
   "lateral": {
@@ -28849,6 +32020,46 @@
     0.97,
     0.97
    ]
+  },
+  "segunda": {
+   "alt": "Um cisne num lago, diante da folhagem.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "friedrich-hoelderlin/haelfte-des-lebens/lateral",
+   "w": 300,
+   "h": 262,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.76
+   ]
   }
  },
  "francois-villon/ballade-en-reagal-en-arsenic-rocher": {
@@ -28870,6 +32081,13 @@
     ],
     "obra": "Francis Quarles, Quarles’ Emblems, il. Charles Bennett e W. Harry Rogers, Londres, 1861",
     "link": "https://archive.org/details/quarlesemblems00quar/page/n19"
+   },
+   {
+    "legendas": [
+     "A serpente na árvore"
+    ],
+    "obra": "Brehms Tierleben, Leipzig, 1892",
+    "link": "https://commons.wikimedia.org/wiki/File:Ahaetulla_pulverulenta.jpg"
    }
   ],
   "lateral": {
@@ -28907,6 +32125,46 @@
     0.58,
     0
    ]
+  },
+  "segunda": {
+   "alt": "Uma serpente enrolada num galho agarra um animal.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "machado-de-assis/uma-creatura/lateral",
+   "w": 300,
+   "h": 448,
+   "alcance": [
+    0.73,
+    0.85,
+    0.88,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.98,
+    0.99,
+    0.99,
+    0.99,
+    0.99,
+    0.97,
+    0.9
+   ]
   }
  },
  "francois-villon/epitre-a-mes-amis": {
@@ -28924,6 +32182,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n513"
+   },
+   {
+    "legendas": [
+     "O grande arco"
+    ],
+    "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
+    "link": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_The_Prisons_(plate_IV)_-_WGA17845.jpg"
    }
   ],
   "lateral": {
@@ -28963,6 +32228,51 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um arco enorme deixa entrar a luz numa prisão.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "de": "oscar-wilde/suffering-is-one-very-long-moment/lateral",
+   "w": 300,
+   "h": 393,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.86
    ]
   }
  },
@@ -30814,6 +34124,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n329"
+   },
+   {
+    "legendas": [
+     "O narciso, flor debruçada na água"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
+    "link": "https://archive.org/details/lesfleursanime01gran/page/n137"
    }
   ],
   "lateral": {
@@ -30853,6 +34170,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "O narciso, flor debruçada na água",
+   "movimento": [
+    "agua"
+   ],
+   "de": "oscar-wilde/desespoir/lateral",
+   "w": 300,
+   "h": 321,
+   "alcance": [
+    0.71,
+    0.63,
+    0.68,
+    0.81,
+    0.81,
+    0.81,
+    1,
+    0.84,
+    1,
+    1,
+    0.91,
+    0.92,
+    0.88,
+    0.88,
+    0.91,
+    0.92,
+    0.92,
+    1,
+    0.99,
+    0.95,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.85,
+    1
    ]
   }
  },
@@ -30943,6 +34300,42 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n263"
+   },
+   {
+    "legendas": [
+     "Navios entre o gelo"
+    ],
+    "obra": "James Weddell, A Voyage towards the South Pole, Londres, 1827",
+    "link": "https://commons.wikimedia.org/wiki/File:A_voyage_towards_the_South_Pole%2C_performed_in_the_years_1822-24%2C_containing_an_examination_of_the_Antarctic_Sea%2C_to_the_seventy-fourth_degree_of_latitude_BHL47112839.jpg"
+   },
+   {
+    "legendas": [
+     "O navio na onda"
+    ],
+    "obra": "Victor Hugo, La Durande portée par la lame, 1866",
+    "link": "https://commons.wikimedia.org/wiki/File:La_Durande_port%C3%A9e_par_la_lame.jpg"
+   },
+   {
+    "legendas": [
+     "A tempestade"
+    ],
+    "obra": "Claude Lorrain, La Tempête, 1630",
+    "link": "https://commons.wikimedia.org/wiki/File:Lorrain_-_La_tempestad.jpg"
+   },
+   {
+    "legendas": [
+     "Interior de igreja",
+     "Os Alpes de Grenoble a Chambéry"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Church_(Liber_Studiorum%2C_part_XIV%2C_plate_70)_MET_DP821585.jpg"
+   },
+   {
+    "legendas": [
+     "A baía de Weymouth"
+    ],
+    "obra": "Maxime Lalanne, a partir de John Constable",
+    "link": "https://commons.wikimedia.org/wiki/File:Baie_de_Weymouth_(Constable)_-_Lalanne_sc._d'ap._Constable._LCCN2003674013.jpg"
    }
   ],
   "lateral": {
@@ -30983,6 +34376,251 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um navio de velas abertas em mar agitado, entre ilhas de gelo.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "pedro-kilkerry/nao-sei-da-causa/lateral",
+   "w": 300,
+   "h": 301,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.78
+   ]
+  },
+  "terceira": {
+   "alt": "O casco de um navio erguido por uma onda.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "luis-de-camoes/busque-amor-novas-artes/lateral",
+   "w": 300,
+   "h": 289,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.76
+   ]
+  },
+  "quarta": {
+   "alt": "Um navio naufraga entre ondas, junto a uma torre.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "luis-de-camoes/erros-meus/lateral",
+   "w": 300,
+   "h": 317,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.78
+   ]
+  },
+  "quinta": {
+   "alt": "Uma janela gótica ilumina a penumbra de uma igreja.",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "machado-de-assis/circulo-vicioso/lateral",
+   "w": 300,
+   "h": 292,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
+   ]
+  },
+  "sexta": {
+   "alt": "Um clarão entre nuvens de tempestade, sobre uma praia.",
+   "movimento": [
+    "chuva"
+   ],
+   "de": "charles-baudelaire/l-ennemi/lateral",
+   "w": 300,
+   "h": 327,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.92,
+    0.81
+   ]
+  },
+  "setima": {
+   "alt": "Raios de sol descem sobre montanhas e uma planície.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "de": "gregorio-de-matos/nasce-o-sol/lateral",
+   "w": 300,
+   "h": 294,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
    ]
   }
  },
@@ -31601,6 +35239,13 @@
     ],
     "obra": "Walter Crane, em Laurence Sterne, 1862",
     "link": "https://commons.wikimedia.org/wiki/File:STERN(1862)_p305_The_Monkey-bread_Tree.jpg"
+   },
+   {
+    "legendas": [
+     "Jasmineiro"
+    ],
+    "obra": "Pierre-Joseph Redouté, em Duhamel du Monceau, Traité des arbres et arbustes, Paris, 1801",
+    "link": "https://commons.wikimedia.org/wiki/File:Jasmin_officinale_-_Jasmin_officinal_(NYPL_b14485031-1108756).tiff"
    }
   ],
   "lateral": {
@@ -31640,6 +35285,46 @@
     0.95,
     0.95,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um galho de jasmineiro em flor.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "castro-alves/adormecida/lateral",
+   "w": 300,
+   "h": 432,
+   "alcance": [
+    0.44,
+    0.55,
+    0.59,
+    0.59,
+    0.7,
+    0.7,
+    0.61,
+    0.58,
+    0.48,
+    0.5,
+    0.54,
+    0.55,
+    0.78,
+    0.77,
+    0.85,
+    0.89,
+    0.74,
+    0.75,
+    0.55,
+    0.58,
+    0.76,
+    0.75,
+    0.74,
+    0.9,
+    0.88,
+    0.94,
+    0.97,
+    0.98,
+    0.55
    ]
   }
  },
@@ -31840,6 +35525,13 @@
     ],
     "obra": "Émile Bayard e Alphonse de Neuville, em Jules Verne, Autour de la Lune, 1870",
     "link": "https://commons.wikimedia.org/wiki/File:'Around_the_Moon'_by_Bayard_and_Neuville_20.jpg"
+   },
+   {
+    "legendas": [
+     "Moinho de vento sob a lua"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop01tayl/page/n237"
    }
   ],
   "lateral": {
@@ -31880,6 +35572,46 @@
     0.91,
     0.88
    ]
+  },
+  "segunda": {
+   "alt": "Moinho de vento sob a lua",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "aleksandr-puchkin/pressagios/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "guerra-junqueiro/eiras-ao-luar": {
@@ -31896,6 +35628,13 @@
     ],
     "obra": "Camille Pissarro, Crépuscule, c. 1879",
     "link": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9puscule_-_(estampe)_((3e_%C3%A9tat)%2C_Epreuve_d'artiste%2C_n%C2%B02)_-_C._Pissarro_-_btv1b6955115k.jpg"
+   },
+   {
+    "legendas": [
+     "A lua nascente"
+    ],
+    "obra": "Samuel Palmer, The Rising Moon, 1857",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_The_Rising_Moon%2C_1857_(The_Etching_Club%2C_1857).jpg"
    }
   ],
   "lateral": {
@@ -31935,6 +35674,46 @@
     0.9,
     0.88,
     0.73
+   ]
+  },
+  "segunda": {
+   "alt": "A lua nasce atrás de ciprestes, sobre um rebanho deitado.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "cruz-e-sousa/sinfonias-do-ocaso/lateral",
+   "w": 300,
+   "h": 308,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.78
    ]
   }
  },
@@ -38030,6 +41809,13 @@
     ],
     "obra": "Francis Quarles, Quarles’ Emblems, il. Charles Bennett e W. Harry Rogers, Londres, 1861",
     "link": "https://archive.org/details/quarlesemblems00quar/page/n225"
+   },
+   {
+    "legendas": [
+     "Rosa de Bordeaux"
+    ],
+    "obra": "Pierre-Joseph Redouté, Les Roses, Paris, 1817–1824",
+    "link": "https://commons.wikimedia.org/wiki/File:Rosa_centifolia_Burgundiaca.jpg"
    }
   ],
   "lateral": {
@@ -38069,6 +41855,46 @@
     0.69,
     0.65,
     0.5,
+    0
+   ]
+  },
+  "segunda": {
+   "alt": "Uma rosa aberta, com botões e folhas.",
+   "movimento": [
+    "petalas"
+   ],
+   "de": "william-blake/the-sick-rose/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0,
+    0.59,
+    0.64,
+    0.63,
+    0.61,
+    0.58,
+    0.67,
+    0.69,
+    0.7,
+    0.62,
+    0.89,
+    0.75,
+    0.75,
+    0.68,
+    0.77,
+    0.81,
+    0.86,
+    0.88,
+    0.88,
+    0.59,
+    0.54,
+    0.56,
+    0.54,
+    0.48,
+    0.48,
+    0.5,
+    0.5,
+    0.51,
     0
    ]
   }
@@ -39711,6 +43537,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n331"
+   },
+   {
+    "legendas": [
+     "Nuvens agitadas em volta da lua"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n344"
    }
   ],
   "lateral": {
@@ -39719,6 +43552,46 @@
     "estrelas"
    ],
    "de": "edgar-allan-poe/the-haunted-palace/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Nuvens agitadas em volta da lua",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "gerard-manley-hopkins/that-nature-is-a-heraclitean-fire-and-of-the/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -39894,6 +43767,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n282"
+   },
+   {
+    "legendas": [
+     "O rebanho no cercado"
+    ],
+    "obra": "Charles-François Daubigny, Le Grand Parc à moutons, 1860",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Large_Sheepfold_(Le_Grand_parc_a_moutons)%2C_1860%2C_NGA_33789.jpg"
    }
   ],
   "lateral": {
@@ -39933,6 +43813,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Ovelhas juntas num cercado, sob um bando de aves.",
+   "movimento": [
+    "aves"
+   ],
+   "de": "gregorio-de-matos/pequei-senhor/lateral",
+   "w": 300,
+   "h": 268,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.95,
+    0.96,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.96,
+    0.97,
+    0.97,
+    0.94,
+    0.76
    ]
   }
  },
@@ -40487,6 +44407,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n82"
+   },
+   {
+    "legendas": [
+     "Luar na costa"
+    ],
+    "obra": "Água-forte, 1875–1904, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:Maangezicht_op_de_Noorse_kust%2C_met_een_gehucht_en_houten_landingshoofd%2C_RP-P-1904-1421.jpg"
    }
   ],
   "lateral": {
@@ -40526,6 +44453,47 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A lua entre nuvens, sobre a água e os barcos.",
+   "movimento": [
+    "agua",
+    "estrelas"
+   ],
+   "de": "edgar-allan-poe/annabel-lee/segunda",
+   "w": 300,
+   "h": 340,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.95,
+    0.81
    ]
   }
  },
@@ -40611,6 +44579,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n454"
+   },
+   {
+    "legendas": [
+     "A harpista"
+    ],
+    "obra": "A partir de Melchior Lorck",
+    "link": "https://commons.wikimedia.org/wiki/File:Turkish_woman_playing_the_harp%2C_Melchior_Lorich%2C_17th_century.jpg"
    }
   ],
   "lateral": {
@@ -40646,6 +44621,46 @@
     0.92,
     0.9,
     0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Uma mulher sentada toca uma harpa enorme, junto de uma cortina.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "gustavo-adolfo-becquer/del-salon-en-el-angulo-obscuro/lateral",
+   "w": 300,
+   "h": 420,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.91,
+    0.89,
     0.87
    ]
   }
@@ -41306,10 +45321,18 @@
   "origens": [
    {
     "legendas": [
-     "O arco gótico"
+     "O arco gótico",
+     "A ponte levadiça"
     ],
     "obra": "Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
     "link": "https://commons.wikimedia.org/wiki/File:Piranesi_Carcere_XIV.JPG"
+   },
+   {
+    "legendas": [
+     "Olhos fechados"
+    ],
+    "obra": "Odilon Redon, Yeux clos, 1890",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon%2C_Yeux_Clos_(Closed_Eyes)%2C_1890%2C_NGA_40271.jpg"
    }
   ],
   "lateral": {
@@ -41349,6 +45372,86 @@
     0.95,
     0.95,
     0.9
+   ]
+  },
+  "segunda": {
+   "alt": "Um rosto de olhos fechados, que mal se define, acima de uma água calma.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "paul-verlaine/mon-reve-familier/lateral",
+   "w": 300,
+   "h": 319,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.78
+   ]
+  },
+  "terceira": {
+   "alt": "Uma prisão imensa, de escadas, pontes e cordas.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "cruz-e-sousa/carcere-das-almas/lateral",
+   "w": 300,
+   "h": 397,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.93,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
    ]
   }
  },
@@ -42176,6 +46279,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n327"
+   },
+   {
+    "legendas": [
+     "No jardim"
+    ],
+    "obra": "Gustave Doré, The Raven, 1884",
+    "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-22.jpg"
    }
   ],
   "lateral": {
@@ -42215,6 +46325,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um casal passeia abraçado por um bosque, junto de outras figuras.",
+   "movimento": [
+    "petalas"
+   ],
+   "de": "luis-de-camoes/ines-de-castro/lateral",
+   "w": 300,
+   "h": 393,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.86
    ]
   }
  },
@@ -43005,6 +47155,20 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n392"
+   },
+   {
+    "legendas": [
+     "A mulher na janela"
+    ],
+    "obra": "James McNeill Whistler, Once a Week, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p090.png"
+   },
+   {
+    "legendas": [
+     "Perfil"
+    ],
+    "obra": "Odilon Redon, 1887",
+    "link": "https://commons.wikimedia.org/wiki/File:Dramatique_et_grandiose_avec_sa_figure_de_pr%C3%A9tresse_druidique_Odilon_Redon.jpg"
    }
   ],
   "lateral": {
@@ -43044,6 +47208,96 @@
     0.79,
     0.74,
     1
+   ]
+  },
+  "segunda": {
+   "alt": "Uma mulher de vestido longo, sentada junto à janela aberta.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.4,
+    0.2,
+    0.35
+   ],
+   "de": "florbela-espanca/os-versos-que-te-fiz/lateral",
+   "w": 300,
+   "h": 442,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.9,
+    0.91,
+    0.91,
+    0.88
+   ]
+  },
+  "terceira": {
+   "alt": "O perfil de uma mulher de cabelos escuros, meio na sombra.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.7,
+    0.45,
+    0.4
+   ],
+   "de": "dino-campana/la-chimera/lateral",
+   "w": 300,
+   "h": 403,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.84
    ]
   }
  },
@@ -43425,6 +47679,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n99"
+   },
+   {
+    "legendas": [
+     "Riciulina e Metzetin"
+    ],
+    "obra": "Jacques Callot, Balli di Sfessania, c. 1621",
+    "link": "https://commons.wikimedia.org/wiki/File:Balli_di_Sfessania%2C_Riciulina_-_Metzetin._Huiti%C3%A8me_num%C3%A9ro_d'une_suite_de_24_pi%C3%A8ces_(Lieure_386%2C_Meaume_648)%2C_GDUT1324.jpg"
    }
   ],
   "lateral": {
@@ -43459,6 +47720,46 @@
     1,
     1,
     1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "segunda": {
+   "alt": "Um mascarado toca alaúde e dança.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "paul-verlaine/clair-de-lune/lateral",
+   "w": 300,
+   "h": 438,
+   "alcance": [
+    0.67,
+    0.63,
+    0.97,
+    0.95,
+    0.82,
+    0.79,
+    0.77,
+    0.77,
+    0.77,
+    0.75,
+    0.72,
+    0.74,
+    0.84,
+    1,
+    1,
+    1,
+    1,
+    0.97,
+    0.97,
+    0.98,
+    0.98,
+    0.99,
+    0.97,
+    0.93,
     1,
     1,
     1,
@@ -46371,6 +50672,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n184"
+   },
+   {
+    "legendas": [
+     "Camélias, narcisos e amores-perfeitos"
+    ],
+    "obra": "Pierre-Joseph Redouté, Choix des plus belles fleurs, Paris, 1827–1833",
+    "link": "https://commons.wikimedia.org/wiki/File:Choix_des_plus_belles_fleurs_(Plate_127)_(7851510466).jpg"
    }
   ],
   "lateral": {
@@ -46410,6 +50718,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um ramo de camélias, narcisos e amores-perfeitos.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "ruben-dario/cancion-de-otono-en-primavera/lateral",
+   "w": 300,
+   "h": 402,
+   "alcance": [
+    0.61,
+    0.8,
+    0.82,
+    0.85,
+    0.88,
+    0.92,
+    0.95,
+    0.94,
+    0.93,
+    0.94,
+    0.94,
+    0.92,
+    0.89,
+    0.92,
+    0.93,
+    0.94,
+    0.94,
+    0.98,
+    1,
+    1,
+    0.99,
+    0.97,
+    0.83,
+    0.85,
+    0.87,
+    0.88,
+    0.88,
+    0.87,
+    0.84
    ]
   }
  },
@@ -48015,6 +52363,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n495"
+   },
+   {
+    "legendas": [
+     "Homem caído no quarto em chamas"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n449"
    }
   ],
   "lateral": {
@@ -48022,6 +52377,46 @@
    "movimento": [
     "nevoa"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Homem caído no quarto em chamas",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "aleksandr-puchkin/a-carta-incinerada/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -48079,6 +52474,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n388"
+   },
+   {
+    "legendas": [
+     "O quarto escuro"
+    ],
+    "obra": "Charles-François Daubigny, Intérieur d’une auberge, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_Interior_of_an_Inn_(Interieur_d'une_auberge)%2C_1862%2C_NGA_60844.jpg"
    }
   ],
   "lateral": {
@@ -48120,6 +52522,51 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "Um quarto escuro, com a luz de uma lanterna no chão.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.45,
+    0.78,
+    0.4
+   ],
+   "de": "marcel-proust/longtemps-je-me-suis-couche/lateral",
+   "w": 300,
+   "h": 285,
+   "alcance": [
+    0.97,
+    0.98,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.89,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.76
+   ]
   }
  },
  "sylvia-plath/a-coragem-de-calar": {
@@ -48138,6 +52585,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n380"
+   },
+   {
+    "legendas": [
+     "Um verme"
+    ],
+    "obra": "Brehms Tierleben, Leipzig",
+    "link": "https://commons.wikimedia.org/wiki/File:Arenia_fragilis.png"
    }
   ],
   "lateral": {
@@ -48177,6 +52631,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "O corpo anelado de um verme, enrolado em laços.",
+   "movimento": [
+    "balanco"
+   ],
+   "de": "augusto-dos-anjos/psychologia-de-um-vencido/lateral",
+   "w": 300,
+   "h": 201,
+   "alcance": [
+    0.8,
+    0.87,
+    0.9,
+    0.93,
+    0.94,
+    0.95,
+    0.97,
+    0.98,
+    0.98,
+    0.97,
+    0.97,
+    0.98,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.93,
+    0.91,
+    0.87,
+    0.52,
+    0.53,
+    0.53,
+    0.53,
+    0.52,
+    0.51,
+    0.5,
+    0.45,
+    0.42,
+    0
    ]
   }
  },
@@ -48394,6 +52888,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n508"
+   },
+   {
+    "legendas": [
+     "Inverno no campo"
+    ],
+    "obra": "Gravura neerlandesa, 1869–1929, Rijksmuseum",
+    "link": "https://commons.wikimedia.org/wiki/File:'s_Winters_buiten_(titel_op_object)%2C_RP-P-1904-2678.jpg"
    }
   ],
   "lateral": {
@@ -48401,6 +52902,46 @@
    "movimento": [
     "balanco"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Árvores altas e um canal entre margens nevadas.",
+   "movimento": [
+    "neve"
+   ],
+   "de": "james-joyce/snow-was-general-all-over-ireland/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -48769,6 +53310,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n461"
+   },
+   {
+    "legendas": [
+     "O corcel"
+    ],
+    "obra": "Odilon Redon, Le Coursier, 1894",
+    "link": "https://commons.wikimedia.org/wiki/File:Le_coursier_(BM_1926%2C0313.103).jpg"
    }
   ],
   "lateral": {
@@ -48809,6 +53357,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "A cabeça de um cavalo que sai da sombra.",
+   "movimento": [
+    "vento"
+   ],
+   "de": "antero-de-quental/mors-amor/lateral",
+   "w": 300,
+   "h": 351,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.9
    ]
   }
  },
@@ -48960,6 +53548,13 @@
     ],
     "obra": "Francis Quarles, Quarles’ Emblems, il. Charles Bennett e W. Harry Rogers, Londres, 1861",
     "link": "https://archive.org/details/quarlesemblems00quar/page/n299"
+   },
+   {
+    "legendas": [
+     "A mulher à espera"
+    ],
+    "obra": "James McNeill Whistler, Once a Week, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p088.png"
    }
   ],
   "lateral": {
@@ -49001,6 +53596,46 @@
     0.57,
     0
    ]
+  },
+  "segunda": {
+   "alt": "Uma mulher de cabelos soltos, ajoelhada, olha para longe.",
+   "movimento": [
+    "vento"
+   ],
+   "de": "martim-codax/ondas-do-mar-de-vigo/lateral",
+   "w": 300,
+   "h": 359,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.9,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9
+   ]
   }
  },
  "sylvia-plath/lesbos": {
@@ -49025,6 +53660,20 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n317"
+   },
+   {
+    "legendas": [
+     "O cacto, dama junto ao fogão"
+    ],
+    "obra": "J. J. Grandville, Les Fleurs animées, t. 2, Paris, 1867",
+    "link": "https://archive.org/details/lesfleursanime02gran/page/n21"
+   },
+   {
+    "legendas": [
+     "Nuvens agitadas em volta da lua"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n344"
    }
   ],
   "lateral": {
@@ -49063,6 +53712,86 @@
     1,
     1
    ]
+  },
+  "segunda": {
+   "alt": "O cacto, dama junto ao fogão",
+   "movimento": [
+    "brasas"
+   ],
+   "de": "ricardo-reis/cada-coisa-a-seu-tempo-tem-seu-tempo/lateral",
+   "w": 300,
+   "h": 390,
+   "alcance": [
+    0.63,
+    0.62,
+    0.63,
+    0.63,
+    0.63,
+    0.77,
+    0.82,
+    0.92,
+    0.94,
+    0.95,
+    1,
+    0.99,
+    0.98,
+    0.98,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.94,
+    0.9,
+    0.57
+   ]
+  },
+  "terceira": {
+   "alt": "Nuvens agitadas em volta da lua",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "gerard-manley-hopkins/that-nature-is-a-heraclitean-fire-and-of-the/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "sylvia-plath/medusa": {
@@ -49079,6 +53808,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n194"
+   },
+   {
+    "legendas": [
+     "Peixes no fundo da água"
+    ],
+    "obra": "Brehms Tierleben, Leipzig",
+    "link": "https://commons.wikimedia.org/wiki/File:BonyFlatfish.jpg"
    }
   ],
   "lateral": {
@@ -49119,6 +53855,46 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Peixes chatos descem pela água clara.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "camilo-pessanha/singra-o-navio/lateral",
+   "w": 300,
+   "h": 393,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.86
    ]
   }
  },
@@ -49702,6 +54478,13 @@
     ],
     "obra": "J. J. Grandville, Les Fleurs animées, t. 1, Paris, 1867",
     "link": "https://archive.org/details/lesfleursanime01gran/page/n199"
+   },
+   {
+    "legendas": [
+     "Mar agitado com barcos"
+    ],
+    "obra": "Jacob van Ruisdael, c. 1668",
+    "link": "https://commons.wikimedia.org/wiki/File:Jacob_Isaaksz._van_Ruisdael_013.jpg"
    }
   ],
   "lateral": {
@@ -49743,6 +54526,46 @@
     1,
     1
    ]
+  },
+  "segunda": {
+   "alt": "Um barco sozinho, de vela inclinada, sob nuvens enormes.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "mikhail-lermontov/a-vela/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
   }
  },
  "tomas-antonio-gonzaga/eu-marilia-nao-sou-algum-vaqueiro": {
@@ -49757,6 +54580,13 @@
     ],
     "obra": "Charles-François Daubigny, Le Gué, 1865",
     "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Ford_(Le_Gue)%2C_1865%2C_NGA_41954.jpg"
+   },
+   {
+    "legendas": [
+     "Mulher junto à fonte, no bosque"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop01tayl/page/n467"
    }
   ],
   "lateral": {
@@ -49796,6 +54626,46 @@
     0.95,
     0.95,
     0.81
+   ]
+  },
+  "segunda": {
+   "alt": "Mulher junto à fonte, no bosque",
+   "movimento": [
+    "agua"
+   ],
+   "de": "conceicao-evaristo/meia-lagrima/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
    ]
   }
  },
@@ -49930,6 +54800,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n375"
+   },
+   {
+    "legendas": [
+     "Bólide cruza o céu sobre os viajantes"
+    ],
+    "obra": "Camille Flammarion, The Atmosphere, Nova York, 1874",
+    "link": "https://archive.org/details/atmosphere00flamiala/page/n187"
    }
   ],
   "lateral": {
@@ -49937,6 +54814,47 @@
    "movimento": [
     "aves"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Bólide cruza o céu sobre os viajantes",
+   "movimento": [
+    "estrelas",
+    "cadentes"
+   ],
+   "de": "edgar-allan-poe/a-dream/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -50647,7 +55565,8 @@
    },
    {
     "legendas": [
-     "Pombos na praça, diante do palácio de Veneza"
+     "Pombos na praça, diante do palácio de Veneza",
+     "Aves, barco e vilas na beira do lago"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n282"
@@ -50659,6 +55578,47 @@
     "aves"
    ],
    "de": "marina-tsvetaieva/do-ciclo-louvor-de-afrodite/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Aves, barco e vilas na beira do lago",
+   "movimento": [
+    "agua",
+    "aves"
+   ],
+   "de": "oscar-wilde/impressions/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -50765,6 +55725,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n77"
+   },
+   {
+    "legendas": [
+     "A druidesa"
+    ],
+    "obra": "Odilon Redon, Druidesse, 1891",
+    "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Druidesse.jpg"
    }
   ],
   "lateral": {
@@ -50805,6 +55772,46 @@
     0.96,
     0.99,
     0.79
+   ]
+  },
+  "segunda": {
+   "alt": "O perfil de uma mulher de véu, iluminado na noite.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "lord-byron/she-walks-in-beauty/lateral",
+   "w": 300,
+   "h": 340,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.94,
+    0.95,
+    0.81
    ]
   }
  },
@@ -51023,6 +56030,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n321"
+   },
+   {
+    "legendas": [
+     "O barco do piloto"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_33.jpg"
    }
   ],
   "lateral": {
@@ -51030,6 +56044,46 @@
    "movimento": [
     "agua"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um barco a remo nas ondas, à noite, com a lua entre nuvens.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "almeida-garrett/barca-bella/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -51196,6 +56250,20 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n223"
+   },
+   {
+    "legendas": [
+     "Dois na noite"
+    ],
+    "obra": "Charles-François Daubigny, La Recherche d’une auberge, 1862",
+    "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Search_for_an_Inn_(La_Recherche_d'une_auberge)%2C_1862%2C_NGA_60843.jpg"
+   },
+   {
+    "legendas": [
+     "A cotovia"
+    ],
+    "obra": "Samuel Palmer, The Skylark, 1850",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_-_The_Sky-Lark%2C_1850_(The_Etching_Club%2C_1857).jpg"
    }
   ],
   "lateral": {
@@ -51236,6 +56304,91 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Duas figuras com uma lanterna caminham na noite.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.6,
+    0.78,
+    0.45
+   ],
+   "de": "jose-asuncion-silva/nocturno/lateral",
+   "w": 300,
+   "h": 326,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.91,
+    0.81
+   ]
+  },
+  "terceira": {
+   "alt": "Um caminhante solitário, no campo, sob um céu largo.",
+   "movimento": [
+    "aves"
+   ],
+   "de": "francesco-petrarca/solo-et-pensoso/lateral",
+   "w": 300,
+   "h": 403,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.95,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.94,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.84
    ]
   }
  },
@@ -51450,6 +56603,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n306"
+   },
+   {
+    "legendas": [
+     "Pôr do sol no deserto"
+    ],
+    "obra": "George Elbert Burr, Desert Sunset, 1921",
+    "link": "https://commons.wikimedia.org/wiki/File:George_Elbert_Burr%2C_Desert_Sunset%2C_1921%2C_NGA_69344.jpg"
    }
   ],
   "lateral": {
@@ -51490,6 +56650,51 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Nuvens altas e raios de luz sobre um vale.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.15,
+    0.5
+   ],
+   "de": "william-butler-yeats/he-wishes-for-the-cloths-of-heaven/lateral",
+   "w": 300,
+   "h": 345,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.92,
+    0.93,
+    0.93,
+    0.93,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.81
    ]
   }
  },
@@ -51621,7 +56826,8 @@
   "origens": [
    {
     "legendas": [
-     "Ponte pequena sob uma árvore retorcida"
+     "Ponte pequena sob uma árvore retorcida",
+     "Rio e cidade vistos do alto"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n406"
@@ -51632,6 +56838,27 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop02tayl/page/n77"
+   },
+   {
+    "legendas": [
+     "A rua da Cité"
+    ],
+    "obra": "Fédor Hoffbauer e Émile Deschamps, 1875–1882",
+    "link": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_la_Rue_de_la_cit%C3%A9%2C_1850_-_Ancienne_Rue_de_la_lanterne.jpg"
+   },
+   {
+    "legendas": [
+     "O colégio Henri IV"
+    ],
+    "obra": "Charles Meryon, 1864",
+    "link": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_Henri_IV_ou_Lyc%C3%A9e_Napol%C3%A9on_avec_ses_d%C3%A9pendances_et_constructions_voisines_-_estampe_-_C.M._(C._Meryon)_F.bat%2C_1863-64_-_btv1b55001151x.jpg"
+   },
+   {
+    "legendas": [
+     "Os Alpes de Grenoble a Chambéry"
+    ],
+    "obra": "J. M. W. Turner, Liber Studiorum, 1807–1819",
+    "link": "https://commons.wikimedia.org/wiki/File:Chain_of_Alps_from_Grenoble_to_Chamberi_(Liber_Studiorum%2C_part_X%2C_plate_49)_MET_DP821485.jpg"
    }
   ],
   "lateral": {
@@ -51671,6 +56898,171 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Uma rua de cidade, com fachadas altas, um carro e um lampião.",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "virginia-woolf/a-luminous-halo/lateral",
+   "w": 300,
+   "h": 362,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.94,
+    0.91
+   ]
+  },
+  "terceira": {
+   "alt": "Uma cidade vista do alto, com torre, pátios e telhados.",
+   "movimento": [
+    "aves"
+   ],
+   "de": "rainer-maria-rilke/um-eines-verses-willen/lateral",
+   "w": 300,
+   "h": 303,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.9,
+    0.92,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.92,
+    0.89,
+    0.91,
+    0.91,
+    0.9,
+    0.93,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.78
+   ]
+  },
+  "quarta": {
+   "alt": "Rio e cidade vistos do alto",
+   "movimento": [
+    "nevoa"
+   ],
+   "de": "victor-hugo/soleils-couchants-vi/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "quinta": {
+   "alt": "Raios de sol descem sobre montanhas e uma planície.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "de": "gregorio-de-matos/nasce-o-sol/lateral",
+   "w": 300,
+   "h": 294,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.95,
+    0.78
    ]
   }
  },
@@ -51817,6 +57209,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n284"
+   },
+   {
+    "legendas": [
+     "Pombos na praça, diante do palácio de Veneza"
+    ],
+    "obra": "Picturesque Europe, org. Bayard Taylor, v. 2, Nova York, 1875",
+    "link": "https://archive.org/details/picturesqueeurop02tayl/page/n282"
    }
   ],
   "lateral": {
@@ -51825,6 +57224,46 @@
     "folhas"
    ],
    "de": "gerard-manley-hopkins/patience-hard-thing/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Pombos na praça, diante do palácio de Veneza",
+   "movimento": [
+    "aves"
+   ],
+   "de": "marina-tsvetaieva/do-ciclo-louvor-de-afrodite/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -51999,6 +57438,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n35"
+   },
+   {
+    "legendas": [
+     "O Pão de Açúcar"
+    ],
+    "obra": "D. P. Kidder e J. C. Fletcher, Brazil and the Brazilians, Filadélfia, 1857",
+    "link": "https://archive.org/details/brazilbrazilians00kidd/page/n22"
    }
   ],
   "lateral": {
@@ -52040,6 +57486,46 @@
     0.94,
     0.85
    ]
+  },
+  "segunda": {
+   "alt": "Veleiros em mar agitado, diante do Pão de Açúcar.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "oswald-de-andrade/escapulario/lateral",
+   "w": 300,
+   "h": 185,
+   "alcance": [
+    0.61,
+    0.82,
+    0.9,
+    0.89,
+    0.9,
+    0.93,
+    0.95,
+    0.96,
+    0.96,
+    0.97,
+    0.97,
+    0.97,
+    0.96,
+    0.97,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.97,
+    0.95,
+    0.94,
+    0.91,
+    0.8,
+    0
+   ]
   }
  },
  "vinicius-de-moraes/pelos-caminhos-da-vida": {
@@ -52058,6 +57544,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n376"
+   },
+   {
+    "legendas": [
+     "Dois homens na estrada, à noite"
+    ],
+    "obra": "Gustave Doré, The Rime of the Ancient Mariner, 1876",
+    "link": "https://commons.wikimedia.org/wiki/File:Der_Alte_Matrose_b_36.jpg"
    }
   ],
   "lateral": {
@@ -52066,6 +57559,47 @@
     "vento"
    ],
    "de": "alberto-caeiro/para-alem-da-curva-da-estrada/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Um caminho de pedras à noite, com luzes ao longe e homens que partem.",
+   "movimento": [
+    "estrelas",
+    "nevoa"
+   ],
+   "de": "mikhail-lermontov/saio-sozinho-para-a-estrada/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -53431,6 +58965,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n503"
+   },
+   {
+    "legendas": [
+     "Paolo e Francesca"
+    ],
+    "obra": "Gustave Doré, Inferno, 1857–1861",
+    "link": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Dante_Alighieri_-_Inferno_-_Plate_17_(Canto_V_-_Francesca_di_Rimini_and_her_brother_in_law).jpg"
    }
   ],
   "lateral": {
@@ -53471,6 +59012,51 @@
     1,
     1,
     0.82
+   ]
+  },
+  "segunda": {
+   "alt": "Paolo se inclina sobre Francesca, que deixa cair o livro.",
+   "movimento": [
+    "luz"
+   ],
+   "brilho": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "de": "dante-alighieri/francesca-da-rimini/lateral",
+   "w": 300,
+   "h": 395,
+   "alcance": [
+    0.97,
+    0.98,
+    0.96,
+    0.96,
+    0.96,
+    0.92,
+    0.92,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.94,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.85
    ]
   }
  },
@@ -54173,6 +59759,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n127"
+   },
+   {
+    "legendas": [
+     "Menino no chão do bosque, com passarinhos"
+    ],
+    "obra": "William Blake, Songs of Innocence, il. Honor C. Appleton, Londres, 1911",
+    "link": "https://archive.org/details/innocencesongs00blakuoft/page/n116"
    }
   ],
   "lateral": {
@@ -54180,6 +59773,46 @@
    "movimento": [
     "folhas"
    ],
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Menino no chão do bosque, com passarinhos",
+   "movimento": [
+    "aves"
+   ],
+   "de": "william-blake/the-blossom/lateral",
    "w": 300,
    "h": 435,
    "alcance": [
@@ -54837,6 +60470,13 @@
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n175"
+   },
+   {
+    "legendas": [
+     "Mapa do céu"
+    ],
+    "obra": "Camille Flammarion, Astronomie populaire, Paris, 1881",
+    "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n828"
    }
   ],
   "lateral": {
@@ -54877,6 +60517,46 @@
     0.9,
     0.87
    ]
+  },
+  "segunda": {
+   "alt": "Um mapa redondo do céu, com as estrelas e as linhas das constelações.",
+   "movimento": [
+    "estrelas"
+   ],
+   "de": "walt-whitman/when-i-heard-the-learn-d-astronomer/lateral",
+   "w": 300,
+   "h": 330,
+   "alcance": [
+    0.97,
+    0.97,
+    0.97,
+    0.95,
+    0.96,
+    0.95,
+    0.92,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.94,
+    0.91,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.95,
+    0.93,
+    0.92,
+    0.93,
+    0.81
+   ]
   }
  },
  "william-blake/proverbs-of-hell-the-marriage-of-heaven-and-hell": {
@@ -54889,7 +60569,8 @@
   "origens": [
    {
     "legendas": [
-     "Gente descansa no vale, sob uma árvore"
+     "Gente descansa no vale, sob uma árvore",
+     "Águias em volta de um penhasco"
     ],
     "obra": "Picturesque Europe, org. Bayard Taylor, v. 1, Nova York, 1875",
     "link": "https://archive.org/details/picturesqueeurop01tayl/page/n460"
@@ -54900,6 +60581,13 @@
     ],
     "obra": "Brehms Tierleben, v. 1, Leipzig, 1893",
     "link": "https://archive.org/details/brehmstierlebena001breh/page/n459"
+   },
+   {
+    "legendas": [
+     "O pastor adormecido"
+    ],
+    "obra": "Samuel Palmer, The Sleeping Shepherd, 1857",
+    "link": "https://commons.wikimedia.org/wiki/File:Samuel_Palmer_(British%2C_1805-1881)_-_The_Sleeping_Shepherd_-_1966.186_-_Cleveland_Museum_of_Art.jpg"
    }
   ],
   "lateral": {
@@ -54937,6 +60625,86 @@
     0.9,
     0.9,
     0.87
+   ]
+  },
+  "segunda": {
+   "alt": "Águias em volta de um penhasco",
+   "movimento": [
+    "aves"
+   ],
+   "de": "victor-hugo/a-mon-ami-s-b/lateral",
+   "w": 300,
+   "h": 435,
+   "alcance": [
+    0.98,
+    0.98,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.93,
+    0.93,
+    0.94,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.95,
+    0.97,
+    0.97,
+    0.95,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.9,
+    0.87
+   ]
+  },
+  "terceira": {
+   "alt": "Um pastor dorme sob uma latada; ao longe, bois lavram a colina.",
+   "movimento": [
+    "folhas"
+   ],
+   "de": "antero-de-quental/na-mao-de-deus/lateral",
+   "w": 300,
+   "h": 368,
+   "alcance": [
+    0.97,
+    0.97,
+    0.96,
+    0.96,
+    0.96,
+    0.93,
+    0.91,
+    0.93,
+    0.93,
+    0.92,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.91,
+    0.91,
+    0.92,
+    0.96,
+    0.97,
+    0.96,
+    0.95,
+    0.95,
+    0.94,
+    0.91,
+    0.95,
+    0.95,
+    0.95,
+    0.94,
+    0.92
    ]
   }
  },
@@ -55734,6 +61502,13 @@
     ],
     "obra": "Francis Quarles, Quarles’ Emblems, il. Charles Bennett e W. Harry Rogers, Londres, 1861",
     "link": "https://archive.org/details/quarlesemblems00quar/page/n59"
+   },
+   {
+    "legendas": [
+     "Meu destino"
+    ],
+    "obra": "Victor Hugo, Ma destinée, 1867",
+    "link": "https://commons.wikimedia.org/wiki/File:Ma_destin%C3%A9e_(My_Destiny)_by_Victor_Hugo%2C_1867.jpg"
    }
   ],
   "lateral": {
@@ -55773,6 +61548,46 @@
     0.58,
     0,
     0
+   ]
+  },
+  "segunda": {
+   "alt": "Uma onda enorme se curva, coberta de espuma.",
+   "movimento": [
+    "agua"
+   ],
+   "de": "louise-labe/je-vis-je-meurs/lateral",
+   "w": 300,
+   "h": 260,
+   "alcance": [
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.95,
+    0.96,
+    0.96,
+    0.94,
+    0.91,
+    0.91,
+    0.93,
+    0.93,
+    0.93,
+    0.92,
+    0.94,
+    0.95,
+    0.95,
+    0.93,
+    0.9,
+    0.9,
+    0.91,
+    0.91,
+    0.91,
+    0.92,
+    0.95,
+    0.97,
+    0.97,
+    0.96,
+    0.75
    ]
   }
  },

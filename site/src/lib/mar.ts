@@ -3,6 +3,7 @@
  * <canvas data-mar="barco afogado navio">: a rolagem dissolve uma gravura na seguinte.
  * data-trilho: seletor do bloco cuja leitura comanda a dissolução. data-quieto: sem ondulação.
  * data-luz: sempre claro sobre escuro. data-largo: preenche a largura, com o centro da gravura no centro.
+ * data-solta="topo esquerda": desfaz em pontos as beiras retas, quando a gravura não encosta na margem da página.
  * data-movimento="chuva neve": o que se move na cena (movimento.ts). data-brilho="0.5 0.3 0.4": centro e raio da luz.
  * Imagens em /arte/bateau-ivre/, ou no caminho dado ("/arte/textos/autor/texto/topo"): R = tom, G = recorte.
  */
@@ -28,11 +29,11 @@ export function iniciarMar() {
   // q: passo das partículas, 130 ms; t: passo da água, o dobro
   let q = 0, t = 0;
 
-  for (const nome of new Set(artes.flatMap((a) => a.nomes))) {
-    const img = new Image();
-    img.src = nome.startsWith('/') ? `${nome}.png` : `/arte/bateau-ivre/${nome}.png`;
-    imagens.set(nome, img);
-  }
+  const baixar = (nome: string) => {
+    const img = imagens.get(nome) ?? new Image();
+    if (!imagens.has(nome)) { img.src = nome.startsWith('/') ? `${nome}.png` : `/arte/bateau-ivre/${nome}.png`; imagens.set(nome, img); }
+    return img.decode();
+  };
 
   const medir = (a: Arte) => {
     const W = Math.round(a.cv.clientWidth / P), H = Math.round(a.cv.clientHeight / P);
@@ -50,7 +51,13 @@ export function iniciarMar() {
         c.drawImage(img, (W - img.width * s) / 2, H - img.height * s, img.width * s, img.height * s);
       } else c.drawImage(img, 0, 0, W, H);
       const d = c.getImageData(0, 0, W, H).data, tom = new Float32Array(W * H), corte = new Float32Array(W * H);
-      for (let i = 0; i < tom.length; i++) { tom[i] = d[i * 4] / 255; corte[i] = d[i * 4 + 1] / 255; }
+      const solta = a.cv.dataset.solta ?? '', topo = solta.includes('topo'), esquerda = solta.includes('esquerda');
+      const suave = (v: number) => { const x = Math.min(1, Math.max(0, v)); return x * x * (3 - 2 * x); };
+      for (let i = 0; i < tom.length; i++) {
+        const x = i % W, y = (i / W) | 0;
+        tom[i] = d[i * 4] / 255;
+        corte[i] = (d[i * 4 + 1] / 255) * (topo ? suave((y + 5 * Math.sin(x / 19)) / 30) : 1) * (esquerda ? suave((x + 7 * Math.sin(y / 17) + 4 * Math.sin(y / 7)) / 34) : 1);
+      }
       return { tom, corte };
     });
     pintar(a);
@@ -105,10 +112,14 @@ export function iniciarMar() {
   };
 
   const todas = () => artes.forEach(pintar);
-  Promise.all([...imagens.values()].map((i) => i.decode())).then(() => {
-    const ro = new ResizeObserver((es) => es.forEach((e) => medir(artes.find((a) => a.cv === e.target)!)));
-    artes.forEach((a) => ro.observe(a.cv));
-  }, () => {});
+  const ro = new ResizeObserver((es) => requestAnimationFrame(() => es.forEach((e) => medir(artes.find((a) => a.cv === e.target)!))));
+  // texto longo tem muitas gravuras: cada uma é baixada pouco antes de aparecer
+  const perto = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    perto.unobserve(e.target);
+    Promise.all(artes.find((a) => a.cv === e.target)!.nomes.map(baixar)).then(() => ro.observe(e.target), () => {});
+  }), { rootMargin: '1200px 0px' });
+  artes.forEach((a) => perto.observe(a.cv));
   let pedido = 0;
   addEventListener('scroll', () => { pedido ||= requestAnimationFrame(() => { pedido = 0; todas(); }); }, { passive: true });
   addEventListener('modo', () => requestAnimationFrame(todas));

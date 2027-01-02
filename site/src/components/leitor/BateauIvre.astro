@@ -12,17 +12,18 @@ const { corpo, tradutor } = Astro.props;
 const quadras = (de: number, ate: number) => corpo.original.slice(de - 1, ate);
 ---
 
-<section class="com-proa" id="original">
-  <figure class="fig proa arte" data-contorno="0.24:0.91 0.42:0.88 0.6:0.74 1:1"><canvas data-mar="proa" data-quieto role="img" aria-label="Proa de um veleiro sobre um polvo gigante entre as ondas"></canvas></figure>
-  <Versos estrofes={quadras(1, 6)} lang="fr" capitular />
+<div class="fluxo">
+<section class="parte" id="original" aria-label="Original">
+  <div class="gravuras arte"><div class="trecho"><figure class="fig proa"><canvas data-mar="proa" data-quieto role="img" aria-label="Proa de um veleiro sobre um polvo gigante entre as ondas"></canvas></figure></div></div>
+  <div class="corrido"><Versos estrofes={quadras(1, 6)} lang="fr" capitular /></div>
 </section>
-<section class="dupla">
-  <Versos estrofes={quadras(7, 13)} lang="fr" />
-  <figure class="fig espada arte"><canvas data-mar="espada" data-quieto role="img" aria-label="Peixe-espada curvado"></canvas></figure>
+<section class="parte" aria-label="Original, continuação">
+  <div class="gravuras arte"><div class="trecho"><figure class="fig proa" style="--forma:1260/1320;--prop:1.048;--parte:.85"><canvas data-mar="espada" data-quieto role="img" aria-label="Peixe-espada curvado"></canvas></figure></div></div>
+  <div class="corrido"><Versos estrofes={quadras(7, 13)} lang="fr" /></div>
 </section>
-<section class="viagem">
-  <div class="mar arte"><canvas data-mar="barco afogado navio" data-trilho=".trilho" role="img" aria-label="Um barco no redemoinho, que se desfaz em corpos na água e depois em um navio que afunda"></canvas></div>
-  <div>
+<section class="parte" aria-label="Original, fim, e tradução">
+  <div class="gravuras arte mar"><div class="trecho"><figure class="fig proa"><canvas data-mar="barco afogado navio" data-trilho=".trilho" role="img" aria-label="Um barco no redemoinho, que se desfaz em corpos na água e depois em um navio que afunda"></canvas></figure></div></div>
+  <div class="corrido">
     <div class="trilho">
       <figure class="fig respiro arte"><canvas data-mar="barco" role="img" aria-label="Barco pequeno arrastado por um redemoinho"></canvas></figure>
       <Versos estrofes={quadras(14, 17)} lang="fr" />
@@ -34,10 +35,9 @@ const quadras = (de: number, ate: number) => corpo.original.slice(de - 1, ate);
     {corpo.traducao.length > 0 && <Traducao estrofes={corpo.traducao} prosa={false} tradutor={tradutor} />}
   </div>
 </section>
+</div>
 
 <script>
-  import { iniciarDegraus } from '../../lib/degraus';
   import { iniciarMar } from '../../lib/mar';
   iniciarMar();
-  iniciarDegraus();
 </script>

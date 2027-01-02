@@ -69,12 +69,12 @@ Nos títulos góticos, cada letra fica um pouco fora da linha e flutua devagar (
 
 ## Estrutura das páginas
 
-- **Barra:** 48px, fixa no topo, fundo da página e fio de 1px embaixo. Navegação à esquerda (Autores, Temas, Índice), "Acervo literário." no centro e controles à direita. Só texto, sem ícones nem caixas. A tela atual é sublinhada; ao passar o mouse, os controles invertem as cores.
+- **Barra:** 48px, fixa no topo, fundo da página e fio de 1px embaixo. Navegação à esquerda (Autores, Temas, Índice), "Acervo literário." no centro e controles à direita. Só texto, sem ícones nem caixas. A tela atual é sublinhada; ao passar o mouse, a opção ganha um fundo leve de canto arredondado; a opção ligada inverte as cores.
 - **Margem lateral:** `clamp(20px, 4vw, 60px)`.
 - **Largura máxima:** 1240px para a folha do leitor, 1440px a 1700px nas outras telas.
 - **Painel lateral do leitor:** 260px, com sobre o poema, progresso, ver também e palavras.
-- **Rodapé:** fio duplo de 3px, com a fonte do texto e a origem da arte.
-- **Cantos retos.** Sem sombras, degradês, cartões ou botões arredondados. As exceções são o papel e a luz do modo livro.
+- **Rodapé:** fio duplo de 3px, com a fonte do texto e a origem da arte. Só nas páginas de leitura e de entrevista; nenhuma outra tela tem rodapé.
+- **Cantos retos** em placas, filetes e pranchas. O que se clica em caixa (controles, botões, janelas dos temas) tem canto arredondado (`--canto`) e o mesmo fundo ao passar o mouse (`--realce`). Sem sombras, degradês ou cartões, fora o papel e a luz do modo livro.
 
 ## Peças recorrentes
 
@@ -98,12 +98,12 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 
 ## Telas
 
-- **Início:** a gravura do texto do dia ocupa a abertura, com título e uma estrofe. Depois vêm primeiras linhas de outros textos e o sumário com busca.
-- **Leitor:** placa com título e cena animada, painel lateral e poema. A arte muda com a obra; grade, fontes, controles e créditos ficam iguais.
+- **Início:** um texto por dia abre a página, com título, uma estrofe e a cena animada dele. A fila está em `site/src/lib/dia.ts`; vale a data de quem visita. Depois vem o sumário com busca.
+- **Leitor:** placa com título e cena animada, painel lateral e poema. Em texto longo, uma gravura animada acompanha cada trecho, do começo ao fim; no celular, ela entra entre estrofes. As gravuras ficam à esquerda e o texto corre à direita em uma coluna só, sempre na mesma margem e com o mesmo espaço entre estrofes, do original à tradução. A arte muda com a obra; grade, fontes, controles e créditos ficam iguais.
 - **Autores:** lista pontilhada que desce pelo contorno de uma planta. Só entram autores com texto publicado. O protótipo mostra a versão anterior, com a lista "em preparo".
 - **Autor:** retrato em alto contraste, biografia curta, régua da vida e índice dos textos.
 - **Temas:** quatro categorias (**poemas, fragmentos, prosa, entrevistas**). As três primeiras têm as janelas dos seus temas, dos que têm mais textos aos que têm menos. Cada janela abre a página do tema: gravura, título e lista de textos, sem citações. Janela, flor, olhos, horas e barco são palavras, não etiquetas: reúnem os textos em que a palavra aparece no original. As entrevistas não têm temas: são uma lista só, em ordem alfabética, com a ficha de cada uma. Cada entrevista abre em página própria, com o texto na íntegra, sem sair do site; só aparecem as que têm texto. O protótipo mostra a versão anterior, de sete janelas.
-- **Retratos:** cada autor com imagem disponível tem o rosto em pontos, 300×344, feito por `node arte/gerar.mjs retratos [autor]` com a receita em `arte/receitas.json` (`rosto` = centro, alto da cabeça e altura até o queixo). Rimbaud usa a gravura de Vallotton. Retrato imaginado ou de identificação incerta é declarado no crédito. Sem retrato: os heterônimos, Martim Codax e Maria Firmina dos Reis.
+- **Retratos:** cada autor com imagem disponível tem o rosto em pontos, 300×344, feito por `node arte/gerar.mjs retratos [autor]` com a receita em `arte/receitas.json` (`rosto` = centro, alto da cabeça e altura até o queixo). Rimbaud usa a gravura de Vallotton. Retrato imaginado ou de identificação incerta é declarado na legenda, em `site/src/lib/retratos.json`. Sem retrato: os heterônimos, Martim Codax e Maria Firmina dos Reis.
 - **Índice:** textos e entrevistas (estas com o tema "entrevista"); busca sem exigir acentos, filtros por autor e tema, e ordem por título, autor, tema ou ano.
 
 ## Modo livro
@@ -123,7 +123,9 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 
 - A navegação vira uma linha própria, com os quatro links.
 - A arte abre a página ou separa partes do texto; nunca aperta o verso.
-- Alvos de toque com pelo menos 44px.
+- Alvos de toque com pelo menos 44px, também em tablet e com o celular deitado (`pointer: coarse`).
+- Fundo ao passar o mouse só com `hover: hover`: no toque ela ficaria presa.
+- As gravuras são baixadas pouco antes de aparecer na tela.
 - Sem rolagem horizontal a partir de 340px de largura.
 
 ## Evitar

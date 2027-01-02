@@ -53,7 +53,7 @@ const carregar = (src: string) => new Promise<HTMLImageElement>((ok) => {
 
 export async function criarCena(tela: HTMLCanvasElement) {
   const cx = tela.getContext('2d')!;
-  const [fundo, ...imagens] = await Promise.all([carregar('/arte/livro/biblioteca.png'), ...moldes.map((m) => carregar(`/arte/livro/molde-${m.nome}.png`))]);
+  const [fundo, ...imagens] = await Promise.all([carregar('/arte/livro/biblioteca.webp'), ...moldes.map((m) => carregar(`/arte/livro/molde-${m.nome}.webp`))]);
 
   const velas: Vela[] = [0, 1, 2].map((i) => {
     const r = sorteio(i * 991 + 17);

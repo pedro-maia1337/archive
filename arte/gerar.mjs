@@ -6,7 +6,7 @@
  *   topo.png      cena larga da placa, 1100×150 pontos
  *   lateral.png   gravura que invade a página, 300×435 pontos
  *   segunda.png   gravura ao lado da tradução ou da segunda metade (opcional)
- *   terceira.png  outra, para texto longo com tradução (opcional)
+ *   terceira.png … setima.png  outras, para texto longo ou com tradução (opcionais)
  *   ornamento.png figura pequena dos dois lados do título, 62 pontos de altura, já em pontos
  * As janelas da tela Temas vêm de `temas`, na receita: site/public/arte/gravuras/t-<tema>.png, 162×215 pontos.
  * Os retratos da tela do autor vêm de `retratos`: site/public/arte/retratos/<autor>.png, 300×344 pontos.
@@ -284,7 +284,7 @@ async function umTexto(id) {
     if (!r.topo.de) await topo(r.topo, path.join(pasta, 'topo.png'));
     // da peça emprestada só saem as medidas; o arquivo já é do outro texto
     um.lateral = { alt: r.lateral.alt, ...viva(r.lateral), ...(await lateral({ livre: r.lateral.de && !/lateral$/.test(r.lateral.de), ...r.lateral }, r.lateral.de ? null : path.join(pasta, 'lateral.png'))) };
-    for (const p of ['segunda', 'terceira']) if (r[p]) um[p] = { alt: r[p].alt, ...viva(r[p]), ...(await lateral({ livre: true, ...r[p] }, r[p].de ? null : path.join(pasta, `${p}.png`))) };
+    for (const p of ['segunda', 'terceira', 'quarta', 'quinta', 'sexta', 'setima']) if (r[p]) um[p] = { alt: r[p].alt, ...viva(r[p]), ...(await lateral({ livre: true, ...r[p] }, r[p].de ? null : path.join(pasta, `${p}.png`))) };
     if (r.ornamento) um.ornamento = await ornamento(r.ornamento, path.join(pasta, 'ornamento.png'));
     saida[id] = um;
   } catch (e) { falhas++; console.error(id, e.message); }

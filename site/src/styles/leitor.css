@@ -4,12 +4,15 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 
 .leitor {
   --m: clamp(20px, 4vw, 60px);
-  --fig: min(570px, calc((100vw - var(--painel)) * .475));
+  /* largura da gravura: o resto é do texto, que precisa caber sem quebrar os versos */
+  --fig: min(500px, calc((100vw - var(--painel)) * .4));
   --corpo: 21px;
   /* título: linhas que ele pode ocupar e espaço para as letras */
   --linhas: 2;
   --vao: calc(min(100vw, 1500px) - 120px);
   --largura-letra: .42;
+  /* a cena da placa tem 2200×300px; acima dessa largura é ampliada, e a altura cresce junto */
+  --cena: max(300px, 13.64vw);
   /* o que os ornamentos tiram do título, dos dois lados */
   --enfeite: 0px;
 }
@@ -23,9 +26,9 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   box-shadow: inset 0 0 0 4px var(--placa), inset 0 0 0 5px var(--placa-filete);
 }
 .leitor .placa-mar::before { inset: 10px 10px 90px; border-bottom: 0; -webkit-mask: linear-gradient(#000 55%, #0000); mask: linear-gradient(#000 55%, #0000); }
-.leitor .placa-mar canvas { position: relative; height: 300px; width: calc(100% + 48px); max-width: none; margin: -52px -24px 0; }
+.leitor .placa-mar canvas { position: relative; height: var(--cena); width: calc(100% + 48px); max-width: none; margin: -52px -24px 0; }
 /* só o barco do Bateau ivre sobe entre as metades do subtítulo; as outras cenas começam abaixo dele */
-.leitor .placa-mar.cena-propria canvas { height: 300px; margin-top: 8px; }
+.leitor .placa-mar.cena-propria canvas { margin-top: 8px; }
 .leitor .placa-letra { padding: 54px 34px 50px; }
 
 .leitor .titulo { position: relative; display: flex; justify-content: center; align-items: center; gap: clamp(20px, 4vw, 64px); }
@@ -47,7 +50,7 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 
 .leitor .sub { position: relative; margin: 22px auto 0; max-width: 1240px; text-align: center; font-size: clamp(14px, 1.4vw, 18px); }
 .leitor .sub > span { display: inline-block; }
-.leitor .placa-mar .sub { display: grid; grid-template-columns: 1fr 1fr; gap: 440px; }
+.leitor .placa-mar .sub { --barco: max(440px, 20vw); display: grid; grid-template-columns: 1fr 1fr; gap: var(--barco); max-width: calc(800px + var(--barco)); }
 .leitor .placa-mar .sub > span:first-child { text-align: right; }
 .leitor .placa-mar .sub > span:last-child { text-align: left; }
 .leitor .renda { position: relative; z-index: 1; }
@@ -79,11 +82,15 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 /* ---------- texto ---------- */
 .leitor .poema { display: flow-root; font-size: calc(var(--corpo) * var(--escala)); line-height: 1.55; hanging-punctuation: first; }
 .leitor .estrofe { margin: 0 0 1.5em; }
+/* a capitular não empurra a segunda estrofe: todas começam na mesma margem */
+.leitor .estrofe + .estrofe { clear: left; }
 /* flow-root: ao lado da capitular, o verso inteiro se desloca, com o recuo dele */
-.leitor .verso { display: flow-root; padding-left: calc(1.6em + var(--r, 0em)); text-indent: -1.6em; }
+.leitor .verso { display: flow-root; /* recuo fundo cede quando a tela é estreita e a letra, grande */ padding-left: calc(1.6em + min(var(--r, 0em), max(0em, 100% - 8.5em))); text-indent: -1.6em; }
 .leitor .verso[data-n]::after { content: attr(data-n); font-size: 13px; margin-left: .9em; opacity: .72; user-select: none; }
 /* quem chega por #v12 encontra o verso no meio da tela, onde o progresso e o modo livro o contam */
 .leitor .verso { scroll-margin-top: calc(50vh - var(--topo) - 16px); }
+/* linha de pontos da edição: o que não cabe é cortado, sem quebrar nem passar da tela */
+.leitor .verso.pontos { overflow: hidden; white-space: nowrap; }
 .leitor .verso:target { background: var(--faixa); }
 .leitor .prosa { max-width: 34em; }
 .leitor .prosa .estrofe { margin-bottom: 1em; }
@@ -100,29 +107,27 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .leitor .letra.desce .meio { align-self: flex-start; margin-top: 30px; }
 .leitor .letra.serifa { font: 400 128px/92px var(--font-leitura); }
 .leitor .inicial { font-size: 0; }
+/* abertura de um ou dois versos: cabe neles e no espaço até a estrofe seguinte */
+.leitor .estrofe .letra:is(.um, .dois) { --alto: calc(var(--corpo) * var(--escala) * 2.45); height: var(--alto); padding-top: 0; font-size: calc(var(--alto) * 1.45); line-height: var(--alto); }
+.leitor .estrofe .letra.dois { --alto: calc(var(--corpo) * var(--escala) * 3.9); }
+.leitor .estrofe .letra:is(.um, .dois):is(.menor, .serifa, .desce) { font-size: calc(var(--alto) * 1.15); line-height: calc(var(--alto) * .8); }
+.leitor .estrofe .letra:is(.um, .dois) .sinal { font-size: calc(var(--alto) * .42); line-height: 1; }
 
-/* ---------- Le Bateau ivre ---------- */
+/* ---------- gravuras e texto ---------- */
+/* duas colunas para a página toda: a das gravuras tem a largura da maior, e o texto começa sempre na mesma margem.
+   Uma parte emenda na outra com o espaço normal entre estrofes. */
+.leitor .fluxo { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 40px; }
+.leitor .parte { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.leitor .corrido { grid-column: 2; min-width: 0; }
+.leitor .gravuras { grid-column: 1; display: grid; grid-auto-rows: 1fr; row-gap: 40px; margin-left: calc(var(--m) * -1); pointer-events: none; }
 .leitor .fig { margin: 0; }
 .leitor .fig canvas { aspect-ratio: var(--forma, 480 / 695); }
-.leitor .com-proa { position: relative; min-height: 850px; }
-.leitor .proa { position: absolute; top: 0; left: calc(var(--m) * -1); width: var(--fig); pointer-events: none; } /* os versos encostam no desenho e precisam ser selecionáveis */
-.leitor .dupla { display: grid; grid-template-columns: minmax(0, 1fr) min(42%, 460px); gap: 30px; margin: 0 0 54px; }
-.leitor :is(.espada, .segunda) { position: sticky; top: 90px; align-self: start; margin: 40px 0 0; }
-.leitor .espada canvas { aspect-ratio: 1260 / 1320; }
-.leitor .viagem { display: grid; grid-template-columns: calc(var(--fig) - var(--m)) minmax(0, 1fr); gap: 20px; }
-.leitor .mar { --alt: min(calc(100vh - 78px), calc(var(--fig) * 1.449)); position: sticky; top: 63px; align-self: start; height: var(--alt); width: calc(var(--alt) / 1.449); margin-left: calc(var(--m) * -1); }
-.leitor .mar canvas { height: 100%; }
+/* fica parada na janela enquanto dura a sua parte; cabe na janela e não passa da altura do texto ao lado */
+.leitor .proa {
+  position: sticky; top: 63px;
+  width: min(calc(var(--fig) * var(--parte, 1)), calc((100vh - 78px) / var(--prop, 1.449)), calc(var(--ao-lado, 24) * 1.55 * var(--corpo) * var(--escala) / var(--prop, 1.449)));
+}
 .leitor .respiro { display: none; }
-
-/* ---------- textos com arte própria (ArteDoTexto.astro) ---------- */
-.leitor .artes .proa { width: calc(var(--fig) * var(--parte)); }
-.leitor .artes .com-proa { min-height: calc(var(--fig) * var(--parte) * var(--prop) + 30px); }
-.leitor .dupla:last-child { margin-bottom: 0; }
-.leitor .dupla > .traducao { margin-top: 0; }
-.leitor .segunda { margin-top: 0; width: min(100%, calc((100vh - 110px) / var(--prop))); justify-self: end; }
-.leitor .ao-lado { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 30px; margin-bottom: 54px; }
-/* a gravura inteira cabe na janela enquanto a prosa corre */
-.leitor .ao-lado .proa { position: sticky; top: 63px; left: auto; align-self: start; margin-left: calc(var(--m) * -1); width: min(calc(var(--fig) * var(--parte)), calc((100vh - 78px) / var(--prop))); }
 
 /* ---------- textos ainda sem arte própria ---------- */
 .leitor .quadro {
@@ -140,7 +145,7 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .leitor .prancha canvas { box-sizing: content-box; width: 324px; height: 430px; border: 1px solid var(--texto); }
 
 /* ---------- tradução ---------- */
-.leitor .traducao { margin-top: 44px; }
+.leitor .traducao { margin-top: 20px; }
 .leitor .traducao header { margin-bottom: 26px; padding-top: 22px; border-top: 3px double; }
 .leitor .traducao h2 { margin: 0; font: 400 64px/.95 var(--font-titulo); }
 .leitor .traducao header p { margin: 8px 0 0; }
@@ -158,27 +163,23 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .so-texto .leitor .placa-mar .sub { display: block; }
 .so-texto .leitor h1 { font-size: min(clamp(56px, 8vw, 96px), calc(var(--vao) / (var(--maior) * var(--largura-letra))), calc(var(--vao) * var(--linhas) / (var(--letras) * var(--largura-letra)))); }
 .so-texto .leitor h1.cirilico { font-size: clamp(34px, 5vw, 60px); }
-.so-texto .leitor .com-proa { min-height: 0; }
-.so-texto .leitor .artes .com-proa { min-height: 0; }
-.so-texto .leitor :is(.dupla, .viagem, .ao-lado) { display: block; margin: 0; }
-.so-texto .leitor .dupla > .traducao { margin-top: 44px; }
+.so-texto .leitor :is(.fluxo, .parte) { display: block; }
 .so-texto .leitor .com-prancha { grid-template-columns: minmax(min(100%, var(--piso)), max-content); }
 
 /* ---------- larguras ---------- */
 @media (min-width: 1700px) { .leitor .lado { border-left: 1px solid var(--fio); } }
 @media (min-width: 1181px) and (max-width: 1400px) {
   :root { --painel: 235px; }
-  .leitor { --fig: calc((100vw - var(--painel)) * .44); --corpo: 19px; }
+  .leitor { --corpo: 19px; }
   .leitor .folha { padding-right: 24px; }
 }
 @media (max-width: 1180px) {
-  .leitor { --fig: 47vw; --corpo: 19px; }
+  .leitor { --fig: 40vw; --corpo: 19px; }
   .leitor .mesa { display: flex; flex-direction: column; }
   .leitor .lado { order: 2; position: static; height: auto; border: 0; border-top: 1px solid var(--fio); }
   .leitor .progresso { display: none; }
   .leitor .folha { max-width: none; }
   .leitor .atalho { display: block; }
-  .leitor .com-proa { min-height: 72vw; }
 }
 @media (max-width: 1000px) {
   .leitor .titulo[style] { --enfeite: 0px; }
@@ -186,14 +187,17 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   .leitor .placa-mar .sub { display: block; }
   .leitor .placa-mar .sub > span { display: block; text-align: center !important; }
   .leitor .placa-mar canvas { margin-top: 4px; }
-  .leitor :is(.com-proa, .artes .com-proa) { min-height: 0; }
-  .leitor :is(.proa, .artes .proa, .ao-lado .proa) { position: static; width: auto; max-width: 640px; margin: 0 auto 26px calc(var(--m) * -1); }
+  /* uma coluna: a gravura abre a parte, e o texto segue embaixo */
+  .leitor :is(.fluxo, .gravuras) { display: block; }
+  .leitor .parte { display: flex; flex-direction: column; }
+  .leitor .gravuras { margin: 0; }
   /* gravura estreita não cresce até a largura toda, ou passaria da tela */
-  .leitor .artes .proa { width: calc((100% + 2 * var(--m)) * var(--parte)); max-width: calc(640px * var(--parte)); }
-  .leitor :is(.dupla, .viagem, .ao-lado) { display: block; }
-  .leitor .dupla > .traducao { margin-top: 44px; }
+  .leitor .proa { position: static; width: calc((100% + 2 * var(--m)) * var(--parte, 1)); max-width: calc(640px * var(--parte, 1)); margin: 0 auto 26px calc(var(--m) * -1); }
+  /* estrofe enorme com mais de uma: a segunda vem depois do texto, e as outras não aparecem */
+  .leitor .gravuras:has(.trecho + .trecho) { display: contents; }
+  .leitor .trecho + .trecho { order: 1; }
+  .leitor .trecho:nth-child(n + 3) { display: none; }
   .leitor .mar { display: none; }
-  .leitor :is(.espada, .segunda) { position: static; width: min(78%, 340px); margin: 26px auto; }
   .leitor .respiro { display: block; max-width: 640px; margin: 0 auto 28px calc(var(--m) * -1); }
 }
 @media (max-width: 900px) {
@@ -211,19 +215,13 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   .leitor .folha { padding-top: 20px; }
   .leitor .atalho { text-align: left; }
   .leitor .quadro { grid-template-columns: minmax(0, 1fr); }
-  .leitor :is(.proa, .ao-lado .proa, .respiro) { margin-right: calc(var(--m) * -1); }
+  .leitor :is(.proa, .respiro) { margin-right: calc(var(--m) * -1); }
   .leitor .letra { font-size: 124px; line-height: 82px; height: 84px; }
   .leitor .letra.desce { height: 106px; }
   .leitor .letra.menor { font-size: 104px; line-height: 70px; }
   .leitor .letra.serifa { font-size: 106px; line-height: 78px; }
   .leitor .letra .sinal { font-size: 36px; line-height: 1; }
-  .leitor .colofao p { line-height: 2.5; }
-  .leitor .colofao a { padding-block: .55em; }
   .leitor .traducao h2 { font-size: 54px; }
-  .leitor :is(.atalho, .traducao header p, .lado .faixa) a { display: inline-flex; align-items: center; min-height: 44px; }
-  /* nome curto ("Mar"): a área de toque passa da palavra */
-  .leitor .lado .faixa a { position: relative; }
-  .leitor .lado .faixa a::after { content: ""; position: absolute; inset: 0 min(0px, 50% - 22px); }
 
   /* o nome do site e a navegação saem ao rolar; os controles ficam */
   [data-tela="leitura"] .barra { position: sticky; top: -90px; grid-template-columns: 1fr; padding: 0 8px 0 20px; }
@@ -231,4 +229,14 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
   [data-tela="leitura"] .controles { grid-row: 3; grid-column: 1; justify-content: space-between; gap: 0; }
   [data-tela="leitura"] .controles :is(a, button) { display: flex; align-items: center; justify-content: center; padding: 3px 8px; }
   [data-tela="leitura"] .controles :is([data-acao="menor"], [data-acao="maior"]) { display: flex; }
+}
+
+/* alvos de toque de 44px */
+@media (max-width: 760px), (pointer: coarse) {
+  .leitor .colofao p { line-height: 2.5; }
+  .leitor .colofao a { padding-block: max(.55em, 15px); }
+  .leitor :is(.atalho, .traducao header p, .lado .faixa) a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* nome curto ("Mar"): a área de toque passa da palavra */
+  .leitor .lado .faixa a { position: relative; }
+  .leitor .lado .faixa a::after { content: ""; position: absolute; inset: 0 min(0px, 50% - 22px); }
 }
