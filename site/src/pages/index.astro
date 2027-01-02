@@ -4,15 +4,18 @@ import Base from '../layouts/Base.astro';
 import Gravura from '../components/Gravura.astro';
 import Letras from '../components/Letras.astro';
 import {
-  NOME_TEMA, TEMAS, TEXTO_DO_DIA, abertura, autorDe, autoresPublicados, rota, textosPublicados, type Texto,
+  TEXTO_DO_DIA, abertura, autorDe, autoresPublicados, rota, textosPublicados, type Texto,
 } from '../lib/acervo';
 import { FICHA } from '../lib/arte';
+import { categorias as lerCategorias } from '../lib/temas';
 import { lerCorpo } from '../lib/texto';
 
 const ESTROFE_DA_EPIGRAFE = 6;
 
 const textos = await textosPublicados();
 const autores = (await autoresPublicados()).sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt'));
+const categorias = await lerCategorias();
+const totalDeTemas = new Set(categorias.flatMap((c) => c.temas.map((t) => t.slug))).size;
 const nomeDe = new Map(autores.map((a) => [a.id, a.data.nome]));
 
 const hoje = textos.find((t) => t.id === TEXTO_DO_DIA);
@@ -98,8 +101,8 @@ const fontes = { texto: fonte(hoje.data.fonte), navio: fonte(FICHA.navio.origem)
           <ul role="list" class="nomes">{autores.map((a) => <li><a href={rota.autor(a.id)}>{a.data.nome}</a></li>)}</ul>
         </section>
         <section>
-          <h2 class="gotica pont"><a href={rota.temas}>Temas</a><span class="fio" aria-hidden="true"></span><span>{TEMAS.length}</span></h2>
-          <ul role="list" class="nomes">{TEMAS.map((t) => <li><a href={rota.tema(t)}>{NOME_TEMA[t]}</a></li>)}</ul>
+          <h2 class="gotica pont"><a href={rota.temas}>Temas</a><span class="fio" aria-hidden="true"></span><span>{totalDeTemas}</span></h2>
+          <ul role="list" class="nomes">{categorias.map((c) => <li><a href={rota.categoria(c.id)}>{c.nome}</a></li>)}</ul>
         </section>
         <section>
           <h2 class="gotica pont"><a href={rota.indice}>Índice</a><span class="fio" aria-hidden="true"></span><span>{textos.length}</span></h2>

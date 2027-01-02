@@ -1,0 +1,192 @@
+{
+ "amor": {
+  "alt": "Um casal caminha abraçado por um bosque.",
+  "origem": "No jardim. Gustave Doré, The Raven, 1884",
+  "link": "https://commons.wikimedia.org/wiki/File:Dore_The_Raven_1884-22.jpg"
+ },
+ "morte": {
+  "alt": "Uma caveira na sombra, sob um feixe de luz.",
+  "origem": "A caveira. Odilon Redon, Le Juré, 1887",
+  "link": "https://commons.wikimedia.org/wiki/File:Par_la_fente_du_mur%2C_une_t%C3%AAte_de_mort_fut_projet%C3%A9e_from_the_series_Le_jur%C3%A9_Odilon_Redon.jpg"
+ },
+ "natureza": {
+  "alt": "Árvores altas e cipós numa mata fechada.",
+  "origem": "Mata virgem. Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
+  "link": "https://commons.wikimedia.org/wiki/File:For%C3%A8t_Vierge_Pr%C3%A8s_Manqueritipa.jpg"
+ },
+ "tempo": {
+  "alt": "Uma estátua colossal, sentada e sem rosto, contra o céu.",
+  "origem": "Os colossos de Mêmnon, em Tebas. David Roberts e Louis Haghe, Egypt and Nubia, Londres, 1846–1849",
+  "link": "https://commons.wikimedia.org/wiki/File:Statues_of_Memnon_at_Thebes%2C_during_the_inundation_-_David_Roberts%2C_R.A._LCCN2002718696.jpg"
+ },
+ "solidao": {
+  "alt": "Alguém sentado sozinho no alto das ruínas.",
+  "origem": "O viajante sobre as ruínas. Camille Flammarion, Astronomie populaire, Paris, 1881",
+  "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n68"
+ },
+ "sonho": {
+  "alt": "Um rosto de olhos fechados, que mal se define, acima de uma água calma.",
+  "origem": "Olhos fechados. Odilon Redon, Yeux clos, 1890",
+  "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon%2C_Yeux_Clos_(Closed_Eyes)%2C_1890%2C_NGA_40271.jpg"
+ },
+ "identidade": {
+  "alt": "Um rosto pálido, de olhos grandes, na sombra.",
+  "origem": "O rosto. Odilon Redon, Christ, 1887",
+  "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Christ.jpg"
+ },
+ "viagem": {
+  "alt": "Um trem parte soltando fumaça.",
+  "origem": "A partida. Charles-François Daubigny, Le Départ, 1862",
+  "link": "https://commons.wikimedia.org/wiki/File:Charles-Fran%C3%A7ois_Daubigny%2C_The_Departure_(Le_Depart)%2C_1862%2C_NGA_60851.jpg"
+ },
+ "arte": {
+  "alt": "Uma mulher desenha num terraço.",
+  "origem": "O terraço. Félix Bracquemond, La Terrasse, 1876",
+  "link": "https://commons.wikimedia.org/wiki/File:La_terrasse_(B_215_IFF_377)%2C_PPG172.jpg"
+ },
+ "saudade": {
+  "alt": "Uma mulher de cabelos soltos e vestido longo, sozinha.",
+  "origem": "A mulher à espera. James McNeill Whistler, Once a Week, 1862",
+  "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p088.png"
+ },
+ "memoria": {
+  "alt": "Estátuas e túmulos antigos, amontoados.",
+  "origem": "A via dos túmulos. Giovanni Battista Piranesi, Le antichità romane, Roma, 1756",
+  "link": "https://commons.wikimedia.org/wiki/File:Antichina_piranese.jpg"
+ },
+ "beleza": {
+  "alt": "O perfil de uma mulher de véu, iluminado na noite.",
+  "origem": "A druidesa. Odilon Redon, Druidesse, 1891",
+  "link": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Druidesse.jpg"
+ },
+ "fe": {
+  "alt": "Arcos altos na penumbra de uma igreja.",
+  "origem": "Interior de igreja. J. M. W. Turner, Liber Studiorum, 1807–1819",
+  "link": "https://commons.wikimedia.org/wiki/File:Interior_of_a_Church_(Liber_Studiorum%2C_part_XIV%2C_plate_70)_MET_DP821585.jpg"
+ },
+ "desilusao": {
+  "alt": "Um navio inclinado entre ondas, na tempestade.",
+  "origem": "O naufrágio. Gustave Doré, c. 1860",
+  "link": "https://commons.wikimedia.org/wiki/File:Corsaire_-Shipwreck_by_Gustav_Dore_-circa_1860.jpg"
+ },
+ "musica": {
+  "alt": "Uma mulher sentada toca uma harpa enorme, junto de uma cortina.",
+  "origem": "A harpista. A partir de Melchior Lorck",
+  "link": "https://commons.wikimedia.org/wiki/File:Turkish_woman_playing_the_harp%2C_Melchior_Lorich%2C_17th_century.jpg"
+ },
+ "liberdade": {
+  "alt": "Uma andorinha voa de asas abertas.",
+  "origem": "As andorinhas. Félix Bracquemond, As andorinhas, c. 1884",
+  "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bracquemond%2C_Les_Hirondelles_(The_Swallows)%2C_c._1884%2C_NGA_119768.jpg"
+ },
+ "cidade": {
+  "alt": "Uma rua de cidade entre fachadas altas.",
+  "origem": "A rua da Cité. Fédor Hoffbauer e Émile Deschamps, 1875–1882",
+  "link": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_la_Rue_de_la_cit%C3%A9%2C_1850_-_Ancienne_Rue_de_la_lanterne.jpg"
+ },
+ "infancia": {
+  "alt": "Uma velha frita bolos para as crianças, ao pé do fogo, à noite.",
+  "origem": "Ao pé do fogo. Jan van de Velde II, século XVII",
+  "link": "https://commons.wikimedia.org/wiki/File:Pannenkoekenbakster._NL-HlmNHA_53012552.JPG"
+ },
+ "dor": {
+  "alt": "Um homem curvado na cama, com a sombra enorme na parede.",
+  "origem": "Charles Meryon no leito. Léopold Flameng, 1858",
+  "link": "https://commons.wikimedia.org/wiki/File:Charles_Meryon_1858%2C_G.12028(2).jpg"
+ },
+ "despedida": {
+  "alt": "Um navio de mastros altos num porto antigo.",
+  "origem": "Porto com grande torre. Claude Lorrain, 1637–1641",
+  "link": "https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Porto_de_Mar_com_Grande_Torre.jpg"
+ },
+ "guerra": {
+  "alt": "Cavaleiros e soldados em luta.",
+  "origem": "Batalha entre franceses e russos. Thomas W. Knox, The Boy Travellers in the Russian Empire, Nova York, 1886",
+  "link": "https://archive.org/details/boytravellersinr00knox/page/n240"
+ },
+ "luto": {
+  "alt": "A carruagem de um enterro.",
+  "origem": "Cortejo fúnebre. Jean-Baptiste Debret, Voyage pittoresque et historique au Brésil, Paris, 1834–1839",
+  "link": "https://commons.wikimedia.org/wiki/File:Divers_convois_fun%C3%A9bres_%3B_Q%C3%BBete_pour_l'entretien_de_l'%C3%A9glise_du_Rosario_-_J.B._Debret_et_la_Vesse._de_Portes%2C_del._%3B_lith._de_Thierry_Fr%C3%A8res%2C_succrs._de_Engelmann_%26_Cie._LCCN89711167.jpg"
+ },
+ "familia": {
+  "alt": "Uma mulher arruma a mesa de chá junto da lareira.",
+  "origem": "A mesa posta. Walter Crane, em Clarence Cook, The House Beautiful, Nova York, 1878",
+  "link": "https://commons.wikimedia.org/wiki/File:Clarence_Cook%2C_The_House_Beautiful._Frontispiz_Ausgabe_1878.JPG"
+ },
+ "coragem": {
+  "alt": "A asa do moinho ergue Dom Quixote e Rocinante no ar.",
+  "origem": "A aventura dos moinhos. Gustave Doré, Don Quichotte, Paris, 1863",
+  "link": "https://commons.wikimedia.org/wiki/File:Adventure_with_the_Windmills.jpg"
+ },
+ "trabalho": {
+  "alt": "Um impressor trabalha na prensa.",
+  "origem": "A tipografia. Jan van de Velde II, 1628",
+  "link": "https://commons.wikimedia.org/wiki/File:De_drukkerij_van_Laurens_Jansz_Coster_in_1440%2C_1628_-_BBB-22.jpg"
+ },
+ "delirio": {
+  "alt": "Uma onda enorme se curva, coberta de espuma.",
+  "origem": "Meu destino. Victor Hugo, Ma destinée, 1867",
+  "link": "https://commons.wikimedia.org/wiki/File:Ma_destin%C3%A9e_(My_Destiny)_by_Victor_Hugo%2C_1867.jpg"
+ },
+ "ingratidao": {
+  "alt": "Dois urubus sobre um animal morto.",
+  "origem": "Urubus. John James Audubon, The Birds of America, Londres, 1827–1838",
+  "link": "https://commons.wikimedia.org/wiki/File:106_Black_Vulture_or_Carrion_Crow.jpg"
+ },
+ "melancolia": {
+  "alt": "Uma mulher de vestido longo, sentada e curvada.",
+  "origem": "A mulher na janela. James McNeill Whistler, Once a Week, 1862",
+  "link": "https://commons.wikimedia.org/wiki/File:English_Illustration_-_The_Sixties_p090.png"
+ },
+ "espera": {
+  "alt": "Uma mulher de véu escuro, de pé, olha pela janela.",
+  "origem": "A mulher à janela. James McNeill Whistler, Once a Week, 1862",
+  "link": "https://commons.wikimedia.org/wiki/File:Count_Burkhardt_(Whistler).png"
+ },
+ "culpa": {
+  "alt": "São Jerônimo ajoelhado entre rochedos.",
+  "origem": "São Jerônimo penitente. Albrecht Dürer, c. 1496",
+  "link": "https://commons.wikimedia.org/wiki/File:Saint_J%C3%A9r%C3%B4me_en_p%C3%A9nitence_(Bartsch_61)%2C_GDUT3997.jpg"
+ },
+ "silencio": {
+  "alt": "Uma montanha branca sob a lua crescente e as estrelas.",
+  "origem": "A Jungfrau. Félix Vallotton, La Jungfrau, 1892",
+  "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Vallotton_La_Jungfrau_1892.jpg"
+ },
+ "amizade": {
+  "alt": "Sancho diante de Dom Quixote e Rocinante caídos.",
+  "origem": "Depois da queda. Gustave Doré, Don Quichotte, Paris, 1863",
+  "link": "https://commons.wikimedia.org/wiki/File:Don_Quixote_and_Sancho_Panza_by_Gustave_Dore_(92687408).jpg"
+ },
+ "medo": {
+  "alt": "Uma porta alta se entreabre e deixa ver uma figura.",
+  "origem": "A porta. Gustave Doré, The Raven, 1884",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Raven_(1884)_pg_37.jpg"
+ },
+ "filosofia": {
+  "alt": "Hamlet, sentado sobre uma laje, segura uma caveira; Horácio está de pé ao lado.",
+  "origem": "Hamlet e Horácio no cemitério. Eugène Delacroix, Hamlet et Horatio au cimetière, 1835",
+  "link": "https://commons.wikimedia.org/wiki/File:Hamlet_and_Horatio_at_the_Cemetery_(SM_2155).png"
+ },
+ "ciume": {
+  "alt": "Um vulto de manto escuro, parado, junto a uma sombra.",
+  "origem": "O homem espiado. Victor Hugo, L’Homme épié",
+  "link": "https://commons.wikimedia.org/wiki/File:L'homme_%C3%A9pi%C3%A9%2C_931.jpg"
+ },
+ "ciencia": {
+  "alt": "Um homem debruçado sobre papéis, à luz do lampião.",
+  "origem": "Le Verrier no gabinete. Camille Flammarion, Astronomie populaire, Paris, 1881",
+  "link": "https://archive.org/details/astronomie-populaire-description-generale-.-camille-flammarion/page/n613"
+ },
+ "loucura": {
+  "alt": "Uma prisão de arcos altos e sombrios.",
+  "origem": "O cavalete. Giovanni Battista Piranesi, Carceri d’invenzione, Roma, 1761",
+  "link": "https://commons.wikimedia.org/wiki/File:Piranesi02.jpg"
+ },
+ "exilio": {
+  "alt": "Palmeiras altas diante do mar e dos morros.",
+  "origem": "Praia Rodrigues. Johann Moritz Rugendas, Viagem pitoresca através do Brasil, Paris, 1835",
+  "link": "https://commons.wikimedia.org/wiki/File:Praya_Rodriguez.jpg"
+ }
+}

@@ -101,7 +101,7 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 - **Leitor:** placa com título e cena animada, painel lateral e poema. A arte muda com a obra; grade, fontes, controles e créditos ficam iguais.
 - **Autores:** lista pontilhada que desce pelo contorno de uma planta. Autor sem texto aparece como "em preparo".
 - **Autor:** retrato em alto contraste, biografia curta, régua da vida e índice dos textos.
-- **Temas:** sete janelas, nesta ordem: **mar, noite, janela, flor, olhos, horas, barco**. Abaixo, os versos em que cada palavra aparece, alinhados por ela.
+- **Temas:** quatro categorias (**poemas, fragmentos, prosa, entrevistas**). As três primeiras têm as janelas dos seus temas, dos que têm mais textos aos que têm menos. Cada janela abre a página do tema: gravura, título e lista de textos, sem citações. Janela, flor, olhos, horas e barco são palavras, não etiquetas: reúnem os textos em que a palavra aparece no original. As entrevistas não têm temas: são uma lista só, em ordem alfabética, com a ficha de cada uma. Cada entrevista abre em página própria, com o texto na íntegra, sem sair do site; só aparecem as que têm texto. O protótipo mostra a versão anterior, de sete janelas.
 - **Índice:** busca sem exigir acentos, filtros por autor e tema, e ordem por título, autor, tema ou ano.
 
 ## Modo livro

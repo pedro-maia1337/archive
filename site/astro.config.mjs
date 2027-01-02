@@ -3,6 +3,7 @@ import preact from '@astrojs/preact';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+  redirects: { '/temas': '/temas/poemas/' },
   integrations: [preact()],
   vite: { plugins: [tailwindcss()] },
 });

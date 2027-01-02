@@ -6,12 +6,9 @@ export const SITE = 'Acervo literário';
 export type Texto = CollectionEntry<'textos'>;
 export type Autor = CollectionEntry<'autores'>;
 
-/** Os sete temas com imagem, na ordem da tela de Temas. */
+/** Os sete temas que têm gravura feita à mão e servem de arte a textos sem arte própria. Todos os temas: lib/temas.ts. */
 export const TEMAS = ['mar', 'noite', 'janela', 'flor', 'olhos', 'horas', 'barco'] as const;
 export type Tema = (typeof TEMAS)[number];
-export const NOME_TEMA: Record<Tema, string> = {
-  mar: 'Mar', noite: 'Noite', janela: 'Janela', flor: 'Flor', olhos: 'Olhos', horas: 'Horas', barco: 'Barco',
-};
 
 export const LINGUA: Record<Texto['data']['idioma'], string> = {
   pt: 'português', fr: 'francês', en: 'inglês', es: 'espanhol', de: 'alemão', it: 'italiano', ru: 'russo',
@@ -24,18 +21,35 @@ export const TEXTO_DO_DIA = 'arthur-rimbaud/le-bateau-ivre';
 export const rota = {
   inicio: '/',
   autores: '/autores/',
-  temas: '/temas/',
+  /** A tela abre nos poemas; /temas/ redireciona para cá. */
+  temas: '/temas/poemas/',
   indice: '/indice/',
   /** `verso` é o número da linha (poema) ou do parágrafo (prosa) no original. */
   texto: (id: string, verso?: number) => `/leitura/${id}/${verso ? `#v${verso}` : ''}`,
   livro: (id: string, verso?: number) => `/leitura/${id}/livro/${verso ? `#v${verso}` : ''}`,
   autor: (id: string) => `/autores/${id}/`,
-  tema: (tema: Tema) => `/temas/#${tema}`,
+  entrevista: (id: string) => `/entrevistas/${id}/`,
+  categoria: (categoria: string) => `/temas/${categoria}/`,
+  /** Página de um tema dentro de uma categoria. `tema` é o endereço ("solidao"), não o nome. */
+  tema: (categoria: string, tema: string) => `/temas/${categoria}/${tema}/`,
   /** Índice já filtrado. */
   busca: (f: { q?: string; autor?: string; tema?: string }) => `/indice/?${new URLSearchParams(f)}`,
 };
 
 export const autorDe = (texto: Texto) => texto.id.split('/')[0];
+
+/**
+ * Entrevistas que têm o texto em conteudo/entrevistas. As protegidas ficam fora do repositório:
+ * em uma cópia sem esses arquivos, elas não aparecem.
+ */
+export async function entrevistasPublicadas() {
+  const [fichas, textos] = await Promise.all([getCollection('entrevistas'), getCollection('conversas')]);
+  const corpos = new Map(textos.map((t) => [t.id, t.body]));
+  return fichas.flatMap((ficha) => {
+    const corpo = ficha.data.arquivo && corpos.get(ficha.data.arquivo);
+    return corpo ? [{ ficha, corpo }] : [];
+  });
+}
 
 /** Só o que foi conferido com a fonte e pode ser publicado. */
 export const textosPublicados = () =>

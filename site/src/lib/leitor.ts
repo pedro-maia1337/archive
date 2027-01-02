@@ -1,5 +1,5 @@
 /** O que a tela de leitura tira dos dados de cada texto. Nada aqui é escrito à mão, salvo NOTAS. */
-import { TEMAS, type Tema, type Texto } from './acervo';
+import type { Texto } from './acervo';
 import { temaDoTexto } from './arte';
 import { ehSoneto, especie, rubrica } from './forma';
 import { textoPuro, type Corpo, type Estrofe, type Linha } from './texto';
@@ -73,11 +73,10 @@ export function inicial(linha: Linha) {
 export const ladoDaCapitular = (estrofe: Estrofe) =>
   Math.max(...estrofe.slice(0, 4).map((l) => textoPuro(l).length + l.recuo * 1.1));
 
-/** Temas com janela própria, começando pelo da gravura, e os demais, que levam ao índice filtrado. */
-export function temasDe(texto: Texto) {
-  const daArte = temaDoTexto(texto.id), da = new Set<string>(texto.data.temas);
-  const janelas: Tema[] = TEMAS.filter((t) => t === daArte || da.has(t));
-  return { janelas, outros: texto.data.temas.filter((t) => !(TEMAS as readonly string[]).includes(t)) };
+/** Temas do texto, começando pelo da gravura. */
+export function temasDe(texto: Texto): string[] {
+  const daArte = temaDoTexto(texto.id);
+  return [...new Set([...(daArte ? [daArte] : []), ...texto.data.temas])];
 }
 
 export const maiuscula = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

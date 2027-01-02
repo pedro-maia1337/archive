@@ -1,0 +1,52 @@
+---
+import '../../../styles/temas.css';
+import Base from '../../../layouts/Base.astro';
+import Gravura from '../../../components/Gravura.astro';
+import Letras from '../../../components/Letras.astro';
+import Abas from '../../../components/temas/Abas.astro';
+import Lista from '../../../components/temas/Lista.astro';
+import { plural, rota } from '../../../lib/acervo';
+import { janelaDoTema } from '../../../lib/arte';
+import { CATEGORIAS, categorias } from '../../../lib/temas';
+
+export const getStaticPaths = async () => (await categorias()).map((c) => ({ params: { categoria: c.id }, props: c }));
+const { id, nome, temas, itens } = Astro.props;
+const { um, varios, sobre } = CATEGORIAS[id];
+const descricao = temas.length
+  ? `${sobre} ${plural(temas.length, 'tema')}, de ${temas[0].nome.toLowerCase()} a ${temas.at(-1)!.nome.toLowerCase()}.`
+  : `${plural(itens.length, um, varios)}. ${sobre}`;
+---
+
+<Base titulo={temas.length ? `${nome} por tema` : nome} tela="temas" descricao={descricao}>
+  <main class="temas" id="conteudo">
+    <section class="placa janelas">
+      <h1 class="gotica"><Letras texto="Temas" /><span class="sr-only">: {nome}</span></h1>
+      <Abas atual={id} />
+      <p class="sobre">{sobre}</p>
+      {temas.length > 0 && (
+        <ul class="frestas" role="list">
+          {temas.map((t) => {
+            const g = janelaDoTema(t.slug);
+            return (
+              <li>
+                <a href={rota.tema(id, t.slug)}>
+                  <span class="vao arte"><Gravura nome={g.nome} alt="" luz estrelas={t.slug === 'noite' || undefined} onda={t.slug === 'mar' ? 0.25 : undefined} /></span>
+                  <b>{t.nome}</b>
+                  <span class="quantos">{plural(t.itens.length, um, varios)}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
+    <div class="renda arte"></div>
+    {itens.length > 0 && <Lista itens={itens} />}
+  </main>
+  <footer class="colofao">
+    {temas.length > 0 && <p><b>Arte.</b> Gravuras em domínio público. A origem de cada uma está na página do tema.</p>}
+    {id === 'entrevistas'
+      ? <p><b>Entrevistas.</b> A fonte e a situação de direitos de cada uma estão na própria página.</p>
+      : <p><b>Temas.</b> Janela, flor, olhos, horas e barco reúnem os textos em que a palavra aparece, na língua original.</p>}
+  </footer>
+</Base>

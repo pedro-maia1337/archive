@@ -1,0 +1,49 @@
+---
+import '../../styles/temas.css';
+import Base from '../../layouts/Base.astro';
+import Letras from '../../components/Letras.astro';
+import Abas from '../../components/temas/Abas.astro';
+import Conversa from '../../components/temas/Conversa.astro';
+import { ano, entrevistasPublicadas } from '../../lib/acervo';
+import { lerEntrevista } from '../../lib/entrevista';
+
+export const getStaticPaths = async () =>
+  (await entrevistasPublicadas()).map((e) => ({ params: { entrevista: e.ficha.id }, props: e }));
+
+const { ficha: { data: e }, corpo } = Astro.props;
+const { original, traducao } = lerEntrevista(corpo, e.titulo);
+const livre = e.direitos === 'dominio-publico';
+const quando = ano(e.data);
+// a data já está no nome do veículo: "Enquête… (Charpentier, 1891)"
+const veiculo = [e.onde, !e.onde.includes(quando) && quando].filter(Boolean).join(', ');
+---
+
+<Base titulo={`${e.entrevistado} · Entrevista`} tela="temas" descricao={`Entrevista com ${e.entrevistado}${e.entrevistador && `, por ${e.entrevistador}`}. ${veiculo}.`}>
+  <main class="temas" id="conteudo">
+    <section class="placa entrevista">
+      <Abas atual="entrevistas" dentro />
+      <h1 class="gotica"><Letras texto={e.entrevistado} /></h1>
+      {e.titulo && <p class="chamada">“{e.titulo}”</p>}
+      <p>{e.entrevistador && `Por ${e.entrevistador}. `}{veiculo && `${veiculo}.`}</p>
+    </section>
+    <div class="renda arte"></div>
+    <article class="folha-entrevista">
+      {traducao.length > 0 ? (
+        <>
+          <p class="atalho"><a href="#traducao">Ir para a tradução</a></p>
+          <section id="original" aria-label="Original"><Conversa blocos={original} lang="fr" /></section>
+          <section id="traducao" aria-labelledby="titulo-traducao">
+            <h2 id="titulo-traducao">Tradução</h2>
+            <p class="atalho">Tradução do projeto. <a href="#original">Voltar ao original</a></p>
+            <Conversa blocos={traducao} lang="pt-BR" />
+          </section>
+        </>
+      ) : <Conversa blocos={original} />}
+    </article>
+  </main>
+  <footer class="colofao">
+    <p><b>Texto.</b> {livre
+      ? <>{veiculo}. <a href={e.link}>Ver a fonte</a>. Domínio público.</>
+      : <>{veiculo && `${veiculo}. `}Reunido por Templo Cultural Delfos. Os direitos pertencem aos autores e ao veículo.</>}</p>
+  </footer>
+</Base>

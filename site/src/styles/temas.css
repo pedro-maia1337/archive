@@ -1,85 +1,90 @@
-/* Tela Temas: sete janelas e, abaixo, os versos alinhados pela palavra. */
+/* Tela Temas: categorias, janelas de cada tema e a lista de textos de um tema. */
+
+/* categorias */
+.temas .abas { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 34px; font-size: 1.16em; }
+.temas .abas a { display: inline-flex; align-items: baseline; gap: 7px; padding: 8px 2px; color: inherit; text-decoration: none; }
+.temas .abas a:hover, .temas .abas [aria-current] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.temas .abas [aria-current] { font-weight: 700; }
+.temas .abas span { font-size: .8em; font-weight: 400; }
 
 /* janelas */
-.temas .janelas { padding: 26px 24px 30px; }
-.temas .janelas h1 { font-size: clamp(96px, 10.5vw, 152px); text-align: center; padding-bottom: 28px; }
-.temas .frestas { display: flex; gap: 10px; max-width: 1500px; margin: auto; }
-.temas .frestas li { flex: 1; min-width: 0; transition: flex-grow .7s steps(14); }
-.temas .frestas li:is(:hover, :focus-within) { flex-grow: 1.75; }
-.temas .frestas a { display: block; padding: 5px; border: 1px solid var(--placa-filete); color: var(--placa-texto); text-decoration: none; }
-.temas .vao { display: block; position: relative; height: 430px; overflow: hidden; }
-/* largura fixa: a janela abre sem redesenhar a gravura */
-.temas .vao .gravura { position: absolute; left: 50%; top: 0; width: 324px; height: 430px; max-width: none; transform: translateX(-50%); }
-.temas .frestas b { display: block; padding: 12px 4px 7px; text-align: center; font-size: 1.16em; }
+.temas .janelas { padding: 26px 24px 34px; }
+.temas .janelas h1 { font-size: clamp(96px, 10.5vw, 152px); text-align: center; padding-bottom: 14px; }
+.temas .sobre { text-align: center; margin: 6px auto 24px; }
+/* a última fila, incompleta, fica no centro */
+.temas .frestas { --n: 6; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 10px; max-width: 1500px; margin: auto; }
+.temas .frestas li { width: calc((100% - (var(--n) - 1) * 10px) / var(--n) - .1px); }
+.temas .frestas a { display: block; height: 100%; padding: 5px 5px 9px; border: 1px solid var(--placa-filete); color: inherit; text-align: center; text-decoration: none; }
+.temas .vao { display: block; overflow: hidden; }
+.temas .frestas .gravura { aspect-ratio: 162 / 215; }
+.temas .frestas b { display: block; padding-top: 9px; font-size: 1.16em; line-height: 1.2; }
+.temas .frestas .quantos { font-size: .88em; }
 .temas .frestas a:is(:hover, :focus-visible) b { text-decoration: underline; text-decoration-thickness: 1px; }
 
-/* concordância */
-.temas .concord { max-width: 1500px; margin: auto; padding: 26px clamp(20px, 4vw, 60px) 30px; }
-.temas .palavra { display: grid; grid-template-columns: 170px minmax(0, 1fr); padding: 22px 0; border-bottom: 1px solid var(--fio); }
-.temas .palavra h2 { font: 400 66px/.9 var(--font-titulo); }
-.temas .kwic li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) 210px; align-items: baseline; font-size: 1.1em; line-height: 1.62; }
-.temas .kwic :is(.e, .d) { display: flex; min-width: 0; overflow: hidden; white-space: pre; }
-.temas .kwic .e { justify-content: flex-end; }
-.temas .kwic :is(.e, .d) > span { flex: none; }
-.temas .kwic b { color: var(--link); }
-.temas .kwic .ref { min-width: 0; font-size: .82em; }
-/* título longo perde o fim, nunca o número do verso */
-.temas .ref a { display: flex; justify-content: flex-end; color: inherit; white-space: pre; }
-.temas .ref .titulo { overflow: hidden; text-overflow: ellipsis; }
-.temas .ref .num { flex: none; }
+/* um tema */
+.temas .tema { padding: 14px clamp(20px, 4vw, 60px) 34px; }
+.temas .rosto { display: flex; align-items: center; justify-content: center; gap: clamp(24px, 5vw, 80px); max-width: 1240px; margin: 18px auto 0; }
+.temas .rosto .vao { flex: none; width: 336px; padding: 5px; border: 1px solid var(--placa-filete); }
+.temas .rosto .gravura { width: 324px; height: 430px; }
+.temas .tema h1 { font-size: clamp(84px, 11vw, 160px); padding-bottom: .16em; }
+.temas .tema p { font-size: 1.1em; }
+.temas .tema p a { color: inherit; }
 
-/* temas sem imagem */
-.temas .sem { padding: 28px 0 16px; }
-.temas .sem h2 { margin-bottom: 10px; }
-.temas .sem ul { columns: 3; column-gap: 44px; column-rule: 1px solid var(--fio); }
-.temas .sem li { break-inside: avoid; padding: 2px 0; }
-.temas .sem a { color: var(--texto); }
+.temas .lista { columns: 2; column-gap: 56px; column-rule: 1px solid var(--fio); max-width: 1500px; margin: auto; padding: 26px clamp(20px, 4vw, 60px) 34px; }
+.temas .lista li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 7px; break-inside: avoid; padding: 4px 0; }
+.temas .lista a { font-weight: 700; color: var(--texto); text-decoration: none; }
+.temas .lista a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; }
+.temas .lista .fio { flex: 1; min-width: 24px; border-bottom: 2px dotted var(--texto); opacity: .55; transform: translateY(-4px); }
+.temas .lista .quem { margin-left: auto; text-align: right; }
+.temas .lista.larga li { padding: 7px 0; }
+.temas .lista .nota { flex-basis: 100%; font-size: .92em; }
 
-@media (max-width: 1400px) {
-  .temas .palavra { grid-template-columns: 150px minmax(0, 1fr); }
-  .temas .palavra h2 { font-size: 58px; }
-  .temas .kwic li { font-size: 1em; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) 165px; }
+/* uma entrevista */
+.temas .entrevista { padding: 14px clamp(20px, 4vw, 60px) 30px; text-align: center; }
+.temas .entrevista h1 { font-size: clamp(60px, 8vw, 124px); margin-top: 22px; padding-bottom: .16em; text-wrap: balance; }
+.temas .entrevista .chamada { font-size: 1.3em; font-style: italic; margin-bottom: 4px; }
+.temas .folha-entrevista { max-width: 38em; margin: auto; padding: 34px 20px 48px; }
+.temas .atalho { font-size: .92em; margin-bottom: 1.4em; }
+.temas .conversa { overflow-wrap: break-word; }
+.temas .conversa > * { margin: 0 0 1em; }
+.temas .conversa h2 { margin: 1.8em 0 .8em; font-size: 1.3em; font-weight: 700; text-align: center; }
+.temas .conversa blockquote { margin-left: 1.6em; }
+.temas .conversa hr { width: 30%; margin: 2em auto; border: 0; border-top: 2px dotted var(--texto); opacity: .55; }
+.temas #traducao { margin-top: 2.6em; padding-top: 1.6em; border-top: 3px double; }
+.temas #traducao > h2 { font-size: 1.5em; font-weight: 700; }
+
+@media (max-width: 1100px) {
+  .temas .frestas { --n: 5; }
 }
-
-/* quando a palavra não cabe alinhada ao centro (tela estreita, texto ampliado), o verso corre inteiro */
-.temas .corrido .kwic li { display: block; padding: 7px 0; font-size: 1.1em; line-height: 1.4; }
-.temas .corrido .kwic :is(.e, .d) { display: inline; white-space: normal; }
-.temas .corrido .ref { display: block; }
-.temas .corrido .ref a { display: inline-block; white-space: normal; }
-
 @media (max-width: 1000px) {
-  .temas .janelas { padding: 20px 12px; }
-  .temas .frestas { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; }
-  .temas .frestas li { grid-column: span 3; }
-  .temas .frestas li:nth-child(n + 5) { grid-column: span 4; }
-  .temas .vao { height: 210px; }
-  .temas .vao .gravura { width: 180px; height: 210px; }
-  .temas .frestas b { padding: 8px 0 5px; font-size: 1em; }
-  .temas .palavra { display: block; }
-  .temas .palavra h2 { margin-bottom: 8px; }
-  .temas .sem ul { columns: 2; }
+  .temas .lista { columns: 1; }
 }
 @media (max-width: 760px) {
-  .temas .ref a { padding: 11px 0; }
-  .temas .sem a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
-}
-@media (max-width: 600px) {
-  .temas .janelas h1 { font-size: min(25vw, 120px); padding-bottom: 16px; }
-  /* com a letra ampliada, "Janela" não pode passar da moldura */
-  .temas .frestas b { font-size: min(1em, 5.4vw); }
-  .temas .sem ul { columns: 1; }
+  .temas .janelas { padding: 18px 12px 24px; }
+  .temas .janelas h1 { font-size: min(25vw, 120px); }
+  .temas .abas { gap: 0 20px; }
+  .temas .abas a { min-height: 44px; align-items: center; }
+  .temas .sobre { padding: 0 8px; margin-bottom: 16px; }
+  .temas .frestas { --n: 3; gap: 8px 10px; }
+  .temas .frestas a { padding: 4px 4px 7px; }
+  /* com a letra ampliada, "Identidade" não pode passar da moldura */
+  .temas .frestas b { font-size: min(1em, 4.6vw); }
+  .temas .frestas .quantos { font-size: min(.82em, 3.7vw); }
+  .temas .rosto { flex-direction: column; gap: 14px; text-align: center; }
+  .temas .rosto .vao { width: 212px; }
+  .temas .rosto .gravura { width: 200px; height: 266px; }
+  .temas .tema h1 { font-size: min(19vw, 84px); }
+  .temas .lista a { display: inline-flex; align-items: center; min-height: 44px; }
+  .temas .lista .nota { margin-top: -6px; }
 }
 
-/* só texto: as janelas viram uma linha de links */
-.so-texto .temas .janelas { background: none; color: var(--texto); }
-.so-texto .temas .janelas :focus-visible { outline-color: var(--link); }
-.so-texto .temas .frestas a { color: var(--texto); }
+/* só texto: as janelas viram uma lista de links */
+.so-texto .temas .placa { background: none; color: var(--texto); }
+.so-texto .temas .placa :focus-visible { outline-color: var(--link); }
+.so-texto .temas .frestas a { border-color: var(--fio); }
+.so-texto .temas .tema { border-bottom: 1px solid var(--fio); }
 
-/* sem JavaScript não há gravura nem quem meça a linha: some a moldura vazia e o verso corre inteiro */
+/* sem JavaScript não há gravura: some a moldura vazia */
 @media (scripting: none) {
   .temas .vao { display: none; }
-  .temas .kwic li { display: block; padding: 7px 0; line-height: 1.4; }
-  .temas .kwic :is(.e, .d) { display: inline; white-space: normal; }
-  .temas .ref { display: block; }
-  .temas .ref a { display: inline-block; white-space: normal; }
 }

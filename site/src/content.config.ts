@@ -1,6 +1,6 @@
 // O conteúdo fica fora do site, em ../conteudo. O formato está descrito em BUSCAR.md.
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const semExtensao = ({ entry }: { entry: string }) => entry.replace(/\.md$/, '');
@@ -40,4 +40,26 @@ const textos = defineCollection({
   }),
 });
 
-export const collections = { autores, textos };
+// fichas das entrevistas; o texto fica em ../conteudo/entrevistas, no arquivo indicado em `arquivo`
+const entrevistas = defineCollection({
+  loader: file('../conteudo/entrevistas.json'),
+  schema: z.object({
+    entrevistado: z.string().min(1),
+    entrevistador: z.string(),
+    titulo: z.string(),
+    onde: z.string(),
+    /** "1968-09-21", "1965-01", "1996" ou vazio. */
+    data: z.string().regex(/^(\d{4}(-\d\d){0,2})?$/),
+    /** De onde veio o texto. Só aparece no site nas que estão em domínio público. */
+    link: z.url(),
+    /** Sem arquivo, a entrevista ainda não tem texto e não aparece. */
+    arquivo: z.string().regex(/^[a-z0-9-]+\.md$/).optional(),
+    direitos: z.literal('dominio-publico').optional(),
+  }),
+});
+
+const conversas = defineCollection({
+  loader: glob({ base: '../conteudo/entrevistas', pattern: '*.md', generateId: ({ entry }) => entry }),
+});
+
+export const collections = { autores, textos, entrevistas, conversas };

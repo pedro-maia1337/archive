@@ -1,0 +1,18 @@
+---
+// As quatro categorias, com a atual sublinhada.
+import { rota } from '../../lib/acervo';
+import { categorias, type Categoria } from '../../lib/temas';
+
+interface Props {
+  atual: Categoria;
+  /** Em uma página de tema, a categoria é só a seção atual. */
+  dentro?: boolean;
+}
+const { atual, dentro } = Astro.props;
+---
+
+<nav class="abas" aria-label="Categorias">
+  {(await categorias()).map((c) => (
+    <a href={rota.categoria(c.id)} aria-current={c.id === atual ? (dentro ? 'true' : 'page') : undefined}>{c.nome} <span>{c.total}</span></a>
+  ))}
+</nav>

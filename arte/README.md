@@ -49,3 +49,5 @@ Para dar arte a um texto novo, acrescente a receita dele e gere. Sem receita, a 
 Só entram gravuras em domínio público ou originais, e a cena parte de uma imagem concreta da obra. A origem aparece no fim de cada leitura.
 
 Le Bateau ivre tem arte exclusiva, feita à mão, em `site/public/arte/bateau-ivre/`. As artes dos protótipos continuam em `prototipos/*/comum/arte/`.
+
+As janelas da tela Temas ficam em `temas`, no mesmo arquivo, e se geram com `node arte/gerar.mjs temas`. Um tema novo nos textos precisa de uma receita ali: sem ela, o build para e diz qual falta. Mar, noite, janela, flor, olhos, horas e barco já têm gravura própria.

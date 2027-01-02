@@ -1,0 +1,22 @@
+---
+// Lista pontilhada de textos ou de entrevistas.
+import { linguaDoTitulo } from '../indice/ordem';
+import type { Item } from '../../lib/temas';
+
+interface Props {
+  itens: Item[];
+}
+const { itens } = Astro.props;
+---
+
+<ul class:list={['lista', { larga: itens[0]?.nota }]} role="list">
+  {itens.map((i) => (
+    <li>
+      <a href={i.href} lang={i.idioma && linguaDoTitulo(i.titulo, i.idioma)}>{i.titulo}</a>
+      <span class="fio" aria-hidden="true"></span>
+      {i.nota
+        ? <><span class="quem">{i.ano || 's. d.'}</span><span class="nota">{i.nota}</span></>
+        : <span class="quem">{i.quem}{i.ano && `, ${i.ano}`}</span>}
+    </li>
+  ))}
+</ul>

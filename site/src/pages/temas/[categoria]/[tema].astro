@@ -1,0 +1,50 @@
+---
+import '../../../styles/temas.css';
+import Base from '../../../layouts/Base.astro';
+import Gravura from '../../../components/Gravura.astro';
+import Letras from '../../../components/Letras.astro';
+import Abas from '../../../components/temas/Abas.astro';
+import Lista from '../../../components/temas/Lista.astro';
+import { plural, rota } from '../../../lib/acervo';
+import { janelaDoTema } from '../../../lib/arte';
+import { CATEGORIAS, categorias, ehPalavra } from '../../../lib/temas';
+
+export async function getStaticPaths() {
+  const todas = await categorias();
+  return todas.flatMap((c) => c.temas.map((t) => ({
+    params: { categoria: c.id, tema: t.slug },
+    props: {
+      categoria: c.id, tema: t,
+      // o mesmo tema nas outras categorias
+      outras: todas.filter((o) => o.id !== c.id)
+        .flatMap((o) => o.temas.filter((x) => x.slug === t.slug).map((x) => ({ id: o.id, n: x.itens.length }))),
+    },
+  })));
+}
+const { categoria, tema, outras } = Astro.props;
+const { nome, um, varios } = CATEGORIAS[categoria];
+const g = janelaDoTema(tema.slug), conta = plural(tema.itens.length, um, varios);
+---
+
+<Base titulo={`${tema.nome} · ${nome}`} tela="temas" descricao={`${tema.nome}: ${conta} no acervo.`}>
+  <main class="temas" id="conteudo">
+    <section class="placa tema">
+      <Abas atual={categoria} dentro />
+      <div class="rosto">
+        <span class="vao arte"><Gravura nome={g.nome} alt={g.alt} luz estrelas={tema.slug === 'noite' || undefined} onda={tema.slug === 'mar' ? 0.25 : undefined} /></span>
+        <div>
+          <h1 class="gotica"><Letras texto={tema.nome} /></h1>
+          <p>{conta}{ehPalavra(tema.slug) && ', em que a palavra aparece na língua original'}.</p>
+          {outras.length > 0 && (
+            <p>Também em {outras.map((o, i) => <>{i > 0 && ' e '}<a href={rota.tema(o.id, tema.slug)}>{CATEGORIAS[o.id].nome.toLowerCase()}</a> ({o.n})</>)}.</p>
+          )}
+        </div>
+      </div>
+    </section>
+    <div class="renda arte"></div>
+    <Lista itens={tema.itens} />
+  </main>
+  <footer class="colofao">
+    <p><b>Arte.</b> {g.link ? <a href={g.link} rel="noopener">{g.origem}</a> : g.origem}. Domínio público.</p>
+  </footer>
+</Base>

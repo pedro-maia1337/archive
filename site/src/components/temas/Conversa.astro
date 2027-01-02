@@ -1,0 +1,19 @@
+---
+// O corpo de uma entrevista. Perguntas e nomes vêm em negrito no próprio texto.
+import type { Bloco } from '../../lib/entrevista';
+
+interface Props {
+  blocos: Bloco[];
+  lang?: string;
+}
+const { blocos, lang } = Astro.props;
+const TAG = { p: 'p', h2: 'h2', citacao: 'blockquote', item: 'p' } as const;
+---
+
+<div class="conversa" lang={lang}>
+  {blocos.map((b) => {
+    if (b.tipo === 'divisoria') return <hr />;
+    const Tag = TAG[b.tipo];
+    return <Tag>{b.pedacos.map((p) => (p.quebra ? <br /> : p.tipo === 'b' ? <b>{p.t}</b> : p.tipo === 'i' ? <i>{p.t}</i> : p.t))}</Tag>;
+  })}
+</div>

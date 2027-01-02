@@ -1,6 +1,6 @@
 /**
  * Gera as artes do leitor a partir de arte/receitas.json.
- * Uso, na raiz do projeto: node arte/gerar.mjs [id do texto ...]
+ * Uso, na raiz do projeto: node arte/gerar.mjs [id do texto ... | temas]
  *
  * Cada texto tem as suas peças, em site/public/arte/textos/<autor>/<texto>/:
  *   topo.png      cena larga da placa, 1100×150 pontos
@@ -8,6 +8,7 @@
  *   segunda.png   gravura ao lado da tradução ou da segunda metade (opcional)
  *   terceira.png  outra, para texto longo com tradução (opcional)
  *   ornamento.png figura pequena dos dois lados do título, 62 pontos de altura, já em pontos
+ * As janelas da tela Temas vêm de `temas`, na receita: site/public/arte/gravuras/t-<tema>.png, 162×215 pontos.
  * Canal vermelho = tom; verde = recorte. 1 ponto = 2px na tela (site/src/lib/mar.ts).
  * Os originais são baixados uma vez para arte/originais/, que não vai para o Git: a receita guarda o endereço.
  */
@@ -19,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const sharp = createRequire(path.join(AQUI, '../site/package.json'))('sharp');
 const ORIGINAIS = path.join(AQUI, 'originais'), SAIDA = path.join(AQUI, '../site/public/arte/textos');
-const { obras, textos: receitas } = JSON.parse(fs.readFileSync(path.join(AQUI, 'receitas.json'), 'utf8'));
+const { obras, temas, textos: receitas } = JSON.parse(fs.readFileSync(path.join(AQUI, 'receitas.json'), 'utf8'));
 const AGENTE = { 'User-Agent': 'acervo-art-fetch/1.0' };
 fs.mkdirSync(ORIGINAIS, { recursive: true });
 
@@ -212,8 +213,23 @@ async function ornamento(r, arquivo) {
 
 const medidas = path.join(AQUI, '../site/src/lib/artes.json');
 const saida = fs.existsSync(medidas) ? JSON.parse(fs.readFileSync(medidas, 'utf8')) : {};
-const pedidos = process.argv.slice(2), ids = Object.keys(receitas).filter((id) => !pedidos.length || pedidos.some((p) => id.includes(p)));
+const pedidos = process.argv.slice(2), ids = Object.keys(receitas).filter((id) => !pedidos.length || pedidos.some((p) => p !== 'temas' && id.includes(p)));
 let falhas = 0;
+
+/** Janelas dos temas: só a gravura recortada, sem máscara. A ficha de cada uma vai para temas.json. */
+if (!pedidos.length || pedidos.includes('temas')) {
+  const fichas = {};
+  for (const [tema, r] of Object.entries(temas)) {
+    try {
+      const W = 162, H = 215, { t } = await tons(r, W, H, 'cover');
+      await gravar(path.join(SAIDA, `../gravuras/t-${tema}.png`), t, new Float32Array(W * H).fill(1), W, H);
+      const [{ obra, link }] = origens({ tema: r });
+      fichas[tema] = { alt: r.alt, origem: `${r.legenda}. ${obra}`, link };
+    } catch (e) { falhas++; console.error('tema', tema, e.message); }
+  }
+  fs.writeFileSync(path.join(AQUI, '../site/src/lib/temas.json'), JSON.stringify(fichas, null, 1) + '\n');
+  console.log(`${Object.keys(fichas).length} de ${Object.keys(temas).length} temas gerados.`);
+}
 await Promise.all(ids.map(async (id) => {
   const r = receitas[id], pasta = path.join(SAIDA, id);
   fs.mkdirSync(pasta, { recursive: true });

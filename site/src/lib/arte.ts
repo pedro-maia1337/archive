@@ -1,5 +1,6 @@
 import type { Tema } from './acervo';
 import medidas from './gravuras.json';
+import temas from './temas.json';
 
 export type Gravura = keyof typeof medidas;
 export interface Medida { w: number; h: number; foco?: number; agua?: number; contorno?: number[] }
@@ -58,3 +59,10 @@ const TEMA_DO_TEXTO: Record<string, Tema> = {
 };
 export const temaDoTexto = (id: string): Tema | undefined => TEMA_DO_TEXTO[id];
 export const gravuraDoTema = (tema: Tema): Gravura => `t-${tema}`;
+
+/** Gravura de um tema, pelo endereço ("solidao"): as sete feitas à mão e as geradas por arte/gerar.mjs. */
+export function janelaDoTema(slug: string): { nome: string; alt: string; origem: string; link?: string } {
+  const nome = `t-${slug}`, ficha = FICHA[nome as Gravura] ?? temas[slug as keyof typeof temas];
+  if (!ficha) throw new Error(`Tema sem gravura: ${slug}. Acrescente em "temas", em arte/receitas.json.`);
+  return { nome, ...ficha };
+}

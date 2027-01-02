@@ -1,7 +1,8 @@
 ---
 // Painel lateral: sobre o texto, versões, progresso, ver também e palavras. Só dados do arquivo ou notas aprovadas.
-import { LINGUA, autorDe, rota, NOME_TEMA, type Texto } from '../../lib/acervo';
+import { LINGUA, autorDe, rota, type Texto } from '../../lib/acervo';
 import { NOTAS, linguaDe, maiuscula, temasDe } from '../../lib/leitor';
+import { categoriaDe, enderecoDoTema } from '../../lib/temas';
 
 interface Props {
   texto: Texto;
@@ -13,11 +14,9 @@ interface Props {
 const { texto, prosa, total, temTraducao, heteronimoDe } = Astro.props;
 const { data } = texto;
 const nota = NOTAS[texto.id];
-const { janelas, outros } = temasDe(texto);
 const verTambem = [
   { nome: data.autor, href: rota.autor(autorDe(texto)) },
-  ...janelas.map((t) => ({ nome: NOME_TEMA[t], href: rota.tema(t) })),
-  ...outros.map((t) => ({ nome: maiuscula(t), href: rota.busca({ tema: t }) })),
+  ...temasDe(texto).map((t) => ({ nome: maiuscula(t), href: rota.tema(categoriaDe(texto), enderecoDoTema(t)) })),
 ];
 ---
 

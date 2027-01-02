@@ -37,6 +37,7 @@ npm run dev
 ## Fora do repositório
 
 - `references/`: imagens de terceiros, usadas só como referência de estilo.
+- Entrevistas protegidas de `conteudo/entrevistas/`. As fichas estão em `conteudo/entrevistas.json`; sem o arquivo de texto, a entrevista não aparece no site.
 - Trechos de autores protegidos, até haver autorização. Aparecem em `conteudo/indice.json`, mas o texto não está aqui.
 
 ## Licenças

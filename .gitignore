@@ -25,3 +25,8 @@ references/
 
 # gravuras baixadas por arte/gerar.mjs
 arte/originais/
+
+# entrevistas protegidas: só as em domínio público vão para o repositório
+/conteudo/entrevistas/*
+!/conteudo/entrevistas/*-joao-do-rio.md
+!/conteudo/entrevistas/*-jules-huret.md
