@@ -2,7 +2,7 @@ texto: le-bateau-ivre
 edicao: "Rimbaud, Œuvres, Mercure de France, Paris, 1958, p. 110-114"
 motivos: [barco, redemoinho, afogado, polvo, hipocampo]
 # Gravador: Hildibrand. Desenhos de Alphonse de Neuville e Édouard Riou.
-origem_da_arte: "Jules Verne, Vingt mille lieues sous les mers, J. Hetzel, Paris, 1871. Domínio público."
+origem_da_arte: "Jules Verne, Vingt mille lieues sous les mers, J. Hetzel, Paris, 1871."
 digitalizacao: "https://archive.org/details/vingtmillelieue00vern"
 pranchas:            # número da página no visualizador do Internet Archive (n...)
   papel do modo livro (pagina-e, pagina-d, folhas-e, folhas-d; anotação a lápis removida, contorno gasto e folhas soltas compostos por código): n3, n4

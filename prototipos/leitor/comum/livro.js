@@ -16,7 +16,7 @@
     ...POEMA.slice(0,13).map((_,i)=>({nova:!i,e:estrofe(i)})),
     prancha('afogado','Corpos à deriva sob nuvens e gaivotas, com renda sobre o céu'),
     ...POEMA.slice(13).map((_,i)=>({nova:!i,e:estrofe(i+13)})),
-    prancha('navio','Navio que afunda, metade já sob a água, com renda no fundo do mar','Texto: <i>Œuvres</i>, Mercure de France, Paris, 1958. Gravuras de Hildibrand, Hetzel, Paris, 1871. Poema e gravuras em domínio público.')
+    prancha('navio','Navio que afunda, metade já sob a água, com renda no fundo do mar','Texto: <i>Œuvres</i>, Mercure de France, Paris, 1958. Gravuras de Hildibrand, Hetzel, Paris, 1871.')
   ];
   // imagens decodificadas antes, para a folha não engasgar ao virar
   const prontas=['pr-barco.webp','pr-afogado.webp','pr-navio.webp','pr-proa.webp','polvo-sepia.webp','pagina-e.webp','pagina-d.webp','mini-1.png','mini-2.png','mini-3.png'].map(n=>{const i=new Image;i.src='comum/arte/'+n;i.decode().catch(()=>{});return i});

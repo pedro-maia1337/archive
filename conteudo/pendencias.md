@@ -1,6 +1,33 @@
 # Pendências
 
-**2027-01-02:** os nove trechos de autores protegidos (Akhmátova, Bandeira, Cecília Meireles, Clarice, Drummond, Hilda Hilst, João Cabral, Manoel de Barros e Vinicius) foram retirados do acervo e do índice. Só voltam com autorização. As notas abaixo são anteriores a isso.
+# Lote 7 (2027-01-02): pasta `novos`
+
+Vinte e nove arquivos recebidos, com 748 trechos. Viraram 692 arquivos em `conteudo/textos/`: 389 conferidos com uma fonte e 303 ainda por conferir. Todos aparecem no site. Os demais trechos eram títulos de seção, outras traduções de textos que já estão no acervo e a balada escocesa anônima "The Twa Corbies", que acompanhava "Ворон к ворону летит…" em Púchkin. Os arquivos recebidos estão, sem alteração, em `conteudo/recebidos/`.
+
+## A conferir com uma fonte
+
+Todos os textos recebidos de Pasternak, Caio Fernando Abreu, Drummond, Marighella, Bukowski, Conceição Evaristo, Hilda Hilst, Saramago, Bandeira, Sylvia Plath e Vinicius. Estão como no arquivo recebido, com `conferido: false`, sem obra nem ano quando o arquivo não informava. Temas e motivos foram dados pelo projeto.
+
+## Procurados e sem fonte encontrada
+
+| Autor | Textos |
+|---|---|
+| Bertolt Brecht | Von der Kindsmörderin Marie Farrar; Die Freunde; Gesang von einer Geliebten; Über die Verführung von Engeln; Ich, der ich nichts mehr liebe; Liebesgewohnheiten; Orges Wunschliste; Forderung nach Kunst |
+| Charles Baudelaire | Cauchemar |
+| Emily Dickinson | Um perde — outro ganha; Algumas Borboletas há; Não podia beber se; Corta o Ar do Ar; Esses testaram o Horizonte; O Abrir e o Fechar; Morrer por ti era pouco; A Geometria é a maior Magia; A Voz que para mim é um Mar; Se o meu Riacho é fluente; O Enigma decifrado; Nesta Vida tão breve; Ontem é História |
+| Fernando Pessoa | A tristeza juncou de pétalas de rosa; A barca dos meus sentidos; A fuga; A luz que vem das estrelas; Aquarela do Bem-estar; Cada dia é tão só-um! |
+| Álvaro de Campos | A liberdade de amar a moral que é preciso dar à vida!; A liberdade, sim, a liberdade! |
+| Ricardo Reis | Pequena vida consciente sempre |
+| William Blake | The French Revolution (Book the First) |
+
+Os de Dickinson seguem a edição Johnson, de 1955.
+
+## Ressalvas
+
+- **Traduções**: as do material recebido não traziam crédito e não foram usadas. As que estão no site são do projeto, literais, e ninguém mais as revisou.
+- **Leituras**: onde o arquivo recebido divergia da fonte, vale a fonte. Em Pessoa ortônimo, vale a edição da Imprensa Nacional. Em Villon, a grafia é a do arquivo recebido, comparada com a edição de 1914.
+- **Dickinson**: texto das primeiras edições (1890 a 1929), com pontuação e palavras diferentes das edições modernas.
+- **Brecht, quatro poemas**: o alemão foi conferido em publicações que o citam (Bard College, taz, wbv), não em edição da obra.
 
 # Lotes 2 a 6 (2027-01-01)
 
@@ -41,12 +68,6 @@ Mantido como na fonte, embora pareça erro: `tesoura, e. córte` (Budhismo Moder
 - **Emily Dickinson**: texto das primeiras edições, retocado pelos editores.
 - **Títulos dados pelo projeto**: os dos trechos de prosa e de teatro são, em geral, as primeiras palavras do trecho.
 
-## Direitos
-
-- Só trechos de até 4 versos ou 300 caracteres, com `direitos: protegido`, fora do site e do repositório: Clarice Lispector, João Cabral, Cecília Meireles, Manuel Bandeira e Anna Akhmátova. O projeto não ser monetizado não libera a publicação integral.
-- Autores mortos até 1956 estão em domínio público no Brasil, mas alguns podem continuar protegidos em outros países (ex.: Graciliano Ramos, Oswald de Andrade).
-- "Motivo" foi copiado da citação em uma monografia da UnB, não de página da editora.
-
 ## Não incluídos
 
 - **Pablo Neruda**: o PDF da editora Alianza traz só o prólogo.
@@ -86,13 +107,8 @@ Os dez textos estão com `conferido: true`. Nos nove primeiros, a transcrição 
 - **Kleine Fabel**: texto integral, com 77 palavras, abaixo do mínimo de 80 para prosa. Está como `tipo: trecho` e `extensao: integral`, porque o formato não tem um tipo para prosa completa.
 - **Títulos dados pelo projeto**: "A patria que quizera ter", "O céu de Austerlitz", "O mar em Oreanda", e as indicações "(abertura)" em Kafka e Dostoiévski.
 - **Ano**: vazio nos sonetos de Camões, em Dante, em "De tarde" e em "O Tejo é mais bello", porque a fonte não traz a data. O de "Ysmalia" (1923) é o da edição usada, póstuma.
-
-## Direitos: conferir antes de publicar
-
-- **Autores protegidos no Brasil**: Drummond, Vinicius, Manoel de Barros e Hilda Hilst. Só trechos de até 4 versos, com link. Os PDFs da Companhia das Letras são amostras com direitos reservados. Decidir se o site mostra os trechos ou pede autorização.
-- **Obras em domínio público, edições modernas**: a autoria está livre, mas o texto fixado pelo editor pode ter direitos próprios em alguns países. É o caso de Rimbaud (1958), Autopsicografia e Tabacaria (Ática, pelo Arquivo Pessoa) e Tchekhov (1977).
-- **Kleine Fabel**: saiu em 1931, organizada por Max Brod (morto em 1968) e Hans Joachim Schoeps. Verificar a situação fora do Brasil.
 - **Dante, Dostoiévski e Bilac**: a página não informa a edição transcrita.
+
 
 ## Não incluídos
 

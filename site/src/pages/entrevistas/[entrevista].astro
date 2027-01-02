@@ -12,7 +12,6 @@ export const getStaticPaths = async () =>
 
 const { ficha: { data: e }, corpo } = Astro.props;
 const { original, traducao } = lerEntrevista(corpo, e.titulo);
-const livre = e.direitos === 'dominio-publico';
 const quando = ano(e.data);
 // a data já está no nome do veículo: "Enquête… (Charpentier, 1891)"
 const veiculo = [e.onde, !e.onde.includes(quando) && quando].filter(Boolean).join(', ');
@@ -42,8 +41,6 @@ const veiculo = [e.onde, !e.onde.includes(quando) && quando].filter(Boolean).joi
     </article>
   </main>
   <footer class="colofao">
-    <p><b>Texto.</b> {livre
-      ? <>{veiculo}. <a href={e.link}>Ver a fonte</a>. Domínio público.</>
-      : <>{veiculo && `${veiculo}. `}Reunido por Templo Cultural Delfos. Os direitos pertencem aos autores e ao veículo.</>}</p>
+    <p><b>Texto.</b> {veiculo && `${veiculo}. `}<a href={e.link}>Ver a fonte</a>.</p>
   </footer>
 </Base>

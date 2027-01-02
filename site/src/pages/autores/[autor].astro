@@ -50,7 +50,6 @@ const largura = Math.max(...degraus.map((d, i) => [...d].reduce((s, c) => s + la
 const abreHeteronimo = `Heterônimo de ${heteronimo_de}`;
 const deNaBio = bio[0]?.startsWith(abreHeteronimo);
 
-const livre = textos.every((t) => !t.data.direitos);
 const fonteBio = (() => {
   if (!link) return '';
   const { hostname } = new URL(link);
@@ -106,7 +105,7 @@ const fonteBio = (() => {
   <footer class="colofao autor-colofao">
     {retrato && (
       <div>
-        <p><b>Retrato.</b> {retrato.link ? <a href={retrato.link}>{retrato.origem}</a> : <Fragment set:html={retrato.origem.replace('Le Livre des masques', '<i lang="fr">$&</i>')} />}. Domínio público.</p>
+        <p><b>Retrato.</b> {retrato.link ? <a href={retrato.link}>{retrato.origem}</a> : <Fragment set:html={retrato.origem.replace('Le Livre des masques', '<i lang="fr">$&</i>')} />}.</p>
         {link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
       </div>
     )}
@@ -117,7 +116,6 @@ const fonteBio = (() => {
           {t.link ? <a href={t.link}>{t.fonte}</a> : t.fonte}.
         </p>
       ))}
-      {livre && <p>{textos.length === 1 ? 'Texto' : 'Textos'} em domínio público.</p>}
     </div>
     {!retrato && link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
   </footer>

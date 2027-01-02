@@ -1,0 +1,35 @@
+---
+titulo: "Sossega, coração! Não desesperes!"
+autor: "Fernando Pessoa"
+obra: ""
+ano: 1933
+idioma: "pt"
+tipo: poema
+extensao: integral
+temas: ["espera", "sonho", "desilusão"]
+motivos: ["coração", "dia futuro"]
+tom: "apaziguador"
+fonte: "Vinte Anos de Poesia Ortónima, III, Lisboa: Imprensa Nacional (Pessoana)"
+link: "https://imprensanacional.pt/wp-content/uploads/2022/03/Poemas_Ortonima_III.pdf"
+tradutor: ""
+conferido: true
+---
+
+## Original
+
+Sossega, coração! Não desesperes!
+Talvez um dia, para além dos dias,
+Encontres o que queres porque o queres.
+Então, livre de falsas nostalgias,
+Atingirás a perfeição de seres.
+Mas pobre sonho o que só quer não tê-lo!
+Pobre esperança a de existir somente!
+Como quem passa a mão pelo cabelo
+E em si mesmo se sente diferente,
+Como faz mal ao sonho o concebê-lo!
+
+Sossega, coração, contudo! Dorme!
+O sossego não quer razão nem causa.
+Quer só a noite plácida e enorme,
+A grande, universal, solene pausa
+Antes que tudo em tudo se transforme.

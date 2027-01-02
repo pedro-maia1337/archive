@@ -63,13 +63,29 @@
   "legenda": "Retrato imaginado: escultura de António Alberto Nunes, 1891, Museu de Évora",
   "link": "https://commons.wikimedia.org/wiki/File:'Bernardim_Ribeiro'%2C_marble_sculpture_by_Ant%C3%B3nio_Alberto_Nunes%2C_1891%2C_Museu_de_%C3%89vora%2C_Portugal.JPG"
  },
+ "bertolt-brecht": {
+  "legenda": "Desenho de Emil Stumpp, 1925",
+  "link": "https://commons.wikimedia.org/wiki/File:Emil_Stumpp_Bertolt_Brecht_1925.jpg"
+ },
  "bocage": {
   "legenda": "Gravura de Joaquim Pedro de Sousa, século XIX",
   "link": "https://commons.wikimedia.org/wiki/File:Manuel_Maria_Barbosa_du_Bocage.jpg"
  },
+ "boris-pasternak": {
+  "legenda": "Fotografia de 1930",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%9F%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D0%BA_(1930).jpg"
+ },
  "camilo-pessanha": {
   "legenda": "Fotografia de autor desconhecido",
   "link": "https://commons.wikimedia.org/wiki/File:Camilo_Pessanha.jpg"
+ },
+ "carlos-drummond-de-andrade": {
+  "legenda": "Fotografia do Arquivo Nacional, 1970",
+  "link": "https://commons.wikimedia.org/wiki/File:Carlos_Drummond_de_Andrade%2C_1970_(cropped).jpg"
+ },
+ "carlos-marighella": {
+  "legenda": "Fotografia do Arquivo Público do Estado do Rio de Janeiro, 1946–1947",
+  "link": "https://commons.wikimedia.org/wiki/File:Marighella_foto3_deputado_46-47_apeerj_(cropped).jpg"
  },
  "casimiro-de-abreu": {
   "legenda": "Gravura da Galeria Garnier, década de 1890",
@@ -91,6 +107,10 @@
   "legenda": "Fotografia de Étienne Carjat, c. 1862",
   "link": "https://commons.wikimedia.org/wiki/File:Baudelaire_crop.jpg"
  },
+ "charles-bukowski": {
+  "legenda": "Fotografia de c. 1973",
+  "link": "https://commons.wikimedia.org/wiki/File:Charles_Bukowski_c._1973_(cropped).jpg"
+ },
  "christina-rossetti": {
   "legenda": "Desenho de Dante Gabriel Rossetti, 1877",
   "link": "https://commons.wikimedia.org/wiki/File:Christina_Rossetti_4.jpg"
@@ -98,6 +118,10 @@
  "claudio-manuel-da-costa": {
   "legenda": "Retrato de autor desconhecido",
   "link": "https://commons.wikimedia.org/wiki/File:Claudio_manuel_da_costa.png"
+ },
+ "conceicao-evaristo": {
+  "legenda": "Fotografia de setembro de 2024, CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Concei%C3%A7%C3%A3o_Evaristo%2C_September_2024.jpg"
  },
  "cruz-e-sousa": {
   "legenda": "Desenho de Maurício Jobim, c. 1898",
@@ -263,6 +287,10 @@
   "legenda": "Pintura de Joseph Oriel Eaton, 1870",
   "link": "https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg"
  },
+ "hilda-hilst": {
+  "legenda": "Fotografia de Chico Albuquerque",
+  "link": "https://commons.wikimedia.org/wiki/File:Hilda_Hilst_by_Chico_Albuquerque.jpg"
+ },
  "ivan-turgueniev": {
   "legenda": "Pintura de Iliá Répin, 1874",
   "link": "https://commons.wikimedia.org/wiki/File:Turgenev_by_Repin.jpg"
@@ -303,6 +331,10 @@
   "legenda": "Fotografia de Valleto y Cía., México, 1875",
   "link": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mart%C3%AD_retrato_hecho_en_M%C3%A9xico_1875.jpg"
  },
+ "jose-saramago": {
+  "legenda": "Fotografia em Siena, 1999, CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1999-Saramago_a_Siena.jpg"
+ },
  "joseph-conrad": {
   "legenda": "Fotografia de George Charles Beresford, 1904",
   "link": "https://commons.wikimedia.org/wiki/File:Joseph_Conrad-remastered_to_black_and_white.png"
@@ -342,6 +374,10 @@
  "machado-de-assis": {
   "legenda": "Fotografia de autor desconhecido, c. 1896",
   "link": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_aos_57_anos.jpg"
+ },
+ "manuel-bandeira": {
+  "legenda": "Fotografia do Arquivo Nacional",
+  "link": "https://commons.wikimedia.org/wiki/File:Carlos_Drummond_de_Andrade_e_Manuel_Bandeira_(cropped).tif"
  },
  "marcel-proust": {
   "legenda": "Fotografia de Otto Wegener, 1895",
@@ -455,6 +491,10 @@
   "legenda": "Fotografia de Paul Nadar, c. 1890",
   "link": "https://commons.wikimedia.org/wiki/File:Mallarm%C3%A9_Nadar.jpg"
  },
+ "sylvia-plath": {
+  "legenda": "Fotografia do Boston Globe, 1953",
+  "link": "https://commons.wikimedia.org/wiki/File:Sylvia_Plath_-_The_Boston_Globe_(1953)_(cropped).png"
+ },
  "tomas-antonio-gonzaga": {
   "legenda": "Retrato imaginado: gravura de autor desconhecido, século XIX",
   "link": "https://commons.wikimedia.org/wiki/File:Thomaz_Antonio_Gonzaga.jpg"
@@ -470,6 +510,10 @@
  "victor-hugo": {
   "legenda": "Fotografia de Étienne Carjat, 1876",
   "link": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg"
+ },
+ "vinicius-de-moraes": {
+  "legenda": "Fotografia da década de 1970",
+  "link": "https://commons.wikimedia.org/wiki/File:Vinicius_de_Moraes_(cropped).jpg"
  },
  "virginia-woolf": {
   "legenda": "Fotografia de George Charles Beresford, 1902",

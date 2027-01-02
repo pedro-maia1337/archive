@@ -46,7 +46,7 @@ node arte/gerar.mjs albatros   # só os que têm "albatros" no id
 
 Para dar arte a um texto novo, acrescente a receita dele e gere. Sem receita, a página usa a gravura do tema.
 
-Só entram gravuras em domínio público ou originais, e a cena parte de uma imagem concreta da obra. A origem aparece no fim de cada leitura.
+Só entram gravuras antigas ou originais, e a cena parte de uma imagem concreta da obra. A origem aparece no fim de cada leitura.
 
 Le Bateau ivre tem arte exclusiva, feita à mão, em `site/public/arte/bateau-ivre/`. As artes dos protótipos continuam em `prototipos/*/comum/arte/`.
 

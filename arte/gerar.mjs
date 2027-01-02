@@ -10,6 +10,7 @@
  *   ornamento.png figura pequena dos dois lados do título, 62 pontos de altura, já em pontos
  * As janelas da tela Temas vêm de `temas`, na receita: site/public/arte/gravuras/t-<tema>.png, 162×215 pontos.
  * Os retratos da tela do autor vêm de `retratos`: site/public/arte/retratos/<autor>.png, 300×344 pontos.
+ * Uma peça pode ser só o endereço de outra, "autor/texto#lateral": o arquivo é o mesmo e não se repete no site.
  * Canal vermelho = tom; verde = recorte. 1 ponto = 2px na tela (site/src/lib/mar.ts).
  * Os originais são baixados uma vez para arte/originais/, que não vai para o Git: a receita guarda o endereço.
  */
@@ -52,7 +53,8 @@ function original(fonte) {
     for (let i = 0; i < 8; i++) {
       // o Commons recusa tamanho maior que o do arquivo: tenta os menores, que ele já tem prontos
       const r = await fetch(endereco(fonte, [1600, 1280, 960, 500][i % 4]), { headers: AGENTE, signal: AbortSignal.timeout(45000) }).catch(() => null);
-      if (r?.ok) { fs.writeFileSync(arquivo, Buffer.from(await r.arrayBuffer())); return arquivo; }
+      const corpo = r?.ok && (await r.arrayBuffer().catch(() => null)); // a folha grande pode passar do tempo no meio
+      if (corpo) { fs.writeFileSync(arquivo, Buffer.from(corpo)); return arquivo; }
       await new Promise((ok) => setTimeout(ok, 1000 * (+(r?.headers.get('retry-after') ?? 0) || 3 * (i + 1))));
     }
     throw new Error(`Não baixou: ${fonte}`);
@@ -60,6 +62,14 @@ function original(fonte) {
   return baixando.get(fonte);
 }
 
+/** Receita com os endereços trocados pela peça de verdade; `de` guarda de quem ela é. */
+const peca = (v) => {
+  if (typeof v !== 'string') return v;
+  const [id, nome] = v.split('#'), outra = receitas[id]?.[nome];
+  if (!outra) throw new Error(`peça desconhecida: ${v}`);
+  return typeof outra === 'string' ? peca(outra) : { ...outra, de: `${id}/${nome}` };
+};
+const resolvida = (r) => Object.fromEntries(Object.entries(r).map(([nome, v]) => [nome, peca(v)]));
 const limitar = (v) => Math.min(1, Math.max(0, v));
 const suave = (v) => { const x = limitar(v); return x * x * (3 - 2 * x); };
 
@@ -160,12 +170,13 @@ async function topo(r, arquivo) {
 async function lateral(r, arquivo) {
   const W = r.largura ?? 300, H = r.altura ?? 435, a = await tons(r, W, H, r.isola ? 'contain' : 'cover');
   let m = r.isola ? semPapel(a, r.isola) : new Float32Array(W * H).fill(1);
+  if (r.limpa) semCiscos(m, W, H); // tira a legenda e as letras impressas em volta da gravura
   if (r.contorno) { const p = await poligono(r.contorno, W, H); m = m.map((v, i) => v * p[i]); }
   else if (!r.isola) m = m.map((v, i) => {
     const x = i % W, y = (i / W) | 0, rugas = 7 * Math.sin(y / 17) + 5 * Math.sin(y / 41 + 1) + 4 * Math.sin(y / 7);
     return v * suave((W - 4 - x + rugas - 10) / 34) * suave((H - 2 - y + 5 * Math.sin(x / 23)) / 26) * (r.topoSolto ? suave((y + 5 * Math.sin(x / 19)) / 30) : 1) * (r.livre ? suave((x + rugas) / 34) : 1);
   });
-  await gravar(arquivo, a.t, m, W, H);
+  if (arquivo) await gravar(arquivo, a.t, m, W, H);
   const faixas = 29, alcance = [];
   for (let f = 0; f < faixas; f++) {
     let fim = 0;
@@ -262,19 +273,26 @@ if (!pedidos.length || soRetratos) {
   fs.writeFileSync(ficha, JSON.stringify(fichas, null, 1) + '\n');
   console.log(`${Object.keys(fichas).length} de ${Object.keys(retratos).length} retratos prontos.`);
 }
-await Promise.all(ids.map(async (id) => {
-  const r = receitas[id], pasta = path.join(SAIDA, id);
+/** Um texto: as peças, as medidas e as origens. */
+async function umTexto(id) {
+  const pasta = path.join(SAIDA, id);
   fs.mkdirSync(pasta, { recursive: true });
   try {
-    const viva = ({ movimento, brilho }) => ({ movimento, brilho });
+    const r = resolvida(receitas[id]);
+    const viva = ({ movimento, brilho, de }) => ({ movimento, brilho, de });
     const um = { topo: { alt: r.topo.alt, agua: r.topo.agua, ...viva(r.topo) }, origens: origens(r) };
-    await topo(r.topo, path.join(pasta, 'topo.png'));
-    um.lateral = { alt: r.lateral.alt, ...viva(r.lateral), ...(await lateral(r.lateral, path.join(pasta, 'lateral.png'))) };
-    for (const p of ['segunda', 'terceira']) if (r[p]) um[p] = { alt: r[p].alt, ...viva(r[p]), ...(await lateral({ livre: true, ...r[p] }, path.join(pasta, `${p}.png`))) };
+    if (!r.topo.de) await topo(r.topo, path.join(pasta, 'topo.png'));
+    // da peça emprestada só saem as medidas; o arquivo já é do outro texto
+    um.lateral = { alt: r.lateral.alt, ...viva(r.lateral), ...(await lateral({ livre: r.lateral.de && !/lateral$/.test(r.lateral.de), ...r.lateral }, r.lateral.de ? null : path.join(pasta, 'lateral.png'))) };
+    for (const p of ['segunda', 'terceira']) if (r[p]) um[p] = { alt: r[p].alt, ...viva(r[p]), ...(await lateral({ livre: true, ...r[p] }, r[p].de ? null : path.join(pasta, `${p}.png`))) };
     if (r.ornamento) um.ornamento = await ornamento(r.ornamento, path.join(pasta, 'ornamento.png'));
     saida[id] = um;
   } catch (e) { falhas++; console.error(id, e.message); }
-}));
+}
+// poucos por vez: o Internet Archive recusa muitos pedidos juntos
+const fila = [...ids];
+await Promise.all(Array.from({ length: 10 }, async () => { while (fila.length) await umTexto(fila.shift()); }));
+for (const id of ids) for (const p of Object.values(saida[id] ?? {})) if (p?.de && !fs.existsSync(path.join(SAIDA, `${p.de}.png`))) { falhas++; console.error(id, `falta a peça ${p.de}`); }
 fs.writeFileSync(medidas, JSON.stringify(Object.fromEntries(Object.entries(saida).filter(([id]) => receitas[id]).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
 console.log(`${ids.length - falhas} de ${ids.length} textos gerados.`);
 if (falhas) process.exitCode = 1;

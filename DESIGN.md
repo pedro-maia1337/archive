@@ -22,7 +22,7 @@ Os protótipos abrem direto no navegador, sem instalar nada.
 2. O texto literário usa sempre Old Standard TT. Nunca fonte gótica ou pixelada.
 3. Os versos mantêm quebras, recuos e grafia da fonte. Verso que não cabe na linha continua recuado em 1,6em.
 4. A arte parte de uma imagem concreta da obra, não de um clima genérico.
-5. Só entra gravura em domínio público ou arte original, com a origem registrada em uma ficha.
+5. Só entra gravura antiga ou arte original, com a origem registrada em uma ficha.
 6. O contraste do texto é de pelo menos 4,5:1.
 7. Todo leitor tem modo **Só texto** e modo **Noite**.
 8. As animações são lentas e param com `prefers-reduced-motion`.
@@ -87,7 +87,7 @@ Nos títulos góticos, cada letra fica um pouco fora da linha e flutua devagar (
 
 ## Gravuras em pontos
 
-1. Escolher uma gravura em domínio público com a imagem da obra.
+1. Escolher uma gravura antiga com a imagem da obra.
 2. Recortar e gravar em tons de cinza: canal vermelho para o tom, verde para o recorte.
 3. Desenhar no navegador com trama Bayer 8×8; **cada ponto mede 2px**. Não ampliar a imagem pronta, para os pontos ficarem nítidos.
 4. De dia, desenhar só a tinta, e o papel aparece. De noite e nas placas, desenhar só a luz.
@@ -103,7 +103,7 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 - **Autores:** lista pontilhada que desce pelo contorno de uma planta. Só entram autores com texto publicado. O protótipo mostra a versão anterior, com a lista "em preparo".
 - **Autor:** retrato em alto contraste, biografia curta, régua da vida e índice dos textos.
 - **Temas:** quatro categorias (**poemas, fragmentos, prosa, entrevistas**). As três primeiras têm as janelas dos seus temas, dos que têm mais textos aos que têm menos. Cada janela abre a página do tema: gravura, título e lista de textos, sem citações. Janela, flor, olhos, horas e barco são palavras, não etiquetas: reúnem os textos em que a palavra aparece no original. As entrevistas não têm temas: são uma lista só, em ordem alfabética, com a ficha de cada uma. Cada entrevista abre em página própria, com o texto na íntegra, sem sair do site; só aparecem as que têm texto. O protótipo mostra a versão anterior, de sete janelas.
-- **Retratos:** cada autor com imagem em domínio público tem o rosto em pontos, 300×344, feito por `node arte/gerar.mjs retratos [autor]` com a receita em `arte/receitas.json` (`rosto` = centro, alto da cabeça e altura até o queixo). Rimbaud usa a gravura de Vallotton. Retrato imaginado ou de identificação incerta é declarado no crédito. Sem retrato: os heterônimos, Martim Codax e Maria Firmina dos Reis.
+- **Retratos:** cada autor com imagem disponível tem o rosto em pontos, 300×344, feito por `node arte/gerar.mjs retratos [autor]` com a receita em `arte/receitas.json` (`rosto` = centro, alto da cabeça e altura até o queixo). Rimbaud usa a gravura de Vallotton. Retrato imaginado ou de identificação incerta é declarado no crédito. Sem retrato: os heterônimos, Martim Codax e Maria Firmina dos Reis.
 - **Índice:** textos e entrevistas (estas com o tema "entrevista"); busca sem exigir acentos, filtros por autor e tema, e ordem por título, autor, tema ou ano.
 
 ## Modo livro

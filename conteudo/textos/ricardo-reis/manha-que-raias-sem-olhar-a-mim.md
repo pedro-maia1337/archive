@@ -1,0 +1,31 @@
+---
+titulo: "Manhã que raias sem olhar a mim"
+autor: "Ricardo Reis"
+obra: "Odes de Ricardo Reis"
+ano: 1918
+idioma: "pt"
+tipo: poema
+extensao: integral
+temas: ["natureza", "identidade"]
+motivos: ["manhã", "sol"]
+tom: "estoico"
+fonte: "Arquivo Pessoa, Obra Édita"
+link: "http://arquivopessoa.net/textos/2137"
+tradutor: ""
+conferido: true
+---
+
+## Original
+
+Manhã que raias sem olhar a mim,
+Sol que luzes sem querer saber de eu ver-te,
+        É para mim que sois
+        Reais e verdadeiros;
+Porque é na oposição ao que eu desejo
+Que sinto real a natureza e a vida.
+        No que me nega sinto
+        Que existe e eu sou pequeno.
+E nesta consciência torno a grande
+Como a onda, que as tormentas atiraram
+        Ao alto ar, regressa
+Pesada a um mar mais fundo.

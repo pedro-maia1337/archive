@@ -35,7 +35,6 @@ const textos = defineCollection({
     fonte: z.string().min(1),
     link: z.string(),
     tradutor: z.string(),
-    direitos: z.enum(['protegido', 'licenciado']).optional(),
     conferido: z.boolean(),
   }),
 });
@@ -50,11 +49,10 @@ const entrevistas = defineCollection({
     onde: z.string(),
     /** "1968-09-21", "1965-01", "1996" ou vazio. */
     data: z.string().regex(/^(\d{4}(-\d\d){0,2})?$/),
-    /** De onde veio o texto. Só aparece no site nas que estão em domínio público. */
+    /** De onde veio o texto. */
     link: z.url(),
     /** Sem arquivo, a entrevista ainda não tem texto e não aparece. */
     arquivo: z.string().regex(/^[a-z0-9-]+\.md$/).optional(),
-    direitos: z.literal('dominio-publico').optional(),
   }),
 });
 

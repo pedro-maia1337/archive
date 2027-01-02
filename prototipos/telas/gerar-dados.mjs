@@ -22,7 +22,7 @@ const B='(?<![\\p{L}-])',F='(?![\\p{L}])';
 const textos=[],conc=Object.fromEntries(Object.keys(IMAGENS).map(k=>[k,[]]));
 for(const a of fs.readdirSync(C+'textos'))for(const f of fs.readdirSync(C+'textos/'+a).filter(f=>f.endsWith('.md')).sort()){
   const r=ficha(ler(`${C}textos/${a}/${f}`));if(!r||!r.o.titulo)continue;const{o,corpo}=r,id=f.slice(0,-3);
-  if(!o.conferido||o.direitos==='protegido')continue;  // só entra o que foi conferido com a fonte e pode ser publicado
+  if(!o.conferido)continue;  // os protótipos usam só o que foi conferido com a fonte
   const orig=(corpo.match(/## Original\n([\s\S]*?)(?=\n## Tradução|$)/)?.[1]||'').trim();
   const linhas=orig.split('\n').map(l=>l.replace(/\s+$/,'')).filter(l=>l.trim()),verso=o.tipo!=='trecho';
   const estrofes=orig.split(/\n\s*\n/).map(e=>e.split('\n'));

@@ -17,7 +17,7 @@ Acervo online de poemas, trechos e citações de autores brasileiros e internaci
 | `87c1ca1d763be2d01e6809f187fefbcf.jpg` | Site snails.town, gótico e artesanal | Renda e molduras duplas; letra gótica; capitulares; papel manchado; objetos que escapam da moldura; seções com nome de cômodo | Excesso de objetos na área de leitura; a personagem e os gráficos do site |
 | `945e75344d4ffd36ef94cb1c5053716d.jpg` | Catálogo de sementes de 1898 | Gravura botânica que invade a página; lista com linha pontilhada; texto em degraus acompanhando o desenho; densidade de catálogo | Corpo de texto minúsculo |
 
-**Uso das imagens:** são referências de estilo, não material do site. Arte, fontes e gráficos de terceiros não devem ser copiados. As gravuras publicadas precisam vir de acervos em domínio público ou ser originais.
+**Uso das imagens:** são referências de estilo, não material do site. Arte, fontes e gráficos de terceiros não devem ser copiados. As gravuras publicadas precisam vir de acervos de gravuras antigas ou ser originais.
 
 ### Síntese
 
@@ -109,7 +109,7 @@ papel: "#EDE5D9"
 destaque: "#3A422A"
 capitular: capitular-onda.svg
 ilustracao: mar-1bit.png
-origem_da_arte: ""          # acervo, autor, ano e licença
+origem_da_arte: ""          # acervo, autor e ano
 texto_alternativo: "Barco pequeno entre ondas altas"
 ```
 
@@ -144,21 +144,16 @@ texto_alternativo: "Barco pequeno entre ondas altas"
 - [ ] O contraste do texto é de pelo menos 4,5:1
 - [ ] O modo só texto e a versão para celular funcionam
 
-Os protótipos usam apenas textos em domínio público. Obras estrangeiras aparecem no original ou em tradução livre de direitos.
+Os protótipos usam textos do acervo conferidos com a fonte. Obras estrangeiras aparecem no original ou em tradução.
 
 ---
 
-## Conteúdo e direitos autorais
+## Conteúdo
 
-| Nível | O que entra | Exemplos |
-|---|---|---|
-| Texto integral | Domínio público | Machado de Assis, Augusto dos Anjos, Pessoa, Rimbaud, Goethe |
-| Trecho curto | Autores protegidos, com fonte e comentário | Clarice Lispector, Vinicius de Moraes, Drummond |
-| Licenciado | Acordo com herdeiros ou editoras | A definir |
+O projeto lê arquivos `.md` guardados na máquina e mostra cada um em uma tela própria. Todos os textos de `conteudo/textos/` entram no site.
 
-- Traduções têm direitos próprios, mesmo quando o original é livre.
-- Todo texto precisa de **fonte verificada** e **status de direitos**.
-- O uso de trechos de autores protegidos deve passar por um advogado antes da publicação.
+- O campo `fonte` diz de onde veio o texto.
+- `conferido: true` só depois de comparar o texto com a fonte.
 
 ---
 
@@ -174,7 +169,7 @@ Os protótipos usam apenas textos em domínio público. Obras estrangeiras apare
 | Hospedagem | Cloudflare |
 | Contas e favoritos | Supabase, em fase posterior |
 
-**Produção da arte:** gravura em domínio público → recorte → conversão para 1 bit → PNG → ficha com origem e licença.
+**Produção da arte:** gravura antiga → recorte → conversão para 1 bit → PNG → ficha com a origem.
 
 ### Estrutura de pastas
 

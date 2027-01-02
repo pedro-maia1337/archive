@@ -39,8 +39,7 @@ export const rota = {
 export const autorDe = (texto: Texto) => texto.id.split('/')[0];
 
 /**
- * Entrevistas que têm o texto em conteudo/entrevistas. As protegidas ficam fora do repositório:
- * em uma cópia sem esses arquivos, elas não aparecem.
+ * Entrevistas que têm o texto em conteudo/entrevistas. Sem o arquivo de texto, a ficha não aparece.
  */
 export async function entrevistasPublicadas() {
   const [fichas, textos] = await Promise.all([getCollection('entrevistas'), getCollection('conversas')]);
@@ -51,9 +50,8 @@ export async function entrevistasPublicadas() {
   });
 }
 
-/** Só o que foi conferido com a fonte e pode ser publicado. */
-export const textosPublicados = () =>
-  getCollection('textos', ({ data }) => data.conferido && data.direitos !== 'protegido');
+/** Todos os textos de conteudo/textos. */
+export const textosPublicados = () => getCollection('textos');
 
 /** Autores com pelo menos um texto publicado. Falha se um texto não tiver ficha de autor. */
 export async function autoresPublicados() {

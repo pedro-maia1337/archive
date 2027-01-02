@@ -66,7 +66,6 @@ tom: ""                # ex.: febril, sereno, irônico
 fonte: ""              # edição ou site
 link: ""
 tradutor: ""
-direitos: protegido    # só em obra protegida; apague a linha nas demais
 conferido: false
 ---
 

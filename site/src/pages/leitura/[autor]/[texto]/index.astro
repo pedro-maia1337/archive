@@ -12,7 +12,7 @@ import Traducao from '../../../../components/leitor/Traducao.astro';
 import Versos from '../../../../components/leitor/Versos.astro';
 import { TEXTO_DO_DIA, abertura, autorDe, rota, textosPublicados, type Texto } from '../../../../lib/acervo';
 import { FICHA, gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
-import { arteDoTexto, pastaDaArte, vivaDe } from '../../../../lib/artes';
+import { arquivoDaArte, arteDoTexto, vivaDe } from '../../../../lib/artes';
 import { creditoTraducao, ehProsa, forma, ladoDaCapitular, temCirilico, totalDe } from '../../../../lib/leitor';
 import { lerCorpo } from '../../../../lib/texto';
 import '../../../../styles/leitor.css';
@@ -41,8 +41,8 @@ const ONDA: Partial<Record<string, number>> = { mar: 0.5, barco: 0.58 };
 const cena = exclusiva
   ? { nome: 'topo', alt: 'Navio tombado entre ondas altas', agua: true, ornamento: { src: '/arte/bateau-ivre/hipocampo-pixel.png', w: 61, h: 125 } }
   : arte && {
-      ...arte.topo, nome: `${pastaDaArte(texto.id)}/topo`,
-      ornamento: arte.ornamento && { src: `${pastaDaArte(texto.id)}/ornamento.png`, w: arte.ornamento.w * 2, h: arte.ornamento.h * 2 },
+      ...arte.topo, nome: arquivoDaArte(texto.id, 'topo', arte.topo),
+      ornamento: arte.ornamento && { src: `${arquivoDaArte(texto.id, 'ornamento')}.png`, w: arte.ornamento.w * 2, h: arte.ornamento.h * 2 },
     };
 const autor = await getEntry('autores', autorDe(texto));
 const credito = creditoTraducao(data.tradutor);
@@ -84,10 +84,10 @@ const credito = creditoTraducao(data.tradutor);
           </div>
         )}
         <footer class="colofao" data-pagefind-ignore>
-          <p><b>Texto.</b> {data.fonte.replace(/\.$/, '')}.{data.link && <> <a href={data.link}>Ver a fonte</a>.</>}{data.direitos === undefined && ' Domínio público.'}{temTraducao && credito && ` ${credito}.`}</p>
-          {exclusiva && <p class="arte"><b>Arte.</b> Gravuras de Hildibrand para <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871. Domínio público.</p>}
-          {arte && <p class="arte"><b>Arte.</b> {arte.origens.map((o) => <>{o.legendas.join('; ')}. <a href={o.link}>{o.obra}</a>. </>)}Domínio público.</p>}
-          {gravura && <p class="arte"><b>Arte.</b> {FICHA[gravura].alt}. {FICHA[gravura].origem}. Domínio público.</p>}
+          <p><b>Texto.</b> {data.fonte.replace(/\.$/, '')}.{data.link && <> <a href={data.link}>Ver a fonte</a>.</>}{temTraducao && credito && ` ${credito}.`}</p>
+          {exclusiva && <p class="arte"><b>Arte.</b> Gravuras de Hildibrand para <i>Vingt mille lieues sous les mers</i>, Hetzel, Paris, 1871.</p>}
+          {arte && <p class="arte"><b>Arte.</b> {arte.origens.map((o) => <>{o.legendas.join('; ')}. <a href={o.link}>{o.obra}</a>. </>)}</p>}
+          {gravura && <p class="arte"><b>Arte.</b> {FICHA[gravura].alt}. {FICHA[gravura].origem}.</p>}
         </footer>
       </div>
       <Painel texto={texto} prosa={prosa} total={total} temTraducao={temTraducao} heteronimoDe={autor?.data.heteronimo_de} />
