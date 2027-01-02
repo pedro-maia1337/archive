@@ -1,6 +1,6 @@
 /**
  * Gera as artes do leitor a partir de arte/receitas.json.
- * Uso, na raiz do projeto: node arte/gerar.mjs [id do texto ... | temas]
+ * Uso, na raiz do projeto: node arte/gerar.mjs [id do texto ... | temas | retratos [id do autor ...]]
  *
  * Cada texto tem as suas peças, em site/public/arte/textos/<autor>/<texto>/:
  *   topo.png      cena larga da placa, 1100×150 pontos
@@ -9,6 +9,7 @@
  *   terceira.png  outra, para texto longo com tradução (opcional)
  *   ornamento.png figura pequena dos dois lados do título, 62 pontos de altura, já em pontos
  * As janelas da tela Temas vêm de `temas`, na receita: site/public/arte/gravuras/t-<tema>.png, 162×215 pontos.
+ * Os retratos da tela do autor vêm de `retratos`: site/public/arte/retratos/<autor>.png, 300×344 pontos.
  * Canal vermelho = tom; verde = recorte. 1 ponto = 2px na tela (site/src/lib/mar.ts).
  * Os originais são baixados uma vez para arte/originais/, que não vai para o Git: a receita guarda o endereço.
  */
@@ -20,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const sharp = createRequire(path.join(AQUI, '../site/package.json'))('sharp');
 const ORIGINAIS = path.join(AQUI, 'originais'), SAIDA = path.join(AQUI, '../site/public/arte/textos');
-const { obras, temas, textos: receitas } = JSON.parse(fs.readFileSync(path.join(AQUI, 'receitas.json'), 'utf8'));
+const { obras, temas, retratos, textos: receitas } = JSON.parse(fs.readFileSync(path.join(AQUI, 'receitas.json'), 'utf8'));
 const AGENTE = { 'User-Agent': 'acervo-art-fetch/1.0' };
 fs.mkdirSync(ORIGINAIS, { recursive: true });
 
@@ -213,7 +214,7 @@ async function ornamento(r, arquivo) {
 
 const medidas = path.join(AQUI, '../site/src/lib/artes.json');
 const saida = fs.existsSync(medidas) ? JSON.parse(fs.readFileSync(medidas, 'utf8')) : {};
-const pedidos = process.argv.slice(2), ids = Object.keys(receitas).filter((id) => !pedidos.length || pedidos.some((p) => p !== 'temas' && id.includes(p)));
+const pedidos = process.argv.slice(2), soRetratos = pedidos[0] === 'retratos', ids = Object.keys(receitas).filter((id) => !soRetratos && (!pedidos.length || pedidos.some((p) => p !== 'temas' && id.includes(p))));
 let falhas = 0;
 
 /** Janelas dos temas: só a gravura recortada, sem máscara. A ficha de cada uma vai para temas.json. */
@@ -229,6 +230,37 @@ if (!pedidos.length || pedidos.includes('temas')) {
   }
   fs.writeFileSync(path.join(AQUI, '../site/src/lib/temas.json'), JSON.stringify(fichas, null, 1) + '\n');
   console.log(`${Object.keys(fichas).length} de ${Object.keys(temas).length} temas gerados.`);
+}
+/** Retrato: o rosto enquadrado por `rosto` = [x do centro, y do alto da cabeça, altura até o queixo], em frações da imagem. */
+async function retrato(r, arquivo) {
+  const W = 300, H = 344, { width, height } = await sharp(await sharp(await original(r.fonte)).rotate().toBuffer()).metadata();
+  const [cx, alto, rosto] = r.rosto, h = Math.min(height, (rosto * height) / 0.6), w = Math.min(width, (h * W) / H), hh = (w * H) / W;
+  const dentro = (v, max) => Math.min(Math.max(0, v), max);
+  const x = dentro(cx * width - w / 2, width - w), y = dentro(alto * height - hh * 0.13, height - hh);
+  const { t } = await tons({ niveis: [0.02, 0.97], ...r, corte: [x / width, y / height, w / width, hh / height] }, W, H, 'cover');
+  // meio-tom conforme a luz do rosto: fotografia escura clareia, desenho claro ganha corpo
+  if (!r.gama) {
+    let soma = 0, n = 0;
+    for (let j = Math.round(H * 0.22); j < H * 0.66; j++) for (let i = Math.round(W * 0.3); i < W * 0.7; i++) { soma += t[j * W + i]; n++; }
+    const g = Math.min(1.4, Math.max(0.5, Math.log(0.62) / Math.log(limitar(soma / n) || 0.01)));
+    for (let i = 0; i < t.length; i++) t[i] **= g;
+  }
+  // a borda se desfaz em pontos, irregular, para o retrato não virar uma caixa
+  const m = new Float32Array(W * H).map((_, i) => {
+    const px = i % W, py = (i / W) | 0, rx = 6 * Math.sin(py / 17) + 4 * Math.sin(py / 41 + 1), ry = 5 * Math.sin(px / 23) + 3 * Math.sin(px / 9);
+    return suave((Math.min(px, W - 1 - px) + rx - 6) / 42) * suave((Math.min(py * 1.5, H - 1 - py) + ry - 4) / 38);
+  });
+  await gravar(arquivo, t, m, W, H);
+}
+if (!pedidos.length || soRetratos) {
+  const pasta = path.join(SAIDA, '../retratos'), ficha = path.join(AQUI, '../site/src/lib/retratos.json'), fichas = {};
+  fs.mkdirSync(pasta, { recursive: true });
+  const quais = Object.keys(retratos).filter((id) => pedidos.length < 2 || pedidos.slice(1).includes(id));
+  for (const id of quais) try { await retrato(retratos[id], path.join(pasta, `${id}.png`)); } catch (e) { falhas++; console.error('retrato', id, e.message); }
+  for (const [id, { fonte, legenda }] of Object.entries(retratos))
+    if (fs.existsSync(path.join(pasta, `${id}.png`))) fichas[id] = { legenda, link: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(fonte.slice(3).replaceAll(' ', '_'))}` };
+  fs.writeFileSync(ficha, JSON.stringify(fichas, null, 1) + '\n');
+  console.log(`${Object.keys(fichas).length} de ${Object.keys(retratos).length} retratos prontos.`);
 }
 await Promise.all(ids.map(async (id) => {
   const r = receitas[id], pasta = path.join(SAIDA, id);

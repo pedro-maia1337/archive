@@ -103,6 +103,7 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 - **Autores:** lista pontilhada que desce pelo contorno de uma planta. Autor sem texto aparece como "em preparo".
 - **Autor:** retrato em alto contraste, biografia curta, régua da vida e índice dos textos.
 - **Temas:** quatro categorias (**poemas, fragmentos, prosa, entrevistas**). As três primeiras têm as janelas dos seus temas, dos que têm mais textos aos que têm menos. Cada janela abre a página do tema: gravura, título e lista de textos, sem citações. Janela, flor, olhos, horas e barco são palavras, não etiquetas: reúnem os textos em que a palavra aparece no original. As entrevistas não têm temas: são uma lista só, em ordem alfabética, com a ficha de cada uma. Cada entrevista abre em página própria, com o texto na íntegra, sem sair do site; só aparecem as que têm texto. O protótipo mostra a versão anterior, de sete janelas.
+- **Retratos:** cada autor com imagem em domínio público tem o rosto em pontos, 300×344, feito por `node arte/gerar.mjs retratos [autor]` com a receita em `arte/receitas.json` (`rosto` = centro, alto da cabeça e altura até o queixo). Rimbaud usa a gravura de Vallotton. Retrato imaginado ou de identificação incerta é declarado no crédito. Sem retrato: os heterônimos, Martim Codax e Maria Firmina dos Reis.
 - **Índice:** textos e entrevistas (estas com o tema "entrevista"); busca sem exigir acentos, filtros por autor e tema, e ordem por título, autor, tema ou ano.
 
 ## Modo livro

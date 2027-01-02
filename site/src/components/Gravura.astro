@@ -6,6 +6,8 @@ interface Props {
   /** Arquivo em /arte/gravuras/. Fora das gravuras de lib/arte.ts, `alt` é obrigatório. */
   nome: string;
   alt?: string;
+  /** Pasta em /arte/, se não for a das gravuras. */
+  pasta?: string;
   /** Sempre clara sobre escuro: para as placas. */
   luz?: boolean;
   estrelas?: boolean;
@@ -16,12 +18,13 @@ interface Props {
   densidade?: number;
   class?: string;
 }
-const { nome, alt = FICHA[nome as Gravura].alt, luz, estrelas, pe, onda, densidade, class: classe } = Astro.props;
+const { nome, pasta, alt = FICHA[nome as Gravura].alt, luz, estrelas, pe, onda, densidade, class: classe } = Astro.props;
 ---
 
 <canvas
   class:list={['gravura arte', classe]}
   data-gravura={nome}
+  data-pasta={pasta}
   data-foco={GRAVURAS[nome as Gravura]?.foco}
   data-luz={luz || undefined}
   data-estrelas={estrelas || undefined}

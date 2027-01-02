@@ -6,17 +6,13 @@ import Letras from '../../components/Letras.astro';
 import Obra from '../../components/autor/Obra.astro';
 import Regua from '../../components/autor/Regua.astro';
 import { ano, autorDe, autoresPublicados, plural, rota, textosPublicados } from '../../lib/acervo';
-import { FICHA, type Gravura as NomeGravura } from '../../lib/arte';
+import { FICHA } from '../../lib/arte';
+import retratos from '../../lib/retratos.json';
 import { idiomaDe, vidaDe } from '../../lib/vida';
 
 export async function getStaticPaths() {
   return (await autoresPublicados()).map((autor) => ({ params: { autor: autor.id }, props: { autor } }));
 }
-
-/** Autores com retrato em pontos. Sem retrato, a abertura é só o nome e o texto. */
-const RETRATO: Record<string, NomeGravura> = { 'arthur-rimbaud': 'rimbaud' };
-
-const LIVRO_DO_RETRATO = 'Le Livre des masques';
 
 const { autor } = Astro.props;
 const { nome, nascimento, morte, pais, movimento, heteronimo_de, link } = autor.data;
@@ -26,8 +22,11 @@ const acervo = await textosPublicados();
 const textosDe = (id: string) => acervo.filter((t) => autorDe(t) === id);
 const textos = textosDe(autor.id);
 
-const retrato = RETRATO[autor.id];
-const origem = retrato ? FICHA[retrato].origem.split(LIVRO_DO_RETRATO) : [];
+/** Retrato em pontos: o de Rimbaud foi feito à mão; os outros vêm de arte/gerar.mjs. Sem retrato, a abertura é só o nome e o texto. */
+const gerado = (retratos as Record<string, { legenda: string; link: string }>)[autor.id];
+const retrato = autor.id === 'arthur-rimbaud'
+  ? { nome: 'rimbaud', pasta: undefined, alt: FICHA.rimbaud.alt, origem: FICHA.rimbaud.origem, link: undefined }
+  : gerado && { nome: autor.id, pasta: 'retratos', alt: `Retrato de ${nome}`, origem: gerado.legenda, link: gerado.link };
 const vida = vidaDe(autor, textos);
 const criador = publicados.find((a) => a.data.nome === heteronimo_de);
 const heteronimos = publicados
@@ -63,7 +62,7 @@ const fonteBio = (() => {
 <Base titulo={nome} tela="autor" descricao={bio.join(' ').match(/^.{0,150}[.?!](?=\s|$)/)?.[0] ?? `${nome}: vida e textos.`}>
   <main id="conteudo" class="autor">
     <section class:list={['abertura', { 'com-retrato': retrato }]}>
-      {retrato && <Gravura nome={retrato} />}
+      {retrato && <Gravura nome={retrato.nome} pasta={retrato.pasta} alt={retrato.alt} />}
       <div class="nome">
         <h1 class="gotica" style={`--largura:${largura.toFixed(2)}`}><Letras texto={degraus.join(' ')} /></h1>
       </div>
@@ -107,7 +106,7 @@ const fonteBio = (() => {
   <footer class="colofao autor-colofao">
     {retrato && (
       <div>
-        <p><b>Retrato.</b> {origem[0]}{origem.length > 1 && <i lang="fr">{LIVRO_DO_RETRATO}</i>}{origem[1]}. Domínio público.</p>
+        <p><b>Retrato.</b> {retrato.link ? <a href={retrato.link}>{retrato.origem}</a> : <Fragment set:html={retrato.origem.replace('Le Livre des masques', '<i lang="fr">$&</i>')} />}. Domínio público.</p>
         {link && <p><b>Biografia.</b> Fonte: <a href={link}>{fonteBio}</a>.</p>}
       </div>
     )}
