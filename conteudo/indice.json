@@ -315,20 +315,6 @@
     "conferido": true
   },
   {
-    "arquivo": "textos/anna-akhmatova/apertei-as-maos-sob-o-veu-escuro.md",
-    "titulo": "Сжала руки под темной вуалью",
-    "autor": "Anna Akhmátova",
-    "ano": 1911,
-    "idioma": "ru",
-    "tipo": "poema",
-    "extensao": "trecho",
-    "temas": [
-      "amor",
-      "desilusão"
-    ],
-    "conferido": true
-  },
-  {
     "arquivo": "textos/antero-de-quental/mors-amor.md",
     "titulo": "Mors-Amor",
     "autor": "Antero de Quental",
@@ -715,20 +701,6 @@
     "conferido": true
   },
   {
-    "arquivo": "textos/carlos-drummond-de-andrade/poema-de-sete-faces.md",
-    "titulo": "Poema de sete faces",
-    "autor": "Carlos Drummond de Andrade",
-    "ano": 1930,
-    "idioma": "pt",
-    "tipo": "trecho",
-    "extensao": "trecho",
-    "temas": [
-      "identidade",
-      "solidão"
-    ],
-    "conferido": true
-  },
-  {
     "arquivo": "textos/casimiro-de-abreu/meus-oito-annos.md",
     "titulo": "Meus oito annos",
     "autor": "Casimiro de Abreu",
@@ -785,21 +757,6 @@
       "liberdade",
       "mar",
       "dor"
-    ],
-    "conferido": true
-  },
-  {
-    "arquivo": "textos/cecilia-meireles/motivo.md",
-    "titulo": "Motivo",
-    "autor": "Cecília Meireles",
-    "ano": 1939,
-    "idioma": "pt",
-    "tipo": "poema",
-    "extensao": "trecho",
-    "temas": [
-      "música",
-      "tempo",
-      "identidade"
     ],
     "conferido": true
   },
@@ -936,20 +893,6 @@
       "memória",
       "amor",
       "despedida"
-    ],
-    "conferido": true
-  },
-  {
-    "arquivo": "textos/clarice-lispector/tudo-no-mundo-comecou-com-um-sim.md",
-    "titulo": "Tudo no mundo começou com um sim",
-    "autor": "Clarice Lispector",
-    "ano": 1977,
-    "idioma": "pt",
-    "tipo": "citacao",
-    "extensao": "trecho",
-    "temas": [
-      "memória",
-      "tempo"
     ],
     "conferido": true
   },
@@ -2177,21 +2120,6 @@
     "conferido": true
   },
   {
-    "arquivo": "textos/hilda-hilst/pressagio-viii.md",
-    "titulo": "Presságio, VIII",
-    "autor": "Hilda Hilst",
-    "ano": 1950,
-    "idioma": "pt",
-    "tipo": "trecho",
-    "extensao": "trecho",
-    "temas": [
-      "amor",
-      "saudade",
-      "música"
-    ],
-    "conferido": true
-  },
-  {
     "arquivo": "textos/ivan-turgueniev/a-lingua-russa.md",
     "titulo": "Русский язык",
     "autor": "Ivan Turguêniev",
@@ -2233,19 +2161,6 @@
       "noite",
       "natureza",
       "memória"
-    ],
-    "conferido": true
-  },
-  {
-    "arquivo": "textos/joao-cabral-de-melo-neto/catar-feijao.md",
-    "titulo": "Catar feijão",
-    "autor": "João Cabral de Melo Neto",
-    "ano": 1966,
-    "idioma": "pt",
-    "tipo": "poema",
-    "extensao": "trecho",
-    "temas": [
-      "arte"
     ],
     "conferido": true
   },
@@ -2765,35 +2680,6 @@
       "morte",
       "natureza",
       "tempo"
-    ],
-    "conferido": true
-  },
-  {
-    "arquivo": "textos/manoel-de-barros/o-livro-das-ignoracas-xix.md",
-    "titulo": "O livro das ignorãças, XIX",
-    "autor": "Manoel de Barros",
-    "ano": 1993,
-    "idioma": "pt",
-    "tipo": "trecho",
-    "extensao": "trecho",
-    "temas": [
-      "natureza",
-      "infância",
-      "arte"
-    ],
-    "conferido": true
-  },
-  {
-    "arquivo": "textos/manuel-bandeira/poetica.md",
-    "titulo": "Poética",
-    "autor": "Manuel Bandeira",
-    "ano": 1930,
-    "idioma": "pt",
-    "tipo": "poema",
-    "extensao": "trecho",
-    "temas": [
-      "arte",
-      "liberdade"
     ],
     "conferido": true
   },
@@ -3714,20 +3600,6 @@
       "infância",
       "beleza",
       "amor"
-    ],
-    "conferido": true
-  },
-  {
-    "arquivo": "textos/vinicius-de-moraes/soneto-de-separacao.md",
-    "titulo": "Soneto de separação",
-    "autor": "Vinicius de Moraes",
-    "ano": 1938,
-    "idioma": "pt",
-    "tipo": "trecho",
-    "extensao": "trecho",
-    "temas": [
-      "amor",
-      "saudade"
     ],
     "conferido": true
   },

@@ -23,8 +23,6 @@
   .cheio a:hover { color: var(--link); }
   .cheio small { font-size: .74em; }
   .anos { white-space: nowrap; }
-  .nome { font-size: .84em; font-weight: 700; letter-spacing: .055em; text-transform: uppercase; }
-  li > i { font-size: .92em; }
 }
 
 /* antes da medida, ou sem JavaScript: tudo começa depois da planta inteira */
@@ -54,11 +52,4 @@
     .cheio > * { display: block; }
     .cheio .fio { display: none; }
   }
-}
-
-/* celular com letra ampliada: "em preparo" desce para a linha de baixo (em aqui segue a escala) */
-.catalogo ul { container-type: inline-size; }
-@container (width < 12em) {
-  .catalogo li:not(.cheio) { flex-wrap: wrap; }
-  .catalogo li > i { margin-left: auto; }
 }

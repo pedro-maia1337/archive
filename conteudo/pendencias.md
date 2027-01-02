@@ -1,5 +1,7 @@
 # Pendências
 
+**2027-01-02:** os nove trechos de autores protegidos (Akhmátova, Bandeira, Cecília Meireles, Clarice, Drummond, Hilda Hilst, João Cabral, Manoel de Barros e Vinicius) foram retirados do acervo e do índice. Só voltam com autorização. As notas abaixo são anteriores a isso.
+
 # Lotes 2 a 6 (2027-01-01)
 
 220 textos novos e 99 autores novos. Lote 2: Brasil. Lote 3: Portugal e galego-português. Lote 4: França e língua espanhola. Lote 5: língua inglesa. Lote 6: alemão, italiano e russo.

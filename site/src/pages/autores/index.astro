@@ -4,16 +4,15 @@ import Base from '../../layouts/Base.astro';
 import Letras from '../../components/Letras.astro';
 import Planta from '../../components/autores/Planta.astro';
 import { ano, autorDe, autoresPublicados, plural, rota, textosPublicados, type Autor } from '../../lib/acervo';
-import { autoresEmPreparo } from '../../lib/previstos';
 
-const [publicados, textos, emPreparo] = await Promise.all([autoresPublicados(), textosPublicados(), autoresEmPreparo()]);
+const [publicados, textos] = await Promise.all([autoresPublicados(), textosPublicados()]);
 const autores = publicados.sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'));
 const quantos = (id: string) => textos.filter((t) => autorDe(t) === id).length;
 /** "1854–1891"; "1930–" sem data de morte; vazio sem nenhuma das duas. */
 const anos = ({ data }: Autor) => [ano(data.nascimento), ano(data.morte)].join('–').replace(/^–$/, '');
 ---
 
-<Base titulo="Autores" tela="autores" descricao="Autores com textos no acervo e os que ainda estão em preparo.">
+<Base titulo="Autores" tela="autores" descricao="Autores com textos no acervo.">
   <div class="renda arte"></div>
   <main id="conteudo" class="catalogo">
     <Planta />
@@ -35,19 +34,6 @@ const anos = ({ data }: Autor) => [ano(data.nascimento), ano(data.morte)].join('
         </li>
       ))}
     </ul>
-
-    {emPreparo.map((g) => (
-      <h2>{g.titulo}</h2>
-      <ul>
-        {g.nomes.map((nome) => (
-          <li class="pont">
-            <span class="nome">{nome}</span>
-            <span class="fio" aria-hidden="true"></span>
-            <i>em preparo</i>
-          </li>
-        ))}
-      </ul>
-    ))}
   </main>
   <footer class="colofao">
     <p><b>Arte.</b> <i lang="la">Liliiflorae</i>, em Kerner von Marilaun, <i lang="en">The Natural History of Plants</i>, Blackie &amp; Son, Londres, 1895–1896. Domínio público.</p>
