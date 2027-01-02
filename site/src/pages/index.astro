@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import Gravura from '../components/Gravura.astro';
 import Letras from '../components/Letras.astro';
 import {
-  TEXTO_DO_DIA, abertura, autorDe, autoresPublicados, rota, textosPublicados, type Texto,
+  TEXTO_DO_DIA, abertura, autorDe, autoresPublicados, entrevistasPublicadas, rota, textosPublicados, type Texto,
 } from '../lib/acervo';
 import { FICHA } from '../lib/arte';
 import { categorias as lerCategorias } from '../lib/temas';
@@ -105,7 +105,7 @@ const fontes = { texto: fonte(hoje.data.fonte), navio: fonte(FICHA.navio.origem)
           <ul role="list" class="nomes">{categorias.map((c) => <li><a href={rota.categoria(c.id)}>{c.nome}</a></li>)}</ul>
         </section>
         <section>
-          <h2 class="gotica pont"><a href={rota.indice}>Índice</a><span class="fio" aria-hidden="true"></span><span>{textos.length}</span></h2>
+          <h2 class="gotica pont"><a href={rota.indice}>Índice</a><span class="fio" aria-hidden="true"></span><span>{textos.length + (await entrevistasPublicadas()).length}</span></h2>
           <form class="busca-curta" action={rota.indice} method="get" role="search">
             <input type="search" name="q" aria-label="Buscar no índice" placeholder="Título, autor, tema ou ano" autocomplete="off" enterkeyhint="search" />
             <button>Buscar</button>

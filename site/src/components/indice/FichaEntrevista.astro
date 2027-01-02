@@ -1,0 +1,43 @@
+---
+// Uma entrevista na lista do índice: mesma linha e mesmos dados de Ficha.astro, para busca, filtros e ordens.
+import { ano, entrevistadoDe, rota, type Entrevista } from '../../lib/acervo';
+import { lerEntrevista } from '../../lib/entrevista';
+import { semAcento } from './ordem';
+import { TEMA_ENTREVISTA, tituloDaEntrevista } from './entrevistas';
+
+interface Props {
+  entrevista: Entrevista;
+  /** Nome no filtro de autor. */
+  autor: string;
+}
+const { entrevista: { ficha: { id, data: e }, corpo }, autor } = Astro.props;
+const quando = ano(e.data), titulo = tituloDaEntrevista(e);
+
+const { original, traducao } = lerEntrevista(corpo, e.titulo);
+const inicio = (original.find((b) => b.tipo === 'p' && !b.pedacos.every((p) => p.tipo)) ?? original[0]).pedacos.map((p) => p.t || ' ').join('');
+const abertura = inicio.length <= 220 ? inicio : inicio.slice(0, 220).replace(/[\s,;:]*\s\S*$/, '') + ' …';
+const busca = semAcento(['entrevistas', titulo, autor, e.entrevistado, e.entrevistador, e.onde, quando].join(' '));
+---
+
+<details
+  id={`entrevista/${id}`}
+  data-autor={entrevistadoDe(id)}
+  data-ano={quando || undefined}
+  data-temas={TEMA_ENTREVISTA}
+  data-busca={busca}
+  data-leitor={rota.entrevista(id)}
+>
+  <summary class="pont">
+    <b>{titulo}</b>
+    <span class="fio" aria-hidden="true"></span>
+    <span class="quem"><span class="nome">{autor}</span>{quando && <><span class="virgula">, </span><span class="data">{quando}</span></>}</span>
+  </summary>
+  <div class="ficha">
+    <blockquote lang={traducao.length ? 'fr' : undefined}><span>{abertura}</span></blockquote>
+    <div class="dados">
+      <p class="ler"><a href={rota.entrevista(id)}>Ler na página</a></p>
+      <p>Entrevista{e.entrevistador && ` a ${e.entrevistador}`}. {e.onde && `${e.onde}.`}</p>
+      <p class="temas"><a href={rota.busca({ tema: TEMA_ENTREVISTA })} data-tema={TEMA_ENTREVISTA}>{TEMA_ENTREVISTA}</a></p>
+    </div>
+  </div>
+</details>

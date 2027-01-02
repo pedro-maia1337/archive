@@ -15,6 +15,7 @@
   --font-titulo: "Jacquard 24", serif;
   --font-marca: "Inknut Antiqua", serif;
   --font-rotulo: "Pixelify Sans", monospace;
+  --font-nome: "Source Serif 4", serif;
 }
 
 @layer base {

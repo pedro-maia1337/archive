@@ -14,7 +14,7 @@ export const LINGUA: Record<Texto['data']['idioma'], string> = {
   pt: 'português', fr: 'francês', en: 'inglês', es: 'espanhol', de: 'alemão', it: 'italiano', ru: 'russo',
 };
 
-/** Texto do dia: abre o início e é o destino de "Leitura" na barra. É o único com arte exclusiva. */
+/** Texto do dia: abre o início. É o único com arte exclusiva. */
 export const TEXTO_DO_DIA = 'arthur-rimbaud/le-bateau-ivre';
 
 /* Endereços: usar sempre estas funções, para nenhum link ser montado à mão. */
@@ -63,6 +63,11 @@ export async function autoresPublicados() {
   const comTexto = new Set(textos.map(autorDe));
   return autores.filter((a) => comTexto.has(a.id));
 }
+
+export type Entrevista = Awaited<ReturnType<typeof entrevistasPublicadas>>[number];
+
+/** "olavo-bilac--joao-do-rio" → "olavo-bilac", igual ao id do autor quando ele também tem textos. */
+export const entrevistadoDe = (id: string) => id.split('--')[0];
 
 /** Primeiro verso ou primeira frase, sem cortar palavra. */
 export function abertura(texto: Texto, max = 110) {

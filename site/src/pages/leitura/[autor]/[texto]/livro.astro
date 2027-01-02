@@ -10,6 +10,7 @@ import { rota, textosPublicados, type Texto } from '../../../../lib/acervo';
 import { gravuraDoTema, temaDoTexto } from '../../../../lib/arte';
 import { lerCorpo, textoPuro } from '../../../../lib/texto';
 import '../../../../styles/livro.css';
+import '../../../../styles/passagem.css';
 
 export async function getStaticPaths() {
   return (await textosPublicados()).map((texto) => {

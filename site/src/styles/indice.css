@@ -44,6 +44,11 @@
   summary b { min-width: 0; font-size: 1.06em; }
   summary:hover b, details[open] > summary b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
+  /* nomes de autor: fonte de texto, mais aberta que a da leitura */
+  .quem { font-family: var(--font-nome); font-size: .95em; }
+  .nome { font-weight: 600; }
+  [data-por="autor"] .grupo h2 { margin-bottom: 6px; font: 600 28px/1.25 var(--font-nome); overflow-wrap: break-word; }
+
   /* o grupo já diz o autor ou o ano */
   [data-por="autor"] :is(.nome, .virgula), [data-por="ano"] :is(.virgula, .data) { display: none; }
   [data-por="autor"] details:not([data-ano]) .fio { visibility: hidden; }
@@ -103,6 +108,7 @@
     .grupo { grid-template-columns: 58px minmax(0, 1fr); }
     .grupo h2 { font-size: 54px; }
     .grupo.largo h2, .versos h2 { font-size: 46px; }
+    [data-por="autor"] .grupo h2 { font-size: 25px; }
     .ajustes label { display: flex; gap: 8px; align-items: baseline; width: 100%; }
     .ajustes select { flex: 1; min-width: 0; }
     .versos li a { padding-left: 1.4em; }

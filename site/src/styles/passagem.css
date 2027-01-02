@@ -1,0 +1,10 @@
+/* Passagem entre o texto e o modo livro, nos dois sentidos: uma tela se dissolve na outra.
+   As duas páginas importam este arquivo, e só entre elas há transição. Sem suporte no navegador, a troca é direta. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .55s; animation-timing-function: ease-in-out; }
+
+  /* o livro só aparece depois de medido: surge aos poucos, e não de uma vez */
+  .com-livro.livro-pronto .livro { animation: surgir-livro .55s ease-out; }
+  @keyframes surgir-livro { from { opacity: 0; } }
+}

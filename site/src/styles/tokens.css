@@ -5,6 +5,7 @@
 @font-face { font-family: "Jacquard 24"; src: url(/fontes/Jacquard24-400-latin.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Inknut Antiqua"; font-weight: 800; src: url(/fontes/InknutAntiqua-800-latin.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Pixelify Sans"; font-weight: 400 700; src: url(/fontes/PixelifySans-400-700-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Source Serif 4"; font-weight: 400 700; src: url(/fontes/SourceSerif4-400-700-latin.woff2) format("woff2"); font-display: swap; }
 
 :root {
   --fundo: #fbebcb;

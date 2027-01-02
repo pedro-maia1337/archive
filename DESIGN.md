@@ -48,9 +48,10 @@ Contrastes medidos: texto no fundo, 13,3 de dia e 13,8 de noite; link, 12,0 e 8,
 | Fonte | Função |
 |---|---|
 | Old Standard TT 400, 400 itálico, 700 | Leitura, navegação, listas, legendas |
-| Jacquard 24 | Títulos de tela, capitulares, letras do índice |
+| Jacquard 24 | Títulos de tela, capitulares, letras, temas e anos do índice |
 | Inknut Antiqua 800 | Só o nome do site na barra |
 | Pixelify Sans | Rótulos do painel lateral e dados do leitor |
+| Source Serif 4 600 | Nomes de autor no índice, na lista e nos grupos |
 
 Todas têm licença SIL OFL. Os arquivos atuais cobrem o alfabeto latino; em russo, o navegador usa outra fonte. **Falta escolher uma fonte com cirílico.**
 
@@ -68,7 +69,7 @@ Nos títulos góticos, cada letra fica um pouco fora da linha e flutua devagar (
 
 ## Estrutura das páginas
 
-- **Barra:** 48px, fixa no topo, fundo da página e fio de 1px embaixo. Navegação à esquerda (Leitura, Autores, Temas, Índice), "Acervo literário." no centro e controles à direita. Só texto, sem ícones nem caixas. A tela atual é sublinhada; ao passar o mouse, os controles invertem as cores.
+- **Barra:** 48px, fixa no topo, fundo da página e fio de 1px embaixo. Navegação à esquerda (Autores, Temas, Índice), "Acervo literário." no centro e controles à direita. Só texto, sem ícones nem caixas. A tela atual é sublinhada; ao passar o mouse, os controles invertem as cores.
 - **Margem lateral:** `clamp(20px, 4vw, 60px)`.
 - **Largura máxima:** 1240px para a folha do leitor, 1440px a 1700px nas outras telas.
 - **Painel lateral do leitor:** 260px, com sobre o poema, progresso, ver também e palavras.
@@ -102,7 +103,7 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 - **Autores:** lista pontilhada que desce pelo contorno de uma planta. Autor sem texto aparece como "em preparo".
 - **Autor:** retrato em alto contraste, biografia curta, régua da vida e índice dos textos.
 - **Temas:** quatro categorias (**poemas, fragmentos, prosa, entrevistas**). As três primeiras têm as janelas dos seus temas, dos que têm mais textos aos que têm menos. Cada janela abre a página do tema: gravura, título e lista de textos, sem citações. Janela, flor, olhos, horas e barco são palavras, não etiquetas: reúnem os textos em que a palavra aparece no original. As entrevistas não têm temas: são uma lista só, em ordem alfabética, com a ficha de cada uma. Cada entrevista abre em página própria, com o texto na íntegra, sem sair do site; só aparecem as que têm texto. O protótipo mostra a versão anterior, de sete janelas.
-- **Índice:** busca sem exigir acentos, filtros por autor e tema, e ordem por título, autor, tema ou ano.
+- **Índice:** textos e entrevistas (estas com o tema "entrevista"); busca sem exigir acentos, filtros por autor e tema, e ordem por título, autor, tema ou ano.
 
 ## Modo livro
 
@@ -114,6 +115,7 @@ O código de referência está em `prototipos/telas/comum/pontos.js` e `prototip
 - "Anterior" e "Próxima" são impressos no pé da página, em maiúsculas espaçadas, com seta em pixel. Somem durante a virada.
 - A folha se curva a partir da lombada. Aceita clique, arraste, toque e teclado; cliques rápidos entram em fila.
 - Abaixo de 820px, mostra uma página por vez.
+- Do texto ao livro, e de volta, uma tela se dissolve na outra em 0,55s.
 - Com movimento reduzido, a página troca sem animação e as velas ficam paradas.
 
 ## Celular

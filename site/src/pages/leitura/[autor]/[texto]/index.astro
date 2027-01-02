@@ -16,6 +16,7 @@ import { arteDoTexto, pastaDaArte, vivaDe } from '../../../../lib/artes';
 import { creditoTraducao, ehProsa, forma, ladoDaCapitular, temCirilico, totalDe } from '../../../../lib/leitor';
 import { lerCorpo } from '../../../../lib/texto';
 import '../../../../styles/leitor.css';
+import '../../../../styles/passagem.css';
 
 export const getStaticPaths = (async () =>
   (await textosPublicados()).map((texto) => {

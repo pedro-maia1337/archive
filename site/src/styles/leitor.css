@@ -148,10 +148,6 @@ html:has(.leitor) { --topo: 120px; scroll-padding-top: var(--topo); }
 .leitor .colofao { margin-top: 34px; padding: 14px 0 0; max-width: none; }
 .leitor .colofao p { margin: 0; overflow-wrap: anywhere; }
 
-/* ---------- /leitura/, antes do redirecionamento ---------- */
-.leitor.ida { padding: 60px var(--m); }
-.leitor.ida h1 { --letras: 7; --maior: 7; text-align: left; }
-
 /* ---------- só texto ---------- */
 .so-texto .leitor .mesa { display: block; }
 .so-texto .leitor .lado { display: none; }

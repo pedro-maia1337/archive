@@ -77,7 +77,7 @@ function mostrar() {
   const secoes = agrupar(achados).filter(([, ts]) => ts.length).map(([titulo, ts]) => {
     const s = document.createElement('section'), h = document.createElement('h2'), lista = document.createElement('div');
     s.className = estado.por === 'titulo' ? 'grupo' : 'grupo largo';
-    h.className = 'gotica';
+    if (estado.por !== 'autor') h.className = 'gotica';
     h.textContent = titulo;
     lista.append(...ts.map(({ ficha }) => {
       if (!usadas.has(ficha)) { usadas.add(ficha); return ficha; }

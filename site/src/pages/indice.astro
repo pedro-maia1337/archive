@@ -4,22 +4,32 @@ import Base from '../layouts/Base.astro';
 import Gravura from '../components/Gravura.astro';
 import Letras from '../components/Letras.astro';
 import Ficha from '../components/indice/Ficha.astro';
+import FichaEntrevista from '../components/indice/FichaEntrevista.astro';
+import { TEMA_ENTREVISTA, tituloDaEntrevista } from '../components/indice/entrevistas';
 import { chaveDoTitulo } from '../components/indice/ordem';
-import { autorDe, autoresPublicados, plural, textosPublicados } from '../lib/acervo';
+import { autorDe, autoresPublicados, entrevistadoDe, entrevistasPublicadas, plural, textosPublicados } from '../lib/acervo';
 
 const pt = new Intl.Collator('pt');
-const textos = (await textosPublicados())
-  .map((texto) => ({ texto, chave: chaveDoTitulo(texto.data.titulo, texto.data.idioma) }))
-  .sort((a, b) => pt.compare(a.chave, b.chave) || pt.compare(a.texto.id, b.texto.id));
-const autores = (await autoresPublicados()).sort((a, b) => pt.compare(a.data.nome, b.data.nome));
-const nome = new Map(autores.map((a) => [a.id, a.data.nome]));
-const temas = [...new Set(textos.flatMap((t) => t.texto.data.temas))].sort(pt.compare);
+const textos = await textosPublicados(), entrevistas = await entrevistasPublicadas();
+const itens = [
+  ...textos.map((texto) => ({ id: texto.id, chave: chaveDoTitulo(texto.data.titulo, texto.data.idioma), texto, entrevista: undefined })),
+  ...entrevistas.map((entrevista) => ({
+    id: entrevista.ficha.id, chave: chaveDoTitulo(tituloDaEntrevista(entrevista.ficha.data), 'pt'), texto: undefined, entrevista,
+  })),
+].sort((a, b) => pt.compare(a.chave, b.chave) || pt.compare(a.id, b.id));
+// quem só tem entrevista também entra no filtro; quem tem textos fica com o nome da ficha de autor
+const nome = new Map([
+  ...entrevistas.map(({ ficha }) => [entrevistadoDe(ficha.id), ficha.data.entrevistado] as const),
+  ...(await autoresPublicados()).map((a) => [a.id, a.data.nome] as const),
+]);
+const autores = [...nome].sort((a, b) => pt.compare(a[1], b[1]));
+const temas = [...new Set([...textos.flatMap((t) => t.data.temas), ...(entrevistas.length ? [TEMA_ENTREVISTA] : [])])].sort(pt.compare);
 
-const grupos = Map.groupBy(textos, (t) => t.chave[0].toUpperCase());
+const grupos = Map.groupBy(itens, (t) => t.chave[0].toUpperCase());
 const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['ano', 'ano']];
 ---
 
-<Base titulo="Índice" tela="indice" descricao="Todos os textos do acervo, por título, autor, tema ou ano.">
+<Base titulo="Índice" tela="indice" descricao="Todos os textos e entrevistas do acervo, por título, autor, tema ou ano.">
   <main id="conteudo" class="indice">
     <div class="estante arte"><Gravura nome="estante" densidade={1} pe /></div>
     <div class="miolo">
@@ -44,7 +54,7 @@ const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['a
           </fieldset>
           <label>Autor <select name="autor">
             <option value="">todos</option>
-            {autores.map((a) => <option value={a.id}>{a.data.nome}</option>)}
+            {autores.map(([id, n]) => <option value={id}>{n}</option>)}
           </select></label>
           <label>Tema <select name="tema">
             <option value="">todos</option>
@@ -54,7 +64,7 @@ const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['a
       </form>
 
       <div class="conta">
-        <output>{plural(textos.length, 'texto')}</output>
+        <output>{plural(itens.length, 'texto')}</output>
         <button type="button" data-limpar hidden>Limpar</button>
       </div>
 
@@ -62,7 +72,9 @@ const ordens = [['titulo', 'título'], ['autor', 'autor'], ['tema', 'tema'], ['a
         {[...grupos].map(([letra, ts]) => (
           <section class="grupo">
             <h2 class="gotica">{letra}</h2>
-            <div>{ts.map(({ texto }) => <Ficha texto={texto} autor={nome.get(autorDe(texto))!} />)}</div>
+            <div>{ts.map(({ texto, entrevista }) => texto
+              ? <Ficha texto={texto} autor={nome.get(autorDe(texto))!} />
+              : <FichaEntrevista entrevista={entrevista} autor={nome.get(entrevistadoDe(entrevista.ficha.id))!} />)}</div>
           </section>
         ))}
       </div>
